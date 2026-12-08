@@ -249,6 +249,72 @@ def kk_birlestir(rg_liste: list[dict], kk_liste: list[dict], log=print, elle_idl
     return cikti, ciftler
 
 
+def pozisyon_illeri_birlestir(ilan: dict) -> bool:
+    """Pozisyon bazlı ilanda ilan `iller`'i = pozisyonlar[].iller birleşimi (docs/sema-v2.md, "İlan iller").
+
+    - Yalnız `pozisyon_bazli is True` ve en az bir pozisyonda `iller` listesi doluysa uygulanır; aksi halde kayda dokunulmaz.
+    - İl adı birebir (büyük/küçük harf dönüşümü yok) tekilleştirilir, ilk görülme sırası korunur; `merkez` herhangi birinde
+      varsa korunur.
+    - `adet` = o ile katkı veren pozisyon adetlerinin toplamı; herhangi biri sayı değilse `None` (bilinmeyen 1 sayılmaz).
+    - `pozisyon` = o ile tek pozisyon katkı veriyorsa onun adı, yoksa `None`; `uygun_pozisyon` yazılmaz (il düzeyinde
+      pozisyona özgü uygunluk bilinmez). `kaynak` = katkı veren pozisyonların ortak kaynağı, değilse `None`.
+    - Bazı pozisyonlarda `iller` yoksa (onlar için ilanın `iller`'i geçerli) mevcut ilan illeri düşürülmez, birleşime
+      eklenir; bu durumda tüm kalemlerde `adet`/`pozisyon`/`kaynak` `None` olur (il başına toplam bilinmiyor).
+    Aynı kayda ikinci kez uygulamak sonucu değiştirmez.
+    Döner: kayıt değişti mi."""
+    if ilan.get("pozisyon_bazli") is not True:
+        return False
+    pozlar = [p for p in (ilan.get("pozisyonlar") or []) if isinstance(p, dict)]
+    dolu = [p for p in pozlar if isinstance(p.get("iller"), list) and p["iller"]]
+    if not dolu:
+        return False
+    eksik_var = len(dolu) < len(pozlar)
+    sira: list[str] = []
+    kalem: dict[str, dict] = {}
+    for p in dolu:
+        for x in p["iller"]:
+            il = x.get("il") if isinstance(x, dict) else None
+            if not il:
+                continue
+            if il not in kalem:
+                sira.append(il)
+                kalem[il] = {"adetler": [], "pozisyonlar": [], "kaynaklar": set(), "merkez": False}
+            k = kalem[il]
+            k["adetler"].append(x.get("adet"))
+            if p.get("ad") not in k["pozisyonlar"]:
+                k["pozisyonlar"].append(p.get("ad"))
+            k["kaynaklar"].add(p.get("kaynak"))
+            k["merkez"] = k["merkez"] or bool(x.get("merkez"))
+    if eksik_var:      # ili yazılmayan pozisyonlar için ilanın mevcut illeri geçerli: düşürme
+        for x in ilan.get("iller") or []:
+            il = x.get("il") if isinstance(x, dict) else None
+            if not il:
+                continue
+            if il not in kalem:
+                sira.append(il)
+                kalem[il] = {"adetler": [], "pozisyonlar": [], "kaynaklar": set(), "merkez": False}
+            kalem[il]["merkez"] = kalem[il]["merkez"] or bool(x.get("merkez"))
+    yeni = []
+    for il in sira:
+        k = kalem[il]
+        if eksik_var:      # hangi pozisyonun hangi ilde kaç kadrosu olduğu tam bilinmiyor: adet/pozisyon/kaynak yazılmaz
+            e = {"il": il, "adet": None, "pozisyon": None, "kaynak": None}
+        else:
+            adet = (sum(k["adetler"]) if all(isinstance(a, int) and not isinstance(a, bool) and a > 0 for a in k["adetler"])
+                    else None)
+            e = {"il": il, "adet": adet,
+                 "pozisyon": k["pozisyonlar"][0] if len(k["pozisyonlar"]) == 1 else None,
+                 "kaynak": next(iter(k["kaynaklar"])) if len(k["kaynaklar"]) == 1 else None}
+        if k["merkez"]:
+            e["merkez"] = True
+        yeni.append(e)
+    if not yeni or yeni == ilan.get("iller"):
+        return False
+    ilan["iller"] = yeni
+    ilan["il"] = yeni[0]["il"] if len(yeni) == 1 else None
+    return True
+
+
 def main():
     ilanlar, gorulen, kk = [], set(), []
     for k in KAYNAKLAR:
@@ -300,6 +366,11 @@ def main():
     for r, k in ciftler:
         print(f"BİRLEŞTİ: {r} ↔ {k}")
     print(f"KK: {len(kk)} kayıt, {len(ciftler)} birleşti, {len(kk) - len(ciftler)} yalnız-KK")
+    # Pozisyon bazlı ilanda ilan iller'i = pozisyon illerinin birleşimi (elle düzeltme ve KK birleşiminden SONRA)
+    for i in ilanlar:
+        once = len(i.get("iller") or [])
+        if pozisyon_illeri_birlestir(i):
+            print(f"İLLER (pozisyon birleşimi): {i['id']} {once} -> {len(i['iller'])} il")
     # Son başvuru tarihi okunamayan ilan 30 günden eskiyse büyük olasılıkla kapanmıştır: açık gibi gösterme
     bugun = dt.datetime.now(dt.timezone(dt.timedelta(hours=3))).date()
     sinir = (bugun - dt.timedelta(days=30)).isoformat()
