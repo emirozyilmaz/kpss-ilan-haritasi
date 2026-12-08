@@ -49,6 +49,12 @@ Yeni alanlar eklenir; **`null` = ilandan okunamadı (bilinmiyor)**, boş liste =
 - `puan_turu`: **liste** (`["P94","P93"]`); değerler `P3, P93, P94, P10…, EKPSS`; KPSSP3 → P3.
 - `yas_ust` = başvurabilecek **en büyük tamamlanmış yaş (dahil)**: "N yaşını doldurmamış" → N-1; "N yaşından gün almamış" → **N-1** (yaklaşım: referans tarih ilanda "ocak ayının 1. günü" gibi olabilir; metinde açık doğum tarihi varsa `dogum_alt` esas alınır; pozisyon `diger`'ine "Yaş sınırı ilandaki referans tarihine göre; ilana bakın" notu düşülür); "N yaşından büyük olmamak" / "N yaşını geçmemiş" → N.
 - `iller` içinde "MERKEZ" satırı → `{"il": <kurumun merkez ili, genelde Ankara>, "merkez": true}`.
+- **İlan `iller` (pozisyon bazlı ilan, 08.12)**: `pozisyon_bazli: true` ve en az bir pozisyonda `iller` doluysa ilan `iller`'i
+  pozisyon illerinin **birleşimidir** (`birlestir.py` → `pozisyon_illeri_birlestir`; il haritası/il filtresi bunu kullanır):
+  il adı birebir tekil, ilk görülme sırası; `merkez: true` herhangi bir pozisyonda varsa korunur; `adet` = o ildeki pozisyon
+  adetlerinin toplamı, biri bile sayı değilse `null` (bilinmeyen 1 sayılmaz); `pozisyon` = o ile tek pozisyon katkı veriyorsa
+  adı, yoksa `null`; `uygun_pozisyon` yazılmaz; `kaynak` = katkı verenlerin ortak kaynağı, değilse `null`.
+  Bazı pozisyonların `iller`'i yoksa ilanın mevcut illeri düşürülmez, birleşime eklenir ve tüm kalemlerde `adet`/`pozisyon`/`kaynak` `null` olur.
 - Birime göre değişen şart (ör. bazı illerde D+SRC) → `diger` notu; ana alan en geniş/ortak şartı tutar.
 - Pozisyon kimliği: `ad` tekrarlayabilir; sıra (tablodaki satır sırası) korunur.
 

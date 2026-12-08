@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-08T15:27+03:00",
+ "guncelleme": "2026-12-08T21:43+03:00",
  "surum": 2,
  "ilanlar": [
   {
@@ -457,59 +457,87 @@
    "iller": [
     {
      "il": "Ankara",
-     "adet": 1,
-     "pozisyon": "Tekniker (Bilgisayar)",
-     "uygun_pozisyon": true,
+     "adet": 3,
+     "pozisyon": null,
      "kaynak": "elle",
      "merkez": true
+    },
+    {
+     "il": "Gaziantep",
+     "adet": 2,
+     "pozisyon": null,
+     "kaynak": "elle"
+    },
+    {
+     "il": "İstanbul",
+     "adet": 5,
+     "pozisyon": null,
+     "kaynak": "elle"
+    },
+    {
+     "il": "Samsun",
+     "adet": 1,
+     "pozisyon": "Tekniker (Elektrik)",
+     "kaynak": "elle"
+    },
+    {
+     "il": "İzmir",
+     "adet": 3,
+     "pozisyon": null,
+     "kaynak": "elle"
+    },
+    {
+     "il": "Zonguldak",
+     "adet": 1,
+     "pozisyon": "Tekniker (İnşaat)",
+     "kaynak": "elle"
+    },
+    {
+     "il": "Adana",
+     "adet": 1,
+     "pozisyon": "Tekniker (İklimlendirme)",
+     "kaynak": "elle"
+    },
+    {
+     "il": "Antalya",
+     "adet": 1,
+     "pozisyon": "Tekniker (Tesisat)",
+     "kaynak": "elle"
     },
     {
      "il": "Ağrı",
      "adet": 1,
      "pozisyon": "Tekniker (Bilgisayar)",
-     "uygun_pozisyon": true,
-     "kaynak": "elle"
-    },
-    {
-     "il": "İstanbul",
-     "adet": 1,
-     "pozisyon": "Tekniker (Bilgisayar)",
-     "uygun_pozisyon": true,
      "kaynak": "elle"
     },
     {
      "il": "Kırşehir",
      "adet": 1,
      "pozisyon": "Tekniker (Bilgisayar)",
-     "uygun_pozisyon": true,
      "kaynak": "elle"
     },
     {
      "il": "Konya",
      "adet": 1,
      "pozisyon": "Tekniker (Bilgisayar)",
-     "uygun_pozisyon": true,
      "kaynak": "elle"
     },
     {
      "il": "Ordu",
      "adet": 1,
      "pozisyon": "Tekniker (Bilgisayar)",
-     "uygun_pozisyon": true,
      "kaynak": "elle"
     },
     {
      "il": "Sinop",
      "adet": 1,
      "pozisyon": "Tekniker (Bilgisayar)",
-     "uygun_pozisyon": true,
      "kaynak": "elle"
     },
     {
      "il": "Van",
      "adet": 1,
      "pozisyon": "Tekniker (Bilgisayar)",
-     "uygun_pozisyon": true,
      "kaynak": "elle"
     }
    ],
