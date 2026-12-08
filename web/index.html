@@ -271,6 +271,9 @@ fieldset.alan{border:0;padding:0;margin:8px 0}
         <select id="pCins"><option value="">Belirtilmedi</option><option value="kadin">Kadın</option><option value="erkek">Erkek</option></select></div>
       <div class="alan"><label for="pEhl">Ehliyet</label>
         <select id="pEhl"><option value="">Belirtilmedi</option><option value="yok">Yok</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option></select></div>
+      <div class="alan"><label for="pBoy">Boy (cm)</label><input id="pBoy" type="number" inputmode="numeric" min="100" max="230" step="1" placeholder="Örn. 175"></div>
+      <div class="alan"><label for="pOzel">Özel durum</label>
+        <select id="pOzel"><option value="">Belirtilmedi / yok</option><option value="engelli">Engelli</option><option value="hukumlu">Eski hükümlü / TMY</option><option value="sehit">Şehit yakını / gazi</option></select></div>
     </div>
     <div class="sheet-alt"><button type="button" class="dugme" id="profilTemizle">Profili temizle</button><button type="button" class="dugme" id="profilTamam" style="background:var(--accent);color:var(--on-accent)">Tamam</button></div>
   </aside>
@@ -308,17 +311,35 @@ function yasHesapla(dogum,bugun){
   if(+b[2]<+a[2]||(+b[2]===+a[2]&&+b[3]<+a[3])) y--;
   return y;
 }
-function turNorm(t){
+// Puan türü: string (eski veri) ya da liste ("P94","P93"); her öğe normalize edilir.
+function turNormTek(t){
   if(t==null) return "";
   return String(t).toLocaleUpperCase("tr").replace(/KPSS/g,"").replace(/[\s\-_.]/g,"");
 }
+function turListe(t){
+  var a=Array.isArray(t)?t:(t==null?[]:[t]), out=[];
+  a.forEach(function(x){var n=turNormTek(x);if(n&&out.indexOf(n)<0) out.push(n);});
+  return out;
+}
+function turNorm(t){return turListe(t).join(" / ");}
+// Özel kontenjan grupları (profildeki seçenek değerleri). Metin anahtar() ile normalize edilip alt-dize aranır.
+var OZEL_GRUP={engelli:["engelli"],hukumlu:["hukumlu","tmy","terorle mucadele"],sehit:["sehit","gazi"]};
+function ozelGruplar(metin){
+  var k=anahtar(metin), g=[];
+  Object.keys(OZEL_GRUP).forEach(function(id){
+    if(OZEL_GRUP[id].some(function(a){return k.indexOf(a)>=0;})) g.push(id);
+  });
+  return g;
+}
 function profilBosMu(p){
   if(!p) return true;
-  return !(p.ogrenim||p.bolum||p.puanTuru||(p.puan!==""&&p.puan!=null)||p.dogum||p.cinsiyet||p.ehliyet);
+  return !(p.ogrenim||p.bolum||p.puanTuru||(p.puan!==""&&p.puan!=null)||p.dogum||p.cinsiyet||p.ehliyet||(p.boy!==""&&p.boy!=null)||p.ozel);
 }
 // Üç değerli: "uyar" | "uymaz" | "bilinmiyor" | null (profilde alan boş: kontrol yapılmaz)
+// Kısıt alanlarında (yas_ust, dogum_alt, ehliyet, boy_min, ozel_kontenjan) null: sartlar_okundu===true ise "şart yok", değilse bilinmiyor.
 function sartKontrol(poz,p,bugun){
-  var r={};
+  var r={}, okundu=poz.sartlar_okundu===true;
+  var yok=okundu?"uyar":"bilinmiyor";
   // öğrenim
   if(p.ogrenim){
     if(!Array.isArray(poz.ogrenim)||!poz.ogrenim.length) r.ogrenim="bilinmiyor";
@@ -329,23 +350,26 @@ function sartKontrol(poz,p,bugun){
     var pb=anahtar(p.bolum);
     if(poz.herhangi_bolum===true) r.bolum="uyar";
     else if(!Array.isArray(poz.bolumler)||!poz.bolumler.length) r.bolum="bilinmiyor";
-    else r.bolum=poz.bolumler.some(function(b){var k=anahtar(b);return k&&pb&&(k.indexOf(pb)>=0||pb.indexOf(k)>=0);})?"uyar":"uymaz";
+    else if(poz.bolumler.some(function(b){var k=anahtar(b);return k&&pb&&(k.indexOf(pb)>=0||pb.indexOf(k)>=0);})) r.bolum="uyar";
+    // Liste güvenilir okunmadıysa (OCR / sartlar_okundu değil) ya da eksik olduğu biliniyorsa: listede yok ≠ uymaz
+    else r.bolum=(okundu&&poz.bolumler_tam!==false)?"uymaz":"bilinmiyor";
   }
   // puan türü + puan
   if(p.puanTuru){
-    if(!poz.puan_turu) r.puan="bilinmiyor";
-    else if(turNorm(poz.puan_turu)!==turNorm(p.puanTuru)) r.puan="uymaz";
+    var pt=turListe(poz.puan_turu), mt=turNormTek(p.puanTuru);
+    if(!pt.length) r.puan="bilinmiyor";
+    else if(pt.indexOf(mt)<0) r.puan="uymaz";
     else if(p.puan===""||p.puan==null||isNaN(Number(p.puan))) r.puan="uyar"; // puan girilmemiş: yalnız tür karşılaştırılır
     else if(poz.taban_puan==null) r.puan="bilinmiyor";
     else r.puan=Number(p.puan)>=Number(poz.taban_puan)?"uyar":"uymaz";
   }
-  // yaş
+  // yaş (yas_ust dahil: en büyük tamamlanmış yaş; dogum_alt varsa o esas)
   if(p.dogum){
     if(poz.dogum_alt) r.yas=p.dogum>=poz.dogum_alt?"uyar":"uymaz";
     else if(poz.yas_ust!=null){
       var y=yasHesapla(p.dogum,bugun);
-      r.yas=(y===null)?"bilinmiyor":(y<poz.yas_ust?"uyar":"uymaz");
-    } else r.yas="bilinmiyor";
+      r.yas=(y===null)?"bilinmiyor":(y<=poz.yas_ust?"uyar":"uymaz");
+    } else r.yas=yok;
   }
   // cinsiyet
   if(p.cinsiyet){
@@ -355,13 +379,40 @@ function sartKontrol(poz,p,bugun){
   }
   // ehliyet
   if(p.ehliyet){
-    if(!Array.isArray(poz.ehliyet)||!poz.ehliyet.length) r.ehliyet="bilinmiyor";
+    if(!Array.isArray(poz.ehliyet)||!poz.ehliyet.length) r.ehliyet=yok;
     else r.ehliyet=(p.ehliyet!=="yok"&&poz.ehliyet.indexOf(p.ehliyet)>=0)?"uyar":"uymaz";
   }
-  // Profilde karşılığı olmayan şartlar: değerlendirilemez (gizleme yok)
-  if(poz.ozel_kontenjan) r.ozel="bilinmiyor";
-  if(poz.boy_min) r.boy="bilinmiyor";
+  // boy
+  var bm=poz.boy_min, boy=(p.boy===""||p.boy==null)?NaN:Number(p.boy);
+  var e=bm&&bm.erkek!=null?Number(bm.erkek):0, k=bm&&bm.kadin!=null?Number(bm.kadin):0;
+  if(isNaN(boy)||boy<=0){ /* profilde boy yok: diğer profil alanları gibi kontrol yapılmaz */ }
+  else if(bm&&(e||k)){
+    if(p.cinsiyet==="erkek"||p.cinsiyet==="kadin"){
+      var es=p.cinsiyet==="erkek"?e:k;
+      r.boy=boy>=es?"uyar":"uymaz";
+    } else {
+      var mn=Math.min(e,k), mx=Math.max(e,k);
+      r.boy=boy>=mx?"uyar":(boy<mn?"uymaz":"bilinmiyor");
+    }
+  } else r.boy=yok;
+  // özel kontenjan: profil boş/"yok" = hiçbir gruba dahil değil
+  if(poz.ozel_kontenjan){
+    if(!p.ozel||p.ozel==="yok") r.ozel="uymaz";
+    else {
+      var g=ozelGruplar(poz.ozel_kontenjan);
+      r.ozel=!g.length?"bilinmiyor":(g.indexOf(p.ozel)>=0?"uyar":"uymaz");
+    }
+  } else r.ozel=yok;
   return r;
+}
+var SART_AD={ogrenim:"öğrenim düzeyi",bolum:"bölüm",puan:"puan türü/puan",yas:"yaş sınırı",cinsiyet:"cinsiyet",ehliyet:"ehliyet",boy:"boy şartı",ozel:"özel kontenjan (yalnız belirli gruba açık)"};
+// Kullanıcıya gösterilecek: hangi şart uymadı / okunamadı
+function sonucNedenleri(poz,p,bugun){
+  var r=sartKontrol(poz,p,bugun), uymaz=[], bil=[];
+  Object.keys(r).forEach(function(k){
+    if(r[k]==="uymaz") uymaz.push(SART_AD[k]||k); else if(r[k]==="bilinmiyor") bil.push(SART_AD[k]||k);
+  });
+  return {uymaz:uymaz,bil:bil};
 }
 function pozSonuc(poz,p,bugun){
   var r=sartKontrol(poz,p,bugun), uymaz=false, bil=false;
@@ -435,8 +486,8 @@ function takipYaz(a){
   try{localStorage.setItem(TK,JSON.stringify(a));}catch(e){}
 }
 function takipte(id){return takipOku().indexOf(id)>=0;}
-var PROFIL0={ogrenim:"",bolum:"",puanTuru:"",puan:"",dogum:"",cinsiyet:"",ehliyet:""};
-var HAZIR_BP={ogrenim:"onlisans",bolum:"Bilgisayar Programcılığı",puanTuru:"P93",puan:"",dogum:"",cinsiyet:"",ehliyet:""};
+var PROFIL0={ogrenim:"",bolum:"",puanTuru:"",puan:"",dogum:"",cinsiyet:"",ehliyet:"",boy:"",ozel:""};
+var HAZIR_BP={ogrenim:"onlisans",bolum:"Bilgisayar Programcılığı",puanTuru:"P93",puan:"",dogum:"",cinsiyet:"",ehliyet:"",boy:"",ozel:""};
 var profil=profilOku();
 function profilOku(){
   var o={};Object.keys(PROFIL0).forEach(function(k){o[k]=PROFIL0[k];});
@@ -522,7 +573,7 @@ function hazirla(i){
   P.forEach(function(p){
     (p.ogrenim||[]).forEach(function(o){kayit("ogrenim",o,OGR[o]||o,F.ogrenim);});
     (p.bolumler||[]).forEach(function(b){kayit("bolum",anahtar(b),b,F.bolum);});
-    if(p.puan_turu) kayit("puanTuru",turNorm(p.puan_turu),turNorm(p.puan_turu),F.puanTuru);
+    turListe(p.puan_turu).forEach(function(t){kayit("puanTuru",t,t,F.puanTuru);});
   });
   if(v2&&i.kadro_turu) kayit("kadro",i.kadro_turu,i.kadro_turu,F.kadro);
   if(v2&&Array.isArray(i.basvuru_yolu)) i.basvuru_yolu.forEach(function(b){if(b&&b.tur) kayit("basvuru",b.tur,BAS[b.tur]||b.tur,F.basvuru);});
@@ -608,10 +659,10 @@ function pozCipleri(p){
     var b=p.bolumler.slice(0,2).join(", ");
     ekle("Bölüm: "+(b.length>46?b.slice(0,44)+"…":b)+(p.bolumler.length>2?" +"+(p.bolumler.length-2):""));
   } else bil.push("bölüm");
-  if(p.puan_turu) ekle(turNorm(p.puan_turu)+(p.taban_puan!=null?" ≥ "+p.taban_puan:""));
+  if(turListe(p.puan_turu).length) ekle(turNorm(p.puan_turu)+(p.taban_puan!=null?" ≥ "+p.taban_puan:""));
   else bil.push("puan türü");
   if(p.dogum_alt) ekle((/-01-01$/.test(p.dogum_alt)?p.dogum_alt.slice(0,4)+" ve sonrası doğumlu":trTarih(p.dogum_alt)+" ve sonrası doğumlu"));
-  else if(p.yas_ust!=null) ekle(p.yas_ust+" yaşından küçük");
+  else if(p.yas_ust!=null) ekle("En çok "+p.yas_ust+" yaşında");
   if(p.cinsiyet==="kadin") ekle("Yalnız kadın",true);
   else if(p.cinsiyet==="erkek") ekle("Yalnız erkek",true);
   if(Array.isArray(p.ehliyet)&&p.ehliyet.length) ekle("Ehliyet "+p.ehliyet.join("/"));
@@ -651,7 +702,10 @@ function basvuruHtml(i,url){
 }
 function pozSatirHtml(p,i,ix,aktif){
   var h='<li><span class="pad">'+esc(p.ad||"Pozisyon")+'</span>'+(p.adet!=null?" · "+esc(p.adet)+" kişi":"");
-  if(aktif){var s=pozSonuc(p,profil,istGun(new Date()));h+=' <span class="rozet sr-et-'+s+'">'+SR_ET[s]+'</span>';}
+  if(aktif){var s=pozSonuc(p,profil,istGun(new Date()));h+=' <span class="rozet sr-et-'+s+'">'+SR_ET[s]+'</span>';
+    if(s!=="uygun"){var nd=sonucNedenleri(p,profil,istGun(new Date()));
+      var nt=[];if(nd.uymaz.length) nt.push("Uymayan: "+nd.uymaz.join(", "));if(nd.bil.length) nt.push("Okunamadı: "+nd.bil.join(", "));
+      if(nt.length) h+='<div class="oz">'+esc(nt.join(" · "))+'</div>';}}
   var pi=Array.isArray(p.iller)&&p.iller.length?'<div class="oz">Görev yeri: '+esc(p.iller.map(function(x){return x.il+(x.adet?" ("+x.adet+")":"");}).join(", "))+'</div>':"";
   return h+cipHtml(pozCipleri(p))+pi+'</li>';
 }
@@ -688,6 +742,13 @@ function kartHtml(i,aday){
       h+=cipHtml(cp);
       h+='<p class="genel-uyari">Şartlar ilan genelinden toplandı; farklı pozisyonların şartları karışmış olabilir.</p>';
     }
+  }
+  if(v2&&s&&i.pozisyonlar&&i.pozisyonlar[i._bp||0]&&s!=="uygun"){
+    var nd=sonucNedenleri(i.pozisyonlar[i._bp||0],profil,istGun(new Date()));
+    var nl2=[];
+    if(nd.uymaz.length) nl2.push("Uymayan şart: "+nd.uymaz.join(", "));
+    if(nd.bil.length) nl2.push("Okunamadı / değerlendirilemedi: "+nd.bil.join(", "));
+    if(nl2.length) h+='<details class="neden"><summary>Hangi şart uymadı?</summary><ul>'+nl2.map(function(n){return '<li>'+esc(n)+'</li>';}).join("")+'</ul></details>';
   }
   if(i.nedenler&&i.nedenler.length) h+='<details class="neden"><summary>Neden bu sonuç?</summary><ul>'+i.nedenler.map(function(n){return '<li>'+esc(n)+'</li>';}).join("")+'</ul></details>';
   h+=basvuruHtml(i,url);
@@ -1003,9 +1064,10 @@ function panelKapat(sessiz){
 function profilFormaYaz(){
   $("pOgrenim").value=profil.ogrenim; $("pBolum").value=profil.bolum; $("pTur").value=profil.puanTuru;
   $("pPuan").value=profil.puan; $("pDogum").value=profil.dogum; $("pCins").value=profil.cinsiyet; $("pEhl").value=profil.ehliyet;
+  $("pBoy").value=profil.boy; $("pOzel").value=profil.ozel;
 }
 function profilFormdanOku(){
-  profil={ogrenim:$("pOgrenim").value,bolum:$("pBolum").value.trim(),puanTuru:$("pTur").value.trim(),puan:$("pPuan").value.trim(),dogum:$("pDogum").value,cinsiyet:$("pCins").value,ehliyet:$("pEhl").value};
+  profil={ogrenim:$("pOgrenim").value,bolum:$("pBolum").value.trim(),puanTuru:$("pTur").value.trim(),puan:$("pPuan").value.trim(),dogum:$("pDogum").value,cinsiyet:$("pCins").value,ehliyet:$("pEhl").value,boy:$("pBoy").value.trim(),ozel:$("pOzel").value};
   profilYaz();guncelle();
 }
 
@@ -1073,8 +1135,8 @@ function olaylar(){
     var b=e.target.closest(".cip-f[data-f]");
     if(b){delete filtre[b.getAttribute("data-f")][b.getAttribute("data-v")];guncelle();}
   });
-  ["pOgrenim","pBolum","pTur","pPuan","pDogum","pCins","pEhl"].forEach(function(id){
-    $(id).addEventListener(id==="pBolum"||id==="pTur"||id==="pPuan"?"input":"change",profilFormdanOku);
+  ["pOgrenim","pBolum","pTur","pPuan","pDogum","pCins","pEhl","pBoy","pOzel"].forEach(function(id){
+    $(id).addEventListener(id==="pBolum"||id==="pTur"||id==="pPuan"||id==="pBoy"?"input":"change",profilFormdanOku);
   });
   $("hazirBP").addEventListener("click",function(){
     var acik=JSON.stringify(profil)===JSON.stringify(HAZIR_BP);

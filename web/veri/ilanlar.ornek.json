@@ -30,9 +30,9 @@
    "basvuru_yolu": [{"tur": "kariyer_kapisi", "url": "https://kariyerkapisi.gov.tr/isealim"}],
    "pozisyon_bazli": true,
    "pozisyonlar": [
-    {"ad": "Tekniker (Bilgisayar)", "adet": 5, "ogrenim": ["onlisans"], "bolumler": ["Bilgisayar Programcılığı", "Bilgisayar Teknolojisi ve Programlama"], "herhangi_bolum": false, "puan_turu": "P93", "taban_puan": 70, "yas_ust": 35, "dogum_alt": "1991-01-01", "cinsiyet": "hepsi", "ehliyet": null, "boy_min": null, "ozel_kontenjan": null, "diger": ["Erkekler için askerlikle ilişiği olmamak"], "iller": [{"il": "Ankara", "adet": 2}, {"il": "İstanbul", "adet": 2}, {"il": "Konya", "adet": 1}], "kaynak": "tablo"},
-    {"ad": "Tekniker (Elektrik)", "adet": 2, "ogrenim": ["onlisans"], "bolumler": ["Elektrik", "Elektrik Enerjisi Üretim, İletim ve Dağıtımı"], "herhangi_bolum": false, "puan_turu": "P93", "taban_puan": 70, "yas_ust": 35, "dogum_alt": "1991-01-01", "cinsiyet": "hepsi", "ehliyet": ["B"], "boy_min": null, "ozel_kontenjan": null, "diger": [], "iller": [{"il": "Van", "adet": 1}, {"il": "Ağrı", "adet": 1}], "kaynak": "tablo"},
-    {"ad": "Mühendis (Bilgisayar)", "adet": 2, "ogrenim": ["lisans", "yukseklisans"], "bolumler": ["Bilgisayar Mühendisliği", "Yazılım Mühendisliği"], "herhangi_bolum": false, "puan_turu": "P3", "taban_puan": 75, "yas_ust": 35, "dogum_alt": null, "cinsiyet": "hepsi", "ehliyet": null, "boy_min": null, "ozel_kontenjan": null, "diger": [], "iller": [{"il": "Ankara", "adet": 1}, {"il": "İstanbul", "adet": 1}], "kaynak": "tablo"}
+    {"ad": "Tekniker (Bilgisayar)", "adet": 5, "ogrenim": ["onlisans"], "bolumler": ["Bilgisayar Programcılığı", "Bilgisayar Teknolojisi ve Programlama"], "herhangi_bolum": false, "puan_turu": ["P93"], "taban_puan": 70, "yas_ust": 35, "dogum_alt": "1991-01-01", "cinsiyet": "hepsi", "ehliyet": null, "boy_min": null, "ozel_kontenjan": null, "diger": ["Erkekler için askerlikle ilişiği olmamak"], "iller": [{"il": "Ankara", "adet": 2}, {"il": "İstanbul", "adet": 2}, {"il": "Konya", "adet": 1}], "kaynak": "tablo", "sartlar_okundu": true},
+    {"ad": "Tekniker (Elektrik)", "adet": 2, "ogrenim": ["onlisans"], "bolumler": ["Elektrik", "Elektrik Enerjisi Üretim, İletim ve Dağıtımı"], "herhangi_bolum": false, "puan_turu": ["P93"], "taban_puan": 70, "yas_ust": 35, "dogum_alt": "1991-01-01", "cinsiyet": "hepsi", "ehliyet": ["B"], "boy_min": null, "ozel_kontenjan": null, "diger": [], "iller": [{"il": "Van", "adet": 1}, {"il": "Ağrı", "adet": 1}], "kaynak": "tablo", "sartlar_okundu": true},
+    {"ad": "Mühendis (Bilgisayar)", "adet": 2, "ogrenim": ["lisans", "yukseklisans"], "bolumler": ["Bilgisayar Mühendisliği", "Yazılım Mühendisliği"], "herhangi_bolum": false, "puan_turu": ["P3"], "taban_puan": 75, "yas_ust": 35, "dogum_alt": null, "cinsiyet": "hepsi", "ehliyet": null, "boy_min": null, "ozel_kontenjan": null, "diger": [], "iller": [{"il": "Ankara", "adet": 1}, {"il": "İstanbul", "adet": 1}], "kaynak": "tablo", "sartlar_okundu": true}
    ]
   },
   {
@@ -59,8 +59,8 @@
    ],
    "pozisyon_bazli": true,
    "pozisyonlar": [
-    {"ad": "Zabıta Memuru", "adet": 10, "ogrenim": ["ortaogretim", "onlisans"], "bolumler": null, "herhangi_bolum": true, "puan_turu": "P94", "taban_puan": 60, "yas_ust": 30, "dogum_alt": null, "cinsiyet": "hepsi", "ehliyet": ["B"], "boy_min": {"erkek": 170, "kadin": 160}, "ozel_kontenjan": null, "diger": ["Sağlık engeli bulunmamak"], "iller": null, "kaynak": "tablo"},
-    {"ad": "Bilgisayar İşletmeni", "adet": 2, "ogrenim": ["onlisans"], "bolumler": ["Bilgisayar Programcılığı", "Bilgisayar Teknolojisi"], "herhangi_bolum": false, "puan_turu": "P93", "taban_puan": 65, "yas_ust": 35, "dogum_alt": null, "cinsiyet": "hepsi", "ehliyet": null, "boy_min": null, "ozel_kontenjan": null, "diger": [], "iller": null, "kaynak": "tablo"}
+    {"ad": "Zabıta Memuru", "adet": 10, "ogrenim": ["ortaogretim", "onlisans"], "bolumler": null, "herhangi_bolum": true, "puan_turu": ["P94"], "taban_puan": 60, "yas_ust": 30, "dogum_alt": null, "cinsiyet": "hepsi", "ehliyet": ["B"], "boy_min": {"erkek": 170, "kadin": 160}, "ozel_kontenjan": null, "diger": ["Sağlık engeli bulunmamak"], "iller": null, "kaynak": "tablo", "sartlar_okundu": true},
+    {"ad": "Bilgisayar İşletmeni", "adet": 2, "ogrenim": ["onlisans"], "bolumler": ["Bilgisayar Programcılığı", "Bilgisayar Teknolojisi"], "herhangi_bolum": false, "puan_turu": ["P93"], "taban_puan": 65, "yas_ust": 35, "dogum_alt": null, "cinsiyet": "hepsi", "ehliyet": null, "boy_min": null, "ozel_kontenjan": null, "diger": [], "iller": null, "kaynak": "tablo", "sartlar_okundu": true}
    ]
   },
   {
@@ -84,9 +84,9 @@
    "basvuru_yolu": [{"tur": "kurum_sitesi", "url": "https://www.ktu.edu.tr/"}],
    "pozisyon_bazli": true,
    "pozisyonlar": [
-    {"ad": "Bilgisayar İşletmeni", "adet": 3, "ogrenim": ["onlisans"], "bolumler": ["Bilgisayar Programcılığı", "Bilgisayar Teknolojisi ve Programlama"], "herhangi_bolum": false, "puan_turu": "P93", "taban_puan": 65, "yas_ust": null, "dogum_alt": null, "cinsiyet": null, "ehliyet": null, "boy_min": null, "ozel_kontenjan": null, "diger": ["Deneyim şartı yok"], "iller": null, "kaynak": "tablo"},
-    {"ad": "Sekreter", "adet": 2, "ogrenim": ["onlisans"], "bolumler": ["Büro Yönetimi ve Yönetici Asistanlığı"], "herhangi_bolum": false, "puan_turu": "P93", "taban_puan": 60, "yas_ust": null, "dogum_alt": null, "cinsiyet": null, "ehliyet": null, "boy_min": null, "ozel_kontenjan": null, "diger": [], "iller": null, "kaynak": "tablo"},
-    {"ad": "Hemşire", "adet": 4, "ogrenim": ["lisans"], "bolumler": ["Hemşirelik"], "herhangi_bolum": false, "puan_turu": "P3", "taban_puan": 70, "yas_ust": null, "dogum_alt": null, "cinsiyet": null, "ehliyet": null, "boy_min": null, "ozel_kontenjan": null, "diger": [], "iller": null, "kaynak": "tablo"}
+    {"ad": "Bilgisayar İşletmeni", "adet": 3, "ogrenim": ["onlisans"], "bolumler": ["Bilgisayar Programcılığı", "Bilgisayar Teknolojisi ve Programlama"], "herhangi_bolum": false, "puan_turu": ["P93"], "taban_puan": 65, "yas_ust": null, "dogum_alt": null, "cinsiyet": null, "ehliyet": null, "boy_min": null, "ozel_kontenjan": null, "diger": ["Deneyim şartı yok"], "iller": null, "kaynak": "tablo", "sartlar_okundu": true},
+    {"ad": "Sekreter", "adet": 2, "ogrenim": ["onlisans"], "bolumler": ["Büro Yönetimi ve Yönetici Asistanlığı"], "herhangi_bolum": false, "puan_turu": ["P93"], "taban_puan": 60, "yas_ust": null, "dogum_alt": null, "cinsiyet": null, "ehliyet": null, "boy_min": null, "ozel_kontenjan": null, "diger": [], "iller": null, "kaynak": "tablo", "sartlar_okundu": true},
+    {"ad": "Hemşire", "adet": 4, "ogrenim": ["lisans"], "bolumler": ["Hemşirelik"], "herhangi_bolum": false, "puan_turu": ["P3"], "taban_puan": 70, "yas_ust": null, "dogum_alt": null, "cinsiyet": null, "ehliyet": null, "boy_min": null, "ozel_kontenjan": null, "diger": [], "iller": null, "kaynak": "tablo", "sartlar_okundu": true}
    ]
   },
   {
@@ -110,7 +110,7 @@
    "basvuru_yolu": [{"tur": "edevlet", "url": "https://www.turkiye.gov.tr/"}],
    "pozisyon_bazli": false,
    "pozisyonlar": [
-    {"ad": null, "adet": 6, "ogrenim": ["onlisans", "lisans"], "bolumler": null, "herhangi_bolum": null, "puan_turu": "P93", "taban_puan": null, "yas_ust": null, "dogum_alt": null, "cinsiyet": null, "ehliyet": null, "boy_min": null, "ozel_kontenjan": null, "diger": [], "iller": null, "kaynak": "metin"}
+    {"ad": null, "adet": 6, "ogrenim": ["onlisans", "lisans"], "bolumler": null, "herhangi_bolum": null, "puan_turu": ["P93"], "taban_puan": null, "yas_ust": null, "dogum_alt": null, "cinsiyet": null, "ehliyet": null, "boy_min": null, "ozel_kontenjan": null, "diger": [], "iller": null, "kaynak": "metin", "sartlar_okundu": false}
    ]
   },
   {
@@ -138,8 +138,8 @@
    "basvuru_yolu": [{"tur": "kariyer_kapisi"}],
    "pozisyon_bazli": true,
    "pozisyonlar": [
-    {"ad": "Ziraat Mühendisi", "adet": 5, "ogrenim": ["lisans"], "bolumler": ["Ziraat Mühendisliği"], "herhangi_bolum": false, "puan_turu": "P3", "taban_puan": 70, "yas_ust": 35, "dogum_alt": null, "cinsiyet": "hepsi", "ehliyet": ["B"], "boy_min": null, "ozel_kontenjan": null, "diger": [], "iller": [{"il": "İzmir", "adet": 3}, {"il": "Manisa", "adet": 2}], "kaynak": "tablo"},
-    {"ad": "Veteriner Hekim", "adet": 4, "ogrenim": ["lisans"], "bolumler": ["Veteriner Fakültesi"], "herhangi_bolum": false, "puan_turu": "P3", "taban_puan": 72, "yas_ust": 35, "dogum_alt": null, "cinsiyet": "hepsi", "ehliyet": null, "boy_min": null, "ozel_kontenjan": null, "diger": [], "iller": [{"il": "İzmir", "adet": 1}, {"il": "Manisa", "adet": 1}, {"il": "Aydın", "adet": 2}], "kaynak": "tablo"}
+    {"ad": "Ziraat Mühendisi", "adet": 5, "ogrenim": ["lisans"], "bolumler": ["Ziraat Mühendisliği"], "herhangi_bolum": false, "puan_turu": ["P3"], "taban_puan": 70, "yas_ust": 35, "dogum_alt": null, "cinsiyet": "hepsi", "ehliyet": ["B"], "boy_min": null, "ozel_kontenjan": null, "diger": [], "iller": [{"il": "İzmir", "adet": 3}, {"il": "Manisa", "adet": 2}], "kaynak": "tablo", "sartlar_okundu": true},
+    {"ad": "Veteriner Hekim", "adet": 4, "ogrenim": ["lisans"], "bolumler": ["Veteriner Fakültesi"], "herhangi_bolum": false, "puan_turu": ["P3"], "taban_puan": 72, "yas_ust": 35, "dogum_alt": null, "cinsiyet": "hepsi", "ehliyet": null, "boy_min": null, "ozel_kontenjan": null, "diger": [], "iller": [{"il": "İzmir", "adet": 1}, {"il": "Manisa", "adet": 1}, {"il": "Aydın", "adet": 2}], "kaynak": "tablo", "sartlar_okundu": true}
    ]
   },
   {
@@ -163,8 +163,8 @@
    "basvuru_yolu": [{"tur": "iskur", "url": "https://esube.iskur.gov.tr/"}],
    "pozisyon_bazli": true,
    "pozisyonlar": [
-    {"ad": "Temizlik Görevlisi", "adet": 8, "ogrenim": ["ortaogretim"], "bolumler": null, "herhangi_bolum": true, "puan_turu": null, "taban_puan": null, "yas_ust": null, "dogum_alt": null, "cinsiyet": "hepsi", "ehliyet": null, "boy_min": null, "ozel_kontenjan": "engelli", "diger": [], "iller": null, "kaynak": "tablo"},
-    {"ad": "Büro Personeli", "adet": 3, "ogrenim": ["ortaogretim", "onlisans"], "bolumler": null, "herhangi_bolum": true, "puan_turu": null, "taban_puan": null, "yas_ust": 40, "dogum_alt": null, "cinsiyet": "hepsi", "ehliyet": null, "boy_min": null, "ozel_kontenjan": null, "diger": [], "iller": null, "kaynak": "tablo"}
+    {"ad": "Temizlik Görevlisi", "adet": 8, "ogrenim": ["ortaogretim"], "bolumler": null, "herhangi_bolum": true, "puan_turu": null, "taban_puan": null, "yas_ust": null, "dogum_alt": null, "cinsiyet": "hepsi", "ehliyet": null, "boy_min": null, "ozel_kontenjan": "engelli", "diger": [], "iller": null, "kaynak": "tablo", "sartlar_okundu": true},
+    {"ad": "Büro Personeli", "adet": 3, "ogrenim": ["ortaogretim", "onlisans"], "bolumler": null, "herhangi_bolum": true, "puan_turu": null, "taban_puan": null, "yas_ust": 40, "dogum_alt": null, "cinsiyet": "hepsi", "ehliyet": null, "boy_min": null, "ozel_kontenjan": null, "diger": [], "iller": null, "kaynak": "tablo", "sartlar_okundu": true}
    ]
   },
   {
@@ -191,7 +191,7 @@
    ],
    "pozisyon_bazli": true,
    "pozisyonlar": [
-    {"ad": "Bilişim Teknikeri", "adet": 2, "ogrenim": ["onlisans"], "bolumler": ["Bilgisayar Programcılığı", "Bilgisayar Teknolojisi"], "herhangi_bolum": false, "puan_turu": "P93", "taban_puan": 70, "yas_ust": 35, "dogum_alt": null, "cinsiyet": "erkek", "ehliyet": ["B"], "boy_min": {"erkek": 170}, "ozel_kontenjan": null, "diger": ["Vardiyalı çalışmaya engel hali olmamak"], "iller": null, "kaynak": "tablo"}
+    {"ad": "Bilişim Teknikeri", "adet": 2, "ogrenim": ["onlisans"], "bolumler": ["Bilgisayar Programcılığı", "Bilgisayar Teknolojisi"], "herhangi_bolum": false, "puan_turu": ["P93"], "taban_puan": 70, "yas_ust": 35, "dogum_alt": null, "cinsiyet": "erkek", "ehliyet": ["B"], "boy_min": {"erkek": 170}, "ozel_kontenjan": null, "diger": ["Vardiyalı çalışmaya engel hali olmamak"], "iller": null, "kaynak": "tablo", "sartlar_okundu": true}
    ]
   },
   {
@@ -215,7 +215,7 @@
    "basvuru_yolu": null,
    "pozisyon_bazli": false,
    "pozisyonlar": [
-    {"ad": null, "adet": null, "ogrenim": null, "bolumler": null, "herhangi_bolum": null, "puan_turu": null, "taban_puan": null, "yas_ust": null, "dogum_alt": null, "cinsiyet": null, "ehliyet": null, "boy_min": null, "ozel_kontenjan": null, "diger": [], "iller": null, "kaynak": "metin"}
+    {"ad": null, "adet": null, "ogrenim": null, "bolumler": null, "herhangi_bolum": null, "puan_turu": null, "taban_puan": null, "yas_ust": null, "dogum_alt": null, "cinsiyet": null, "ehliyet": null, "boy_min": null, "ozel_kontenjan": null, "diger": [], "iller": null, "kaynak": "metin", "sartlar_okundu": false}
    ]
   }
  ]

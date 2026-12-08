@@ -41,6 +41,8 @@ Yeni alanlar eklenir; **`null` = ilandan okunamadı (bilinmiyor)**, boş liste =
 - **`sartlar_okundu`** (pozisyon, bool): pozisyonun şart metni/satırı okunabildi (metinli PDF ya da güvenilir OCR).
   `true` iken **kısıt alanları** (`yas_ust`, `dogum_alt`, `ehliyet`, `boy_min`, `ozel_kontenjan`) `null` ise = "ilanda bu şart yok" (kısıt uygulanmaz).
   `false` iken `null` = okunamadı (bilinmiyor). **Gerekli alanlar** (`ogrenim`, `bolumler`/`herhangi_bolum`, `puan_turu`) için `null` her zaman bilinmiyor.
+- `bolumler_tam` (pozisyon, bool, isteğe bağlı): `false` = bölüm listesi kısaltılmış/eksik. Eşleştirmede bölüm listede yoksa yalnız `sartlar_okundu === true` ve `bolumler_tam !== false` iken *uymaz*; aksi halde *bilinmiyor* (eksik/OCR listesi yanlış "uymaz" üretmesin).
+- Boy: profilde boy girilmediyse kontrol yapılmaz (diğer profil alanları gibi). Özel kontenjan: profilde özel durum yoksa `ozel_kontenjan` dolu pozisyon *uymaz*.
 - `cinsiyet`: ilan susuyorsa `"hepsi"`.
 - `puan_turu`: **liste** (`["P94","P93"]`); değerler `P3, P93, P94, P10…, EKPSS`; KPSSP3 → P3.
 - `yas_ust` = başvurabilecek **en büyük tamamlanmış yaş (dahil)**: "N yaşını doldurmamış" → N-1; "N yaşından gün almamış" → N; "N yaşından büyük olmamak" / "N yaşını geçmemiş" → N.

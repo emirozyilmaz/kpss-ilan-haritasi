@@ -30,6 +30,7 @@ BEKLE = 1.5  # istekler arası saniye; siteyi yormamak için
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from ortak import il_bul, il_bul_metin, ilce_bul, normalize  # noqa: E402
 import tablo  # noqa: E402
+import sartlar  # noqa: E402
 
 oturum = requests.Session()
 oturum.headers["User-Agent"] = "kpss-ilan-takip/0.1 (kisisel kullanim)"
@@ -274,7 +275,7 @@ def siniflandir(kurum: str, metin: str, goruntu_orani: float = 0.0) -> dict:
             durum = "olasi"
             nedenler.append("KPSS P93 (önlisans puanı) isteniyor; kadro tablosu kontrol edilmeli")
         else:
-            return {"personel": True, "durum": "uygun_degil"}
+            return {"personel": True, "durum": "uygun_degil", "nedenler": [], "taranmis": False}
         if p93 and durum != "olasi" or (p93 and (onl or bil)):
             nedenler.append("KPSS P93 puanı isteniyor")
         if kismi_goruntu:
@@ -348,7 +349,7 @@ def _kayit(k: dict, yol: Path, sayfalar: list[str], b0: int, b1: int, parca: int
         metin = "\n".join(sayfalar[b0 : b1 + 1])
         goruntu = _bos_oran(sayfalar[b0 : b1 + 1])
     s = siniflandir(k["kurum"], metin, goruntu)
-    if not s.get("personel") or s.get("durum") == "uygun_degil":
+    if not s.get("personel"):
         return None
     # OCR ilk sayfada personel ipucu bulamadıysa geri kalanı okunmadı: personel ilanı değil
     if s["taranmis"] and str(yol) in OCR_KULLANILDI:
@@ -403,6 +404,21 @@ def _kayit(k: dict, yol: Path, sayfalar: list[str], b0: int, b1: int, parca: int
         kayit["il"] = None
     elif len(farkli) == 1 and kayit["il"] is None and t["il_durumu"] == "kesin":
         kayit["il"] = next(iter(farkli))
+    # v2: şartlar (docs/sema-v2.md); hata ilanı düşürmemeli
+    kayit["kapsam"] = "genel"
+    try:
+        kayit.update(sartlar.cikar(yol, sidx, metin, ocr_sayfa, k["kurum"]))
+    except Exception as e:  # noqa: BLE001
+        print(f"  ! şartlar çıkarılamadı ({yol.name}): {e}", file=sys.stderr)
+        kayit.update({
+            "kurum_turu": None, "kadro_turu": None, "basvuru_yolu": None, "pozisyon_bazli": False,
+            "pozisyonlar": [{
+                "ad": None, "adet": None, "ogrenim": None, "bolumler": None, "herhangi_bolum": None,
+                "puan_turu": None, "taban_puan": None, "yas_ust": None, "dogum_alt": None, "cinsiyet": None,
+                "ehliyet": None, "boy_min": None, "ozel_kontenjan": None, "diger": [], "iller": None,
+                "kaynak": "metin", "sartlar_okundu": False,
+            }],
+        })
     return kayit
 
 

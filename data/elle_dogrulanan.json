@@ -1,6 +1,6 @@
 [
  {
-  "_not": "Taranmış PDF; Tekniker (Bilgisayar) sütunu 7. sayfa görüntüsünden elle okundu (08.12.2026), otomatik tablo çıkarımı (tablo.py) ile de aynı sonuç alındı. Eşleme url + sayfa ile yapılır (birleşik PDF'in Tekniker parçası).",
+  "_not": "Taranmış PDF; Tekniker (Bilgisayar) sütunu 7. sayfa görüntüsünden elle okundu (08.12.2026), otomatik tablo çıkarımı (tablo.py) ile de aynı sonuç alındı. Eşleme url + sayfa ile yapılır (birleşik PDF'in Tekniker parçası). Pozisyonlar ve başvuru yolu altın setten (tests/altin, s.7-8 görüntüsünden okundu, 08.12.2026); bölüm listeleri kısaltılmış (bolumler_tam=false).",
   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261129-4-5.pdf",
   "durum": "uygun",
   "son_basvuru": "2026-12-09",
@@ -74,7 +74,261 @@
     "kaynak": "elle"
    }
   ],
-  "il_durumu": "kesin"
+  "il_durumu": "kesin",
+  "pozisyonlar": [
+   {
+    "ad": "Tekniker (Elektrik)",
+    "adet": 5,
+    "ogrenim": [
+     "onlisans"
+    ],
+    "bolumler": [
+     "Elektrik",
+     "Elektrik-Elektronik Teknolojisi",
+     "Endüstriyel Otomasyon Teknolojileri",
+     "Endüstriyel Elektronik"
+    ],
+    "bolumler_tam": false,
+    "herhangi_bolum": false,
+    "puan_turu": [
+     "P93"
+    ],
+    "taban_puan": 70,
+    "yas_ust": 34,
+    "dogum_alt": "1991-01-01",
+    "cinsiyet": "hepsi",
+    "ehliyet": null,
+    "boy_min": null,
+    "ozel_kontenjan": null,
+    "iller": [
+     {
+      "il": "Ankara",
+      "adet": 1,
+      "merkez": true
+     },
+     {
+      "il": "Gaziantep",
+      "adet": 1
+     },
+     {
+      "il": "İstanbul",
+      "adet": 2
+     },
+     {
+      "il": "Samsun",
+      "adet": 1
+     }
+    ],
+    "sartlar_okundu": true,
+    "kaynak": "elle",
+    "diger": [
+     "Bölüm listesi kısaltıldı; tam liste ilanda"
+    ]
+   },
+   {
+    "ad": "Tekniker (İnşaat)",
+    "adet": 5,
+    "ogrenim": [
+     "onlisans"
+    ],
+    "bolumler": [
+     "İnşaat",
+     "İnşaat Teknikerliği",
+     "İnşaat Teknolojisi"
+    ],
+    "bolumler_tam": false,
+    "herhangi_bolum": false,
+    "puan_turu": [
+     "P93"
+    ],
+    "taban_puan": 70,
+    "yas_ust": 34,
+    "dogum_alt": "1991-01-01",
+    "cinsiyet": "hepsi",
+    "ehliyet": null,
+    "boy_min": null,
+    "ozel_kontenjan": null,
+    "iller": [
+     {
+      "il": "Ankara",
+      "adet": 1
+     },
+     {
+      "il": "Gaziantep",
+      "adet": 1
+     },
+     {
+      "il": "İzmir",
+      "adet": 2
+     },
+     {
+      "il": "Zonguldak",
+      "adet": 1
+     }
+    ],
+    "sartlar_okundu": true,
+    "kaynak": "elle",
+    "diger": [
+     "Bölüm listesi kısaltıldı; tam liste ilanda"
+    ]
+   },
+   {
+    "ad": "Tekniker (İklimlendirme)",
+    "adet": 3,
+    "ogrenim": [
+     "onlisans"
+    ],
+    "bolumler": [
+     "İklimlendirme-Soğutma",
+     "Soğutma Tesisatçılığı",
+     "Soğutma Tesisatı",
+     "Soğutma ve Havalandırma",
+     "İklimlendirme Teknolojisi"
+    ],
+    "bolumler_tam": false,
+    "herhangi_bolum": false,
+    "puan_turu": [
+     "P93"
+    ],
+    "taban_puan": 70,
+    "yas_ust": 34,
+    "dogum_alt": "1991-01-01",
+    "cinsiyet": "hepsi",
+    "ehliyet": null,
+    "boy_min": null,
+    "ozel_kontenjan": null,
+    "iller": [
+     {
+      "il": "Adana",
+      "adet": 1
+     },
+     {
+      "il": "İstanbul",
+      "adet": 2
+     }
+    ],
+    "sartlar_okundu": true,
+    "kaynak": "elle",
+    "diger": [
+     "Bölüm listesi kısaltıldı; tam liste ilanda"
+    ]
+   },
+   {
+    "ad": "Tekniker (Tesisat)",
+    "adet": 2,
+    "ogrenim": [
+     "onlisans"
+    ],
+    "bolumler": [
+     "Doğalgaz, Isıtma ve Sıhhi Tesisat Teknolojisi",
+     "Sıhhi Tesisat",
+     "Sıhhi Tesisat ve Doğalgaz",
+     "Doğalgaz ve Isıtma",
+     "Tesisat Teknolojisi"
+    ],
+    "bolumler_tam": false,
+    "herhangi_bolum": false,
+    "puan_turu": [
+     "P93"
+    ],
+    "taban_puan": 70,
+    "yas_ust": 34,
+    "dogum_alt": "1991-01-01",
+    "cinsiyet": "hepsi",
+    "ehliyet": null,
+    "boy_min": null,
+    "ozel_kontenjan": null,
+    "iller": [
+     {
+      "il": "Antalya",
+      "adet": 1
+     },
+     {
+      "il": "İzmir",
+      "adet": 1
+     }
+    ],
+    "sartlar_okundu": true,
+    "kaynak": "elle",
+    "diger": [
+     "Bölüm listesi kısaltıldı; tam liste ilanda"
+    ]
+   },
+   {
+    "ad": "Tekniker (Bilgisayar)",
+    "adet": 8,
+    "ogrenim": [
+     "onlisans"
+    ],
+    "bolumler": [
+     "Bilgisayar Programcılığı",
+     "Bilgisayar Teknolojisi",
+     "Bilgisayar Destekli Tasarım ve Animasyon",
+     "Bilgisayar Operatörlüğü"
+    ],
+    "bolumler_tam": false,
+    "herhangi_bolum": false,
+    "puan_turu": [
+     "P93"
+    ],
+    "taban_puan": 70,
+    "yas_ust": 34,
+    "dogum_alt": "1991-01-01",
+    "cinsiyet": "hepsi",
+    "ehliyet": null,
+    "boy_min": null,
+    "ozel_kontenjan": null,
+    "iller": [
+     {
+      "il": "Ankara",
+      "adet": 1,
+      "merkez": true
+     },
+     {
+      "il": "Ağrı",
+      "adet": 1
+     },
+     {
+      "il": "İstanbul",
+      "adet": 1
+     },
+     {
+      "il": "Kırşehir",
+      "adet": 1
+     },
+     {
+      "il": "Konya",
+      "adet": 1
+     },
+     {
+      "il": "Ordu",
+      "adet": 1
+     },
+     {
+      "il": "Sinop",
+      "adet": 1
+     },
+     {
+      "il": "Van",
+      "adet": 1
+     }
+    ],
+    "sartlar_okundu": true,
+    "kaynak": "elle",
+    "diger": [
+     "Bölüm listesi kısaltıldı; tam liste ilanda"
+    ]
+   }
+  ],
+  "pozisyon_bazli": true,
+  "basvuru_yolu": [
+   {
+    "tur": "kariyer_kapisi",
+    "url": "https://kariyerkapisi.gov.tr/isealim",
+    "not": "e-Devlet 'Gelir İdaresi Başkanlığı - Kariyer Kapısı Kamu İşe Alım' hizmeti veya Kariyer Kapısı sitesi"
+   }
+  ],
+  "kadro_turu": "4/B sözleşmeli"
  },
  {
   "_not": "DKMP 20261204-4-16: s9 merkez tablosu görüntüsünden elle okundu (08.12.2026). Tekniker (Bilgisayar) 1 kadro, Genel Müdürlük (Ankara). Taşra tablosundaki Bilgisayar sütunu Mühendis grubunda (lisans). Otomatik aday iller (İstanbul, Bursa, Erzurum, Van, Malatya) başka pozisyonlara ait.",
