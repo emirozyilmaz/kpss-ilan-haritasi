@@ -133,9 +133,16 @@ def test_bolumler_tam_yalniz_false_yazilir():
 def test_dogum_alt_ay_adli():
     from sartlar import _dogum_alt
     for t in ("ocak ayının birinci günü itibarıyla 36 yaşından gün almamış olmak (1 Ocak 1991 ve sonrası doğumlu olanlar)",
-              "01 OCAK 1991 tarihinden sonra doğmuş olmak", "1 Ocak 1991 ve daha sonra doğanlar", "01.01.1991 ve sonrası doğumlu"):
+              "1 Ocak 1991 tarihinden itibaren doğanlar", "1 Ocak 1991 ve daha sonra doğanlar", "01.01.1991 ve sonrası doğumlu"):
         assert _dogum_alt(t) == {"1991-01-01"}, t
-    assert _dogum_alt("15 AĞUSTOS 1988 ve sonrası") == {"1988-08-15"}
+    # "tarihinden sonra doğmuş" tarihi kapsamaz -> ertesi gün
+    assert _dogum_alt("01 OCAK 1991 tarihinden sonra doğmuş olmak") == {"1991-01-02"}
+    assert _dogum_alt("01.01.1992 tarihinden sonra doğmuş olmak") == {"1992-01-02"}
+    assert _dogum_alt("15 AĞUSTOS 1988 ve sonrası doğanlar") == {"1988-08-15"}
+    # doğum bağlamı yoksa / takvimde olmayan tarih: alınmaz
+    assert _dogum_alt("15 Mart 2012 ve sonrası mezun olanlar") == set()
+    assert _dogum_alt("1 Ocak 1991 tarihinden sonra doğrudan atanmış") == set()
+    assert _dogum_alt("31.02.1990 ve sonrası doğanlar") == set()
     assert _dogum_alt("1 Ocak 1991 tarihinde göreve başlamış olmak") == set()
 
 

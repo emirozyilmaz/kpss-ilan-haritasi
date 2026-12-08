@@ -28,7 +28,7 @@ Yeni alanlar eklenir; **`null` = ilandan okunamadı (bilinmiyor)**, boş liste =
 | `puan_turu` | str \| null | "P3", "P93", "P94", "KPSSP10"… |
 | `taban_puan` | number \| null | |
 | `yas_ust` | int \| null | En büyük tamamlanmış yaş, dahil (bkz. Netleştirmeler). `dogum_alt` varsa o esas. |
-| `dogum_alt` | "YYYY-MM-DD" \| null | "01.01.1991 ve sonrası doğumlu" / "1 Ocak 1991 ve sonrası" / "1 Ocak 1991 tarihinden sonra doğmuş" (hepsi tarih dahil). |
+| `dogum_alt` | "YYYY-MM-DD" \| null | "01.01.1991 ve sonrası doğumlu" / "1 Ocak 1991 ve sonrası" / "… tarihinden itibaren doğan" → tarih dahil; "01.01.1992 tarihinden sonra doğmuş" → ertesi gün (1992-01-02). Doğum bağlamı (doğan/doğmuş/doğumlu) şart; takvimde olmayan tarih alınmaz. |
 | `cinsiyet` | `"kadin" \| "erkek" \| "hepsi" \| null` | |
 | `ehliyet` | [str] \| null | ["B"], ["D","E"]… |
 | `boy_min` | `{"erkek": int?, "kadin": int?}` \| null | cm |

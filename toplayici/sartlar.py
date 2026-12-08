@@ -8,6 +8,7 @@ Kurala/kuruma özel kod yoktur; kurallar genel kalıplara dayanır.
 """
 from __future__ import annotations
 
+import datetime as dt
 import re
 from pathlib import Path
 
@@ -171,22 +172,32 @@ def _yas_notu(metin: str, yas: int | None) -> str | None:
 _AYLAR = {"ocak": 1, "şubat": 2, "subat": 2, "mart": 3, "nisan": 4, "mayıs": 5, "mayis": 5, "haziran": 6, "temmuz": 7,
           "ağustos": 8, "agustos": 8, "eylül": 9, "eylul": 9, "ekim": 10, "kasım": 11, "kasim": 11, "aralık": 12, "aralik": 12}
 _AY_RE = "|".join(sorted(_AYLAR, key=len, reverse=True))
-_SONRA = r"(?:ve|veya)\s+(?:daha\s+)?(?:sonra\w*)"
+# doğum bağlamı şart: "… ve sonra(sı/ki tarihlerde) doğan/doğmuş/doğumlu" ("mezun", "doğrudan", "doğal" eşleşmez)
+_DOG = r"do[gğ](?:um|an|mu[sş]|du)"
+_SONRA = r"(?:ve|veya)\s+(?:daha\s+)?(?:sonra\w*)(?=[^.;:]{0,40}?" + _DOG + r")"
 _DOGUM_SAYISAL = re.compile(r"(\d{1,2})\s*[./]\s*(\d{1,2})\s*[./]\s*(\d{4})\s*(?:tarih(?:i|li)?\s*)?" + _SONRA)
 _DOGUM_AYLI = re.compile(r"(\d{1,2})\s*(" + _AY_RE + r")\s*(\d{4})\s*(?:tarih(?:i|li)?\s*)?" + _SONRA)
-# "1 Ocak 1991 tarihinden sonra doğmuş/doğan" (tarih dahil sayılır: sayısal kuralla aynı, bkz. docs/sema-v2.md)
-_DOGUM_AYLI2 = re.compile(r"(\d{1,2})\s*(" + _AY_RE + r")\s*(\d{4})\s*tarihinden\s+(?:itibaren|sonra)\s+doğ")
+# "… tarihinden itibaren doğan" tarihi kapsar; "… tarihinden sonra doğmuş" kapsamaz (bkz. docs/sema-v2.md)
+_TARIHTEN = r"\s*tarihinden\s+(itibaren|sonra)\s+" + _DOG
+_DOGUM_AYLI2 = re.compile(r"(\d{1,2})\s*(" + _AY_RE + r")\s*(\d{4})" + _TARIHTEN)
+_DOGUM_SAYISAL2 = re.compile(r"(\d{1,2})\s*[./]\s*(\d{1,2})\s*[./]\s*(\d{4})" + _TARIHTEN)
 
 
 def _dogum_alt(metin: str) -> set[str]:
     n = normalize(metin or "")
     s = set()
-    adaylar = [(m.group(1), m.group(2), m.group(3)) for m in _DOGUM_SAYISAL.finditer(n)]
-    for rx in (_DOGUM_AYLI, _DOGUM_AYLI2):
-        adaylar += [(m.group(1), str(_AYLAR[m.group(2)]), m.group(3)) for m in rx.finditer(n)]
-    for g, a, y in adaylar:
-        if 1 <= int(a) <= 12 and 1 <= int(g) <= 31 and 1950 <= int(y) <= 2015:
-            s.add(f"{int(y):04d}-{int(a):02d}-{int(g):02d}")
+    # (gün, ay, yıl, hariç?) — "tarihinden sonra doğmuş" lafzen tarihi kapsamaz: bir gün sonrası alınır (yanlış "uyar" olmasın)
+    adaylar = [(m.group(1), m.group(2), m.group(3), False) for m in _DOGUM_SAYISAL.finditer(n)]
+    adaylar += [(m.group(1), str(_AYLAR[m.group(2)]), m.group(3), False) for m in _DOGUM_AYLI.finditer(n)]
+    adaylar += [(m.group(1), str(_AYLAR[m.group(2)]), m.group(3), m.group(4) == "sonra") for m in _DOGUM_AYLI2.finditer(n)]
+    adaylar += [(m.group(1), m.group(2), m.group(3), m.group(4) == "sonra") for m in _DOGUM_SAYISAL2.finditer(n)]
+    for g, a, y, haric in adaylar:
+        if 1950 <= int(y) <= 2015:
+            try:  # takvimde olmayan tarih (31 Şubat, OCR hatası) alınmaz
+                d = dt.date(int(y), int(a), int(g))
+            except ValueError:
+                continue
+            s.add((d + dt.timedelta(days=1) if haric else d).isoformat())
     return s
 
 

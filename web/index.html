@@ -710,6 +710,11 @@ function basvuruHtml(i,url){
     b.forEach(function(x){
       if(!x||!x.tur) return;
       var ad=BAS[x.tur]||"Başvuru", u=x.url?guvenliUrl(x.url):null;
+      // OCR'dan bozuk adres (ör. "kariyerkapisi.gov.tı") tıklanır bağlantı olmasın: alan adı ASCII ve geçerli olmalı;
+      // Kariyer Kapısı türünde yalnız kariyerkapisi.gov.tr ya da (eski adres) *.cbiko.gov.tr
+      if(u){try{var hn=new URL(u).hostname;
+        if(!/^[a-z0-9-]+(\.[a-z0-9-]+)*\.[a-z]{2,}$/.test(hn)||(x.tur==="kariyer_kapisi"&&!/(^|\.)(kariyerkapisi|cbiko)\.gov\.tr$/.test(hn))) u=null;
+      }catch(e){u=null;}}
       var ilanSayfasi=x.tur==="kariyer_kapisi"&&/IlanDetay/i.test(u||"");
       if(u) h+='<a class="btn" href="'+esc(u)+'" target="_blank" rel="noopener">'+(ilanSayfasi?"Kariyer Kapısı ilan sayfası":"Başvuru: "+esc(ad))+'</a>';
       else h+='<span class="btn bilgi">Başvuru: '+esc(ad)+(x.not?" — "+esc(x.not):"")+'</span>';

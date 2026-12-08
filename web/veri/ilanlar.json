@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-08T15:13+03:00",
+ "guncelleme": "2026-12-08T15:27+03:00",
  "surum": 2,
  "ilanlar": [
   {
@@ -1737,8 +1737,8 @@
       "B"
      ],
      "boy_min": {
-      "kadin": 160,
-      "erkek": 167
+      "erkek": 167,
+      "kadin": 160
      },
      "ozel_kontenjan": null,
      "diger": [],
@@ -2467,8 +2467,8 @@
       "B"
      ],
      "boy_min": {
-      "kadin": 160,
-      "erkek": 167
+      "erkek": 167,
+      "kadin": 160
      },
      "ozel_kontenjan": null,
      "diger": [],
@@ -2500,8 +2500,8 @@
       "B"
      ],
      "boy_min": {
-      "kadin": 160,
-      "erkek": 167
+      "erkek": 167,
+      "kadin": 160
      },
      "ozel_kontenjan": null,
      "diger": [],
@@ -2536,8 +2536,8 @@
       "B"
      ],
      "boy_min": {
-      "kadin": 160,
-      "erkek": 167
+      "erkek": 167,
+      "kadin": 160
      },
      "ozel_kontenjan": null,
      "diger": [],
@@ -2737,8 +2737,8 @@
       "B"
      ],
      "boy_min": {
-      "kadin": 160,
-      "erkek": 167
+      "erkek": 167,
+      "kadin": 160
      },
      "ozel_kontenjan": null,
      "diger": [],
@@ -5274,8 +5274,8 @@
       "B"
      ],
      "boy_min": {
-      "kadin": 160,
-      "erkek": 167
+      "erkek": 167,
+      "kadin": 160
      },
      "ozel_kontenjan": null,
      "diger": [],
@@ -8790,8 +8790,8 @@
       "C"
      ],
      "boy_min": {
-      "kadin": 160,
-      "erkek": 167
+      "erkek": 167,
+      "kadin": 160
      },
      "ozel_kontenjan": null,
      "diger": [],
@@ -9500,8 +9500,8 @@
       "B"
      ],
      "boy_min": {
-      "kadin": 160,
-      "erkek": 167
+      "erkek": 167,
+      "kadin": 160
      },
      "ozel_kontenjan": null,
      "diger": [],
@@ -9978,7 +9978,7 @@
      "puan_turu": null,
      "taban_puan": null,
      "yas_ust": 34,
-     "dogum_alt": null,
+     "dogum_alt": "1992-01-02",
      "cinsiyet": null,
      "ehliyet": null,
      "boy_min": null,
@@ -10035,7 +10035,7 @@
      "puan_turu": null,
      "taban_puan": 80,
      "yas_ust": 34,
-     "dogum_alt": null,
+     "dogum_alt": "1992-01-02",
      "cinsiyet": null,
      "ehliyet": null,
      "boy_min": null,
