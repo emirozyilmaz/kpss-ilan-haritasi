@@ -26,6 +26,14 @@ yalnız yeni günleri indirir. İstekler arası 1,5 sn beklenir.
 Kayıt sayısı 0 ise ya da bir adım hata verirse yayın yapılmaz, önceki site kalır. Elle çalıştırmak için:
 Actions → "İlanları güncelle ve yayınla" → Run workflow.
 
+### Kariyer Kapısı yerel toplama
+
+`api.kariyerkapisi.gov.tr` GitHub'ın yurt dışı sunucularına yanıt vermiyor. Bu yüzden Kariyer Kapısı ilanları
+kullanıcının bilgisayarında (Türkiye) ayrı bir klonda (`D:\projects\kpss-kk`) Görev Zamanlayıcı ile saatlik (xx:05)
+toplanır: `araclar/kk_yerel.ps1` → `data/kk_ilanlar.json` + `data/kk_durum.json` commit/push. CI önce kendisi dener;
+olmazsa depodaki dosyayı **6 saatten yeniyse** kullanır, değilse KK verisi atlanır. Günlük: `kpss-kk/kk-log.txt`.
+Görev adı: `KPSS Kariyer Kapisi` (`schtasks /Query /TN "KPSS Kariyer Kapisi"`).
+
 ## Kaynaklar ve durumları
 
 | Kaynak | Durum |

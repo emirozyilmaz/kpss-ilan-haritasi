@@ -65,15 +65,33 @@ jobs:
           sinir=$(date -d '75 days ago' +%Y%m%d)
           for d in data/raw/rg/*/; do n=$(basename "$d"); [[ "$n" =~ ^[0-9]{8}$ && "$n" < "$sinir" ]] && rm -rf "$d"; done || true
 
-      # Kariyer Kapısı: başarısız olursa (403/WAF/ağ) RG yayını engellenmez. Betik yarım veri yazmaz;
-      # Başarısızsa bu çalıştırmada KK verisi tamamen atlanır (depodaki eski data/kk_ilanlar.json bayat olabilir: silinir).
-      # Ayrıntı önbelleği data/raw/kk (aşağıdaki cache'e dahil).
-      - name: Kariyer Kapısı ilanlarını topla (başarısız olabilir)
+      # Kariyer Kapısı API'si GitHub'ın yurt dışı sunucularına yanıt vermiyor (zaman aşımı). Asıl toplama
+      # kullanıcının bilgisayarında saatlik Görev Zamanlayıcı ile yapılır (araclar/kk_yerel.ps1): data/kk_ilanlar.json
+      # + data/kk_durum.json ("zaman") depoya gönderilir. CI önce kendisi dener; olmazsa depodaki dosya
+      # 6 saatten yeniyse onu kullanır, değilse KK verisi atlanır (bayat ilan yayımlanmaz). RG yayını hiçbir durumda engellenmez.
+      - name: Kariyer Kapısı ilanları (CI dener, olmazsa yereldeki taze dosya)
         continue-on-error: true
         run: |
-          if ! python -I -X utf8 toplayici/kariyerkapisi.py; then
-            echo "::warning::Kariyer Kapısı atlandı; yalnız Resmî Gazete yayımlanıyor"
-            rm -f data/kk_ilanlar.json
+          if timeout 150 python -I -X utf8 toplayici/kariyerkapisi.py; then
+            echo "Kariyer Kapısı CI'dan toplandı"
+          else
+            git checkout -- data/kk_ilanlar.json 2>/dev/null || true
+            if python -I -X utf8 - <<'EOF'
+          import datetime as dt, json, sys
+          try:
+              z = dt.datetime.fromisoformat(json.load(open("data/kk_durum.json", encoding="utf-8"))["zaman"])
+          except Exception as e:
+              sys.exit(f"kk_durum.json okunamadı: {e}")
+          yas = dt.datetime.now(dt.timezone.utc) - z
+          print(f"Yerel KK verisi {yas} önce toplandı")
+          sys.exit(0 if yas <= dt.timedelta(hours=6) else 1)
+          EOF
+            then
+              echo "::notice::Kariyer Kapısı: yerel bilgisayarda toplanan taze dosya kullanılıyor"
+            else
+              echo "::warning::Kariyer Kapısı verisi bayat ya da yok; yalnız Resmî Gazete yayımlanıyor"
+              rm -f data/kk_ilanlar.json
+            fi
           fi
 
       - name: PDF önbelleğini kaydet (günün ilk çalıştırması)
