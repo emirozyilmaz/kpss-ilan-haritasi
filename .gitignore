@@ -1,0 +1,7 @@
+data/raw/
+__pycache__/
+*.pyc
+tessdata/
+.agents/
+.claude/
+skills-lock.json

@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>KPSS önlisans ilanları</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<style>
+:root{
+  --bg:#f3f5f8; --panel:#ffffff; --text:#1b2330; --muted:#566172; --border:#cfd5de;
+  --accent:#1457c4; --on-accent:#ffffff; --focus:#0a47a8;
+  --warn-bg:#fff3cd; --warn-text:#5c4300;
+  --yesil-bg:#dcf5e3; --yesil:#14652c;
+  --kirmizi-bg:#fde2e2; --kirmizi:#9b1c1c;
+  --turuncu-bg:#ffeacc; --turuncu:#8a4500;
+  --notr-bg:#e6eaf0; --notr:#2f3a4b;
+  --gri-bg:#e6eaf0; --gri:#4b5565;
+  --h0:#e3e6ea; --h1:#cfe0fa; --h2:#9fc2f3; --h3:#5f96e6; --h4:#2563c9; --h5:#123e8c;
+  --stroke:#6b7585; --sel:#e11d48;
+  color-scheme:light dark;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#12161c; --panel:#1b212a; --text:#e8ebf0; --muted:#a3afbf; --border:#3a4454;
+    --accent:#7db0ff; --on-accent:#0b1730; --focus:#a9ccff;
+    --warn-bg:#3a3010; --warn-text:#ffe08a;
+    --yesil-bg:#123a22; --yesil:#8ee6a8;
+    --kirmizi-bg:#4a1a1a; --kirmizi:#ffb4b4;
+    --turuncu-bg:#4a2c0a; --turuncu:#ffcf99;
+    --notr-bg:#2a3441; --notr:#d5dde8;
+    --gri-bg:#2a3441; --gri:#b8c2d0;
+    --h0:#262d38; --h1:#1e3556; --h2:#24508f; --h3:#2f6ccc; --h4:#5b97f2; --h5:#a9ccff;
+    --stroke:#7b8594; --sel:#fb7185;
+  }
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;height:100%;max-width:100%;overflow:hidden}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.4;font-size:1rem}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.gizli-okuyucu{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+#app{display:flex;flex-direction:column;height:100vh;height:100dvh;min-width:0}
+#sol{display:contents}
+header{background:var(--panel);padding:6px 14px 4px;min-width:0}
+h1{font-size:1.2rem;line-height:1.25;margin:0}
+#durumSatiri{margin:1px 0 0;font-size:.875rem;color:var(--muted)}
+.uyari{margin:0;padding:3px 14px;background:var(--warn-bg);color:var(--warn-text);font-size:.8125rem;border-bottom:1px solid var(--border)}
+#ornekUyari,#hata{display:none;margin:0;padding:6px 14px;background:var(--warn-bg);color:var(--warn-text);font-size:.875rem}
+
+.kontrol{background:var(--panel);padding:6px 14px 8px;border-bottom:1px solid var(--border);display:grid;gap:6px;min-width:0}
+.segment{display:flex;border:1px solid var(--border);border-radius:10px;overflow:hidden;background:var(--bg)}
+.segment button{flex:1 1 0;min-height:44px;min-width:0;padding:0 6px;border:0;border-right:1px solid var(--border);background:transparent;cursor:pointer;font-size:.9375rem;white-space:nowrap}
+.segment button:last-child{border-right:0}
+.segment button:first-child{flex-grow:1.6}
+.segment button[aria-pressed="true"]{background:var(--accent);color:var(--on-accent);font-weight:700}
+.segment button:focus-visible{outline-offset:-3px}
+.satir2{display:flex;gap:8px;min-width:0}
+.satir2 input,.satir2 select{min-height:44px;border:1px solid var(--border);border-radius:10px;background:var(--bg);padding:0 10px;min-width:0;font-size:1rem}
+.satir2 input{flex:1 1 0}
+.satir2 select{flex:0 1 44%;max-width:44%}
+#takipFiltre{display:none;min-height:44px;border:1px solid var(--border);border-radius:10px;background:var(--bg);padding:0 12px;cursor:pointer;text-align:left}
+#takipFiltre[aria-pressed="true"]{background:var(--accent);color:var(--on-accent);font-weight:700;border-color:var(--accent)}
+#cipSatiri{display:none}
+#cipSatiri.var{display:flex}
+.cip-il{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border:1px solid var(--accent);border-radius:999px;background:var(--panel);color:var(--accent);font-weight:600;cursor:pointer}
+
+.panel{min-height:0;min-width:0}
+#listePnl{flex:1 1 0;overflow-y:auto;overflow-x:hidden;padding:10px 12px 14px;-webkit-overflow-scrolling:touch}
+#haritaPnl{flex:1 1 0;position:relative;background:var(--bg)}
+#harita{position:absolute;inset:0;background:var(--bg)}
+.panel.gizli{display:none}
+
+.sekmeler{display:flex;flex:0 0 auto;background:var(--panel);border-top:1px solid var(--border);padding-bottom:env(safe-area-inset-bottom)}
+.sekmeler [role=tab]{flex:1 1 0;min-height:48px;border:0;background:transparent;cursor:pointer;position:relative;font-size:.9375rem;color:var(--muted)}
+.sekmeler [role=tab][aria-selected="true"]{color:var(--accent);font-weight:700}
+.sekmeler [role=tab][aria-selected="true"]::after{content:"";position:absolute;inset:0 18% auto;border-block-start:3px solid var(--accent)}
+.sekmeler .say[hidden]{display:none}
+.sekmeler .say{display:inline-block;min-width:1.4em;margin-left:4px;padding:0 6px;border-radius:999px;background:var(--notr-bg);color:var(--notr);font-size:.75rem}
+
+.baslik2{margin:2px 2px 8px;font-size:.9375rem;color:var(--muted);font-weight:600}
+.kart{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:8px 12px 10px;margin:0 0 8px;overflow-wrap:anywhere}
+.kart.eski{opacity:.8}
+.rozetler{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.rozet{display:inline-flex;align-items:center;min-height:26px;padding:0 10px;border-radius:999px;font-size:.8125rem;font-weight:700;white-space:nowrap}
+.r-kirmizi{background:var(--kirmizi-bg);color:var(--kirmizi)}
+.r-turuncu{background:var(--turuncu-bg);color:var(--turuncu)}
+.r-notr{background:var(--notr-bg);color:var(--notr)}
+.r-soluk{background:transparent;color:var(--muted);border:1px solid var(--border)}
+.d-uygun{background:var(--yesil-bg);color:var(--yesil)}
+.d-olasi{background:var(--turuncu-bg);color:var(--turuncu)}
+.d-incelenmeli{background:var(--gri-bg);color:var(--gri)}
+.tarih{font-size:.8125rem;color:var(--muted)}
+.kart h3{margin:6px 0 0;font-size:1.0625rem;line-height:1.3}
+.kurum{margin:1px 0 0;font-size:.875rem;color:var(--muted)}
+.yer{margin:6px 0 0;font-size:.875rem}
+.yer summary{cursor:pointer;min-height:44px;display:flex;align-items:center}
+.yer .tam{margin:4px 0 0;padding-left:18px;color:var(--muted)}
+.yer-not{color:var(--muted)}
+.sartlar{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin:6px 0 0}
+.cipler{display:contents;margin:0;padding:0;list-style:none}
+.cipler li{padding:2px 9px;border-radius:6px;background:var(--notr-bg);color:var(--notr);font-size:.8125rem;font-weight:600}
+.cipler li.uyari-cip{background:var(--turuncu-bg);color:var(--turuncu)}
+.neden{font-size:.875rem}
+.neden[open]{flex-basis:100%}
+.neden summary{cursor:pointer;color:var(--accent);min-height:44px;display:flex;align-items:center}
+.neden ul{margin:2px 0 0;padding-left:18px}
+.dogrulanmadi{margin:0 0 6px;font-size:.8125rem;color:var(--turuncu);font-weight:600}
+.islem{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--accent);background:transparent;color:var(--accent);text-decoration:none;font-weight:600;font-size:.9375rem;cursor:pointer;white-space:nowrap}
+.btn.birincil{background:var(--accent);color:var(--on-accent);flex:1 1 auto}
+.btn.takip{width:44px;padding:0;font-size:1.4rem;line-height:1;border-color:var(--border);color:var(--muted)}
+.btn.takip[aria-pressed="true"]{color:var(--accent);border-color:var(--accent)}
+.btn.takip[aria-pressed="true"]::before{content:"\2605"}
+.btn.takip[aria-pressed="false"]::before{content:"\2606"}
+.bos{color:var(--muted);padding:18px 4px;text-align:center}
+.dolan{display:flex;align-items:center;gap:10px;min-height:44px;margin:4px 2px;cursor:pointer;font-size:.9375rem}
+.dolan input{width:24px;height:24px;flex:none;accent-color:var(--accent)}
+.bolum{margin:14px 2px 8px;padding-top:10px;border-top:1px solid var(--border);font-size:.9375rem;font-weight:700}
+
+.leaflet-bottom .leaflet-control.lejant{margin-bottom:44px}
+.lejant{background:var(--panel);color:var(--text);padding:6px 8px;border-radius:8px;border:1px solid var(--border);font-size:.8125rem;line-height:1.6}
+.lejant i{display:inline-block;width:16px;height:12px;margin-right:6px;vertical-align:-1px;border:1px solid var(--stroke)}
+.leaflet-container{background:var(--bg);font:inherit}
+.leaflet-bar a{width:44px!important;height:44px!important;line-height:44px!important;font-size:22px!important}
+.leaflet-tooltip{font-size:.875rem;font-weight:600;color:#1b2330}
+
+@media (min-width:800px){
+  #app{display:grid;grid-template-columns:minmax(380px,460px) minmax(0,1fr);grid-template-rows:minmax(0,1fr)}
+  #sol{display:flex;flex-direction:column;min-height:0;min-width:0;border-right:1px solid var(--border)}
+  #listePnl{flex:1 1 0}
+  #haritaPnl{grid-column:2;grid-row:1}
+  .sekmeler{display:none}
+  #takipFiltre{display:block}
+  .panel.gizli{display:block}
+}
+@media (max-width:799.98px){
+  .sekmeler{order:9}
+}
+</style>
+</head>
+<body>
+<div id="app">
+  <div id="sol">
+    <header>
+      <h1>KPSS önlisans ilanları</h1>
+      <p id="durumSatiri">Yükleniyor…</p>
+    </header>
+    <p class="uyari">Başvurmadan önce resmî ilanı okuyun.</p>
+    <p id="ornekUyari">Örnek veri gösteriliyor: gerçek ilan dosyası bulunamadı.</p>
+    <p id="hata" role="alert"></p>
+    <div class="kontrol">
+      <div class="segment" role="group" aria-label="Uygunluk süzgeci">
+        <button type="button" data-d="uygun" aria-pressed="true">Bölümüme uygun</button>
+        <button type="button" data-d="olasi" aria-pressed="false">Olası</button>
+        <button type="button" data-d="tumu" aria-pressed="false">Tümü</button>
+      </div>
+      <div class="satir2">
+        <input type="search" id="ara" placeholder="Kurum veya il ara" aria-label="Kurum veya il ara" autocomplete="off">
+        <select id="ilSec" aria-label="İl seç"><option value="">İl seç</option></select>
+      </div>
+      <button type="button" id="takipFiltre" aria-pressed="false">&#9733; Takip listem</button>
+      <div id="cipSatiri"></div>
+    </div>
+    <div class="panel" id="listePnl" role="tabpanel" aria-labelledby="tabListe" tabindex="-1"></div>
+  </div>
+  <div class="panel gizli" id="haritaPnl" role="tabpanel" aria-labelledby="tabHarita">
+    <div id="harita" aria-label="Türkiye il haritası"></div>
+  </div>
+  <div class="sekmeler" role="tablist" aria-label="Görünüm">
+    <button type="button" role="tab" id="tabListe" aria-controls="listePnl" aria-selected="true" tabindex="0">Liste</button>
+    <button type="button" role="tab" id="tabHarita" aria-controls="haritaPnl" aria-selected="false" tabindex="-1">Harita</button>
+    <button type="button" role="tab" id="tabTakip" aria-controls="listePnl" aria-selected="false" tabindex="-1">Takip<span class="say" id="takipSay" hidden></span></button>
+  </div>
+</div>
+<div class="gizli-okuyucu" id="durumOkuyucu" role="status" aria-live="polite"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+(function(){
+"use strict";
+
+var KARIYER="https://kariyerkapisi.gov.tr/isealim";
+var ALIAS={"afyonkarahisar":"afyon"};
+var TK="kpss.takip";
+
+// Türkçe duyarsız anahtar: İ/I/ı/i ve aksanlı harfler tek biçime iner.
+function anahtar(s){
+  if(s==null) return "";
+  var t=String(s).trim().toLocaleLowerCase("tr");
+  t=t.replace(/ı/g,"i").replace(/ç/g,"c").replace(/ğ/g,"g").replace(/ö/g,"o").replace(/ş/g,"s").replace(/ü/g,"u").replace(/[âä]/g,"a").replace(/[îï]/g,"i").replace(/û/g,"u")
+     .replace(/i̇/g,"i");
+  return ALIAS[t]||t;
+}
+function esc(s){
+  return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});
+}
+function guvenliUrl(u,sayfa){
+  try{
+    var x=new URL(u);
+    if(x.protocol!=="https:"&&x.protocol!=="http:") return null;
+    var s=Array.isArray(sayfa)?sayfa[0]:sayfa;
+    if(s!=null&&/^\d+$/.test(String(s))) x.hash="page="+s;
+    return x.href;
+  }catch(e){return null;}
+}
+function $(id){return document.getElementById(id);}
+function cssVar(n){return getComputedStyle(document.documentElement).getPropertyValue(n).trim();}
+
+// ---- Tarih (Europe/Istanbul günü) ----
+var gunBicim=new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/Istanbul",year:"numeric",month:"2-digit",day:"2-digit"});
+function istGun(d){return gunBicim.format(d);}
+function gunNo(iso){
+  var m=/^(\d{4})-(\d{2})-(\d{2})/.exec(iso);
+  return m?Date.UTC(+m[1],+m[2]-1,+m[3])/864e5:NaN;
+}
+function trTarih(iso){
+  var m=/^(\d{4})-(\d{2})-(\d{2})/.exec(iso||"");
+  return m?m[3]+"."+m[2]+"."+m[1]:String(iso||"");
+}
+function kalanGun(i){
+  if(!i.son_basvuru) return null;
+  var n=gunNo(String(i.son_basvuru).slice(0,10));
+  if(isNaN(n)) return null;
+  return Math.round(n-gunNo(istGun(new Date())));
+}
+function dolduMu(i){var k=kalanGun(i);return k!==null&&k<0;}
+function geriSayim(i){
+  var k=kalanGun(i);
+  if(k===null) return {c:"r-notr",t:"Tarih ilanda"};
+  if(k<0) return {c:"r-soluk",t:"Süresi doldu"};
+  if(k===0) return {c:"r-kirmizi",t:"Bugün kapanıyor"};
+  if(k===1) return {c:"r-kirmizi",t:"Yarın kapanıyor"};
+  if(k<=7) return {c:"r-turuncu",t:k+" gün kaldı"};
+  return {c:"r-notr",t:k+" gün kaldı"};
+}
+function guncellemeMetni(iso){
+  var t=iso?new Date(iso):null;
+  if(!t||isNaN(t)) return "Güncelleme zamanı bilinmiyor";
+  var n=Math.max(0,Math.round(gunNo(istGun(new Date()))-gunNo(istGun(t))));
+  var s=new Intl.RelativeTimeFormat("tr",{numeric:"auto"}).format(-n,"day");
+  return s.charAt(0).toLocaleUpperCase("tr")+s.slice(1)+" güncellendi";
+}
+
+// ---- Takip (localStorage, hata toleranslı) ----
+var bellekTakip=null;
+function takipOku(){
+  if(bellekTakip) return bellekTakip;
+  try{var v=JSON.parse(localStorage.getItem(TK)||"[]");return Array.isArray(v)?v:[];}catch(e){return [];}
+}
+function takipYaz(a){
+  bellekTakip=a;
+  try{localStorage.setItem(TK,JSON.stringify(a));}catch(e){}
+}
+function takipte(id){return takipOku().indexOf(id)>=0;}
+
+// ---- Durum ----
+var tumIlanlar=[], ornek=false, geoLayer=null, ilKatman={}, harita=null, haritaSigdi=false;
+var durumSeg="uygun", secili=null, takipModu=false, sekme="liste", dolanGoster=false, ilSayi={};
+
+function yukle(){
+  return fetch("veri/ilanlar.json",{cache:"no-cache"}).then(function(r){
+    if(!r.ok) throw new Error("yok");
+    return r.json();
+  }).catch(function(){
+    ornek=true;
+    return fetch("veri/ilanlar.ornek.json",{cache:"no-cache"}).then(function(r){
+      if(!r.ok) throw new Error("Örnek veri de yüklenemedi ("+r.status+")");
+      return r.json();
+    });
+  });
+}
+
+// Her ilan için il anahtarları: kesin -> iller[], aksi halde tek il. Aday iller ayrı tutulur.
+function hazirla(i){
+  var kes={}, ad={}, ilAdlari={};
+  var iller=Array.isArray(i.iller)?i.iller:[];
+  if(i.il_durumu==="kesin" && iller.length){
+    iller.forEach(function(x){var k=anahtar(x.il);if(k){kes[k]=true;ilAdlari[k]=x.il;}});
+  } else if(i.il){
+    var k0=anahtar(i.il); kes[k0]=true; ilAdlari[k0]=i.il;
+  }
+  if(i.il_durumu==="aday"){
+    iller.forEach(function(x){var k=anahtar(x.il);if(k&&!kes[k]) ad[k]=true;});
+  }
+  i._k=Object.keys(kes); i._ad=Object.keys(ad);
+  i._ara=anahtar([i.kurum,i.baslik,i.il,i.ilce,iller.map(function(x){return x.il;}).join(" ")].join(" "));
+}
+
+function sirala(a){
+  function rank(i){var k=kalanGun(i);return k===null?1:(k<0?2:0);}
+  return a.slice().sort(function(x,y){
+    var rx=rank(x), ry=rank(y);
+    if(rx!==ry) return rx-ry;
+    if(rx===0) return String(x.son_basvuru).localeCompare(String(y.son_basvuru));
+    if(rx===2) return String(y.son_basvuru).localeCompare(String(x.son_basvuru));
+    return 0;
+  });
+}
+
+function tabanListe(){
+  var q=anahtar($("ara").value);
+  return tumIlanlar.filter(function(i){
+    if(durumSeg==="uygun"&&i.durum!=="uygun") return false;
+    if(durumSeg==="olasi"&&i.durum!=="olasi") return false;
+    if(!dolanGoster&&dolduMu(i)) return false;
+    if(q&&i._ara.indexOf(q)<0) return false;
+    return true;
+  });
+}
+
+// ---- Kart ----
+var DURUM={uygun:["d-uygun","Bölümüne uygun"],olasi:["d-olasi","Kontrol et"],incelenmeli:["d-incelenmeli","Okunamadı"]};
+
+function uygunPozisyon(i){
+  var iller=Array.isArray(i.iller)?i.iller:[];
+  for(var j=0;j<iller.length;j++) if(iller[j].uygun_pozisyon===true&&iller[j].pozisyon) return iller[j].pozisyon;
+  return null;
+}
+function kadro(x){return (typeof x.adet==="number"&&x.adet>0)?x.adet:1;}
+function ilEtiket(x){return x.il+(x.merkez?" (Merkez)":"");}
+function yerHtml(i){
+  var iller=Array.isArray(i.iller)?i.iller:[];
+  if(i.il_durumu==="kesin"&&iller.length){
+    var topl=iller.reduce(function(s,x){return s+kadro(x);},0);
+    var ilk=iller.slice(0,3).map(ilEtiket).join(", ")+(iller.length>3?" +"+(iller.length-3):"");
+    return '<details class="yer"><summary>'+esc(iller.length+" il · "+topl+" kadro: "+ilk)+'</summary><ul class="tam">'+
+      iller.map(function(x){return "<li>"+esc(ilEtiket(x)+" · "+kadro(x)+" kadro")+"</li>";}).join("")+"</ul></details>";
+  }
+  if(i.il_durumu==="aday"&&iller.length){
+    var ilk2=iller.slice(0,3).map(function(x){return x.il;}).join(", ")+(iller.length>3?" +"+(iller.length-3):"");
+    return '<details class="yer"><summary>'+esc("Görev yerleri ilanda (doğrulanmadı): "+ilk2)+'</summary><ul class="tam">'+
+      iller.map(function(x){return "<li>"+esc(x.il)+"</li>";}).join("")+"</ul></details>";
+  }
+  if(i.il) return '<p class="yer">'+esc(i.il+(i.ilce?" / "+i.ilce:""))+"</p>";
+  return '<p class="yer yer-not">Görev yeri ilanda</p>';
+}
+function sartCipleri(i){
+  var out=[], gor={};
+  function ekle(t,w){if(!gor[t]){gor[t]=1;out.push({t:t,w:!!w});}}
+  (i.nedenler||[]).forEach(function(n){
+    var m;
+    if((m=/P93[^.\d]*?(\d{2,3})\s*puan/i.exec(n))||(m=/P93.{0,20}?en az (\d{2,3})/i.exec(n))) ekle("P93 ≥ "+m[1]);
+    else if(/P93/i.test(n)) ekle("KPSS P93");
+    if((m=/(\d{4}) ve (sonrası|öncesi) doğumlu/i.exec(n))) ekle(m[1]+" ve "+m[2].toLocaleLowerCase("tr")+" doğumlu");
+    if(/yaln[ıi]z erkek|sadece erkek|erkek (aday|personel)/i.test(n)) ekle("Yalnız erkek",true);
+    else if(/yaln[ıi]z kad[ıi]n|sadece kad[ıi]n/i.test(n)) ekle("Yalnız kadın",true);
+    if(/bölüm şartı yok/i.test(n)) ekle("Bölüm şartı yok");
+    if(/Bilgisayar Programcılığı/i.test(n)) ekle("Bilgisayar Programcılığı");
+    if(/OCR|taranmış/i.test(n)) ekle("Okuma hatası olabilir",true);
+  });
+  return out;
+}
+function kartHtml(i,aday){
+  var d=DURUM[i.durum]||DURUM.incelenmeli;
+  var gs=geriSayim(i);
+  var url=guvenliUrl(i.url,i.sayfa);
+  var poz=uygunPozisyon(i);
+  var t=takipte(i.id);
+  var h='<article class="kart'+(dolduMu(i)?' eski':'')+'">';
+  if(aday) h+='<p class="dogrulanmadi">Doğrulanmamış görev yeri</p>';
+  h+='<div class="rozetler"><span class="rozet '+gs.c+'">'+esc(gs.t)+'</span>';
+  h+='<span class="rozet '+d[0]+'">'+d[1]+'</span>';
+  if(i.son_basvuru) h+='<span class="tarih">'+esc(trTarih(i.son_basvuru))+'</span>';
+  h+='</div>';
+  h+='<h3>'+esc(poz||i.baslik||"İlan")+'</h3>';
+  h+='<p class="kurum">'+esc(i.kurum||"Kurum belirtilmemiş")+'</p>';
+  h+=yerHtml(i);
+  var cp=sartCipleri(i);
+  h+='<div class="sartlar">';
+  if(cp.length) h+='<ul class="cipler" aria-label="Şartlar">'+cp.map(function(c){return '<li'+(c.w?' class="uyari-cip"':'')+'>'+esc(c.t)+'</li>';}).join("")+'</ul>';
+  if(i.nedenler&&i.nedenler.length) h+='<details class="neden"><summary>Neden uygun?</summary><ul>'+i.nedenler.map(function(n){return '<li>'+esc(n)+'</li>';}).join("")+'</ul></details>';
+  h+='</div>';
+  h+='<div class="islem">';
+  if(url) h+='<a class="btn birincil" href="'+esc(url)+'" target="_blank" rel="noopener">Resmî ilanı aç</a>';
+  h+='<a class="btn" href="'+KARIYER+'" target="_blank" rel="noopener">Kariyer Kapısı</a>';
+  h+='<button type="button" class="btn takip" data-id="'+esc(i.id)+'" aria-pressed="'+t+'" aria-label="'+(t==="true"||t===true?"Takibi bırak":"Takibe al")+'" title="'+(t==="true"||t===true?"Takibi bırak":"Takibe al")+'"></button>';
+  h+='</div></article>';
+  return h;
+}
+
+// ---- Liste ----
+function listeCiz(taban){
+  var q=anahtar($("ara").value);
+  var kume, aday=[];
+  if(takipModu){
+    var tk=takipOku();
+    kume=tumIlanlar.filter(function(i){return tk.indexOf(i.id)>=0&&(!q||i._ara.indexOf(q)>=0);});
+  } else kume=taban;
+  if(secili){
+    aday=kume.filter(function(i){return i._ad.indexOf(secili)>=0&&i._k.indexOf(secili)<0;});
+    kume=kume.filter(function(i){return i._k.indexOf(secili)>=0;});
+  }
+  kume=sirala(kume); aday=sirala(aday);
+  var h="";
+  if(takipModu) h+='<p class="baslik2">Takip listem ('+kume.length+')</p>';
+  if(kume.length) h+=kume.map(function(i){return kartHtml(i,false);}).join("");
+  else if(!(secili&&aday.length)){
+    var m=takipModu?"Takip listeniz boş. Bir ilanda yıldıza dokunun.":(secili?"Bu ilde açık ilan yok. 'Tümü'ne bakın.":"Bu filtrede açık ilan yok. 'Tümü'ne bakın.");
+    h+='<p class="bos">'+m+'</p>';
+  }
+  if(aday.length){
+    h+='<p class="bolum">Doğrulanmamış görev yeri ('+aday.length+')</p>';
+    h+=aday.map(function(i){return kartHtml(i,true);}).join("");
+  }
+  var nd=tumIlanlar.filter(dolduMu).length;
+  if(!takipModu&&nd) h+='<label class="dolan"><input type="checkbox" id="dolanGoster"'+(dolanGoster?" checked":"")+'> Süresi dolanları göster ('+nd+')</label>';
+  $("listePnl").innerHTML=h;
+  $("durumOkuyucu").textContent=(kume.length+aday.length)+" ilan listeleniyor";
+}
+
+// ---- Harita ----
+var SINIR=[0,1,2,3,5,8];
+function sinif(n){
+  if(n<=0) return 0;
+  var k=1;
+  for(var j=1;j<SINIR.length;j++) if(n>=SINIR[j]) k=j;
+  return Math.min(k,5);
+}
+function stilVer(f){
+  var k=anahtar(f.properties.name), n=ilSayi[k]||0, s=(k===secili);
+  return {fillColor:cssVar("--h"+sinif(n)),fillOpacity:n>0?.7:.12,color:s?cssVar("--sel"):cssVar("--stroke"),weight:s?3:.8};
+}
+function haritaGuncelle(){
+  if(!geoLayer) return;
+  geoLayer.eachLayer(function(l){
+    l.setStyle(stilVer(l.feature));
+    var k=anahtar(l.feature.properties.name);
+    l.setTooltipContent(esc(l.feature.properties.name)+": "+(ilSayi[k]||0)+" ilan");
+    if(k===secili) l.bringToFront();
+  });
+}
+function lejantEkle(){
+  var lj=L.control({position:"bottomleft"});
+  lj.onAdd=function(){
+    var div=L.DomUtil.create("div","lejant");
+    var et=["0","1","2","3-4","5-7","8+"];
+    div.innerHTML="<b>İlan sayısı</b><br>"+et.map(function(e,j){return '<i style="background:var(--h'+j+')"></i>'+e;}).join("<br>");
+    return div;
+  };
+  lj.addTo(harita);
+}
+function haritaKur(geo){
+  harita=L.map("harita",{zoomSnap:.1,minZoom:4,maxZoom:10});
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{
+    maxZoom:19,
+    attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> katkıda bulunanlar'
+  }).addTo(harita);
+  geoLayer=L.geoJSON(geo,{
+    style:stilVer,
+    onEachFeature:function(f,l){
+      var k=anahtar(f.properties.name);
+      ilKatman[k]={ad:f.properties.name,layer:l};
+      l.bindTooltip(esc(f.properties.name),{sticky:true});
+      l.on("click",function(e){
+        ilSec(secili===k?null:k);
+        geoLayer.eachLayer(function(x){if(x!==l) x.closeTooltip();});
+        l.openTooltip(e&&e.latlng?e.latlng:undefined);
+      });
+    }
+  }).addTo(harita);
+  harita.setView([39,35.2],5);
+  lejantEkle();
+  haritaSigdir();
+}
+function haritaSigdir(){
+  if(!harita) return;
+  var el=$("harita");
+  if(!el.clientWidth||!el.clientHeight) return;
+  harita.invalidateSize();
+  if(!haritaSigdi){
+    try{harita.fitBounds(geoLayer.getBounds(),{padding:[2,2]});haritaSigdi=true;}catch(e){}
+  }
+}
+
+// ---- İl seçimi, güncelleme ----
+function ilSec(k){
+  secili=k||null;
+  guncelle();
+}
+function ilSecimiCiz(taban){
+  var say={}, adSay={}, ad={};
+  taban.forEach(function(i){
+    i._k.forEach(function(k){say[k]=(say[k]||0)+1;});
+    i._ad.forEach(function(k){if(i._k.indexOf(k)<0) adSay[k]=(adSay[k]||0)+1;});
+  });
+  ilSayi=say;
+  var anah={};
+  Object.keys(say).concat(Object.keys(adSay)).forEach(function(k){anah[k]=1;});
+  if(secili) anah[secili]=1;
+  var adi=function(k){return ilKatman[k]?ilKatman[k].ad:k;};
+  var liste=Object.keys(anah).sort(function(a,b){return adi(a).localeCompare(adi(b),"tr");});
+  var s=$("ilSec");
+  s.innerHTML='<option value="">İl seç</option>'+liste.map(function(k){
+    var n=say[k]||0, a=adSay[k]||0;
+    var et=adi(k)+" ("+n+(a?" + "+a+" doğrulanmamış":"")+")";
+    return '<option value="'+esc(k)+'">'+esc(et)+'</option>';
+  }).join("");
+  s.value=secili||"";
+  var cs=$("cipSatiri");
+  if(secili){
+    cs.className="var";
+    cs.innerHTML='<button type="button" class="cip-il" id="cipKaldir" aria-label="İl süzgecini kaldır: '+esc(adi(secili))+'">İl: '+esc(adi(secili))+' <span aria-hidden="true">✕</span></button>';
+  } else {cs.className="";cs.innerHTML="";}
+}
+function ozetCiz(){
+  var acik=tumIlanlar.filter(function(i){return i.durum==="uygun"&&!dolduMu(i);}).length;
+  $("durumSatiri").textContent=guncellemeMetni(tumIlanlar._guncelleme)+" · "+acik+" açık uygun ilan";
+  var n=takipOku().filter(function(id){return tumIlanlar.some(function(i){return i.id===id;});}).length;
+  var sy=$("takipSay");
+  sy.textContent=n; sy.hidden=!n;
+  $("takipFiltre").textContent="★ Takip listem"+(n?" ("+n+")":"");
+}
+function guncelle(){
+  var taban=tabanListe();
+  ilSecimiCiz(taban);
+  haritaGuncelle();
+  listeCiz(taban);
+  ozetCiz();
+}
+
+// ---- Sekmeler ----
+var sekmeler=[["liste",$("tabListe")],["harita",$("tabHarita")],["takip",$("tabTakip")]];
+function sekmeAyarla(ad,odak){
+  sekme=ad;
+  takipModu=(ad==="takip");
+  sekmeler.forEach(function(p){
+    var s=p[0]===ad;
+    p[1].setAttribute("aria-selected",s?"true":"false");
+    p[1].tabIndex=s?0:-1;
+    if(s&&odak) p[1].focus();
+  });
+  $("takipFiltre").setAttribute("aria-pressed",takipModu?"true":"false");
+  var harMi=(ad==="harita");
+  $("haritaPnl").classList.toggle("gizli",!harMi);
+  $("listePnl").classList.toggle("gizli",harMi);
+  $("listePnl").setAttribute("aria-labelledby",takipModu?"tabTakip":"tabListe");
+  if(harMi) haritaSigdir();
+  else {guncelle();}
+}
+function sekmeKur(){
+  sekmeler.forEach(function(p,ix){
+    p[1].addEventListener("click",function(){sekmeAyarla(p[0],false);});
+    p[1].addEventListener("keydown",function(e){
+      var y=null;
+      if(e.key==="ArrowRight") y=(ix+1)%3;
+      else if(e.key==="ArrowLeft") y=(ix+2)%3;
+      else if(e.key==="Home") y=0;
+      else if(e.key==="End") y=2;
+      if(y!==null){e.preventDefault();sekmeAyarla(sekmeler[y][0],true);}
+    });
+  });
+}
+function masaustu(){return window.matchMedia("(min-width:800px)").matches;}
+
+// ---- Olaylar ----
+function olaylar(){
+  document.querySelectorAll(".segment button").forEach(function(b){
+    b.addEventListener("click",function(){
+      durumSeg=b.getAttribute("data-d");
+      document.querySelectorAll(".segment button").forEach(function(x){x.setAttribute("aria-pressed",x===b?"true":"false");});
+      guncelle();
+    });
+  });
+  $("ara").addEventListener("input",guncelle);
+  $("ilSec").addEventListener("change",function(){ilSec(this.value||null);});
+  $("takipFiltre").addEventListener("click",function(){
+    sekmeAyarla(takipModu?"liste":"takip",false);
+  });
+  $("cipSatiri").addEventListener("click",function(e){
+    if(e.target.closest("#cipKaldir")){ilSec(null);}
+  });
+  $("listePnl").addEventListener("click",function(e){
+    var b=e.target.closest(".btn.takip");
+    if(!b) return;
+    var id=b.getAttribute("data-id"), a=takipOku().slice(), ix=a.indexOf(id);
+    if(ix>=0) a.splice(ix,1); else a.push(id);
+    takipYaz(a);
+    if(takipModu){guncelle();$("listePnl").focus({preventScroll:true});}
+    else {b.setAttribute("aria-pressed",ix<0?"true":"false");b.setAttribute("aria-label",ix<0?"Takibi bırak":"Takibe al");b.title=ix<0?"Takibi bırak":"Takibe al";ozetCiz();}
+  });
+  $("listePnl").addEventListener("change",function(e){
+    if(e.target.id==="dolanGoster"){
+      dolanGoster=e.target.checked;
+      guncelle();
+      var c=$("dolanGoster"); if(c) c.focus();
+    }
+  });
+  window.addEventListener("resize",haritaSigdir);
+  if(window.matchMedia){
+    var mq=window.matchMedia("(prefers-color-scheme: dark)");
+    var f=function(){haritaGuncelle();};
+    if(mq.addEventListener) mq.addEventListener("change",f);
+    var mg=window.matchMedia("(min-width:800px)");
+    var g=function(){haritaSigdir();};
+    if(mg.addEventListener) mg.addEventListener("change",g);
+  }
+}
+
+function hataGoster(m){var e=$("hata");e.textContent=m;e.style.display="block";}
+
+sekmeKur();
+olaylar();
+Promise.all([
+  yukle(),
+  fetch("veri/tr-iller.json").then(function(r){if(!r.ok)throw new Error("İl haritası yüklenemedi ("+r.status+")");return r.json();})
+]).then(function(r){
+  var veri=r[0], geo=r[1];
+  tumIlanlar=(veri&&veri.ilanlar)||[];
+  tumIlanlar._guncelleme=veri&&veri.guncelleme;
+  tumIlanlar.forEach(hazirla);
+  if(ornek) $("ornekUyari").style.display="block";
+  haritaKur(geo);
+  sekmeAyarla("liste",false);
+}).catch(function(e){
+  hataGoster("Veri yüklenemedi: "+e.message);
+  console.error(e);
+});
+})();
+</script>
+</body>
+</html>

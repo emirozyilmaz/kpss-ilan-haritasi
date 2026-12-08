@@ -1,0 +1,83 @@
+name: İlanları güncelle ve yayınla
+
+on:
+  schedule:
+    - cron: "0 3 * * *"   # her gün 06:00 (Türkiye, UTC+3)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["web/**", "toplayici/**", "data/elle_dogrulanan.json", ".github/workflows/**"]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  guncelle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      TZ: Europe/Istanbul
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Bağımlılıklar
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq tesseract-ocr
+          python -m pip install -q pdfplumber requests pytesseract pytest
+          # Yereldeki ile aynı Türkçe model (tessdata_fast)
+          mkdir -p tessdata
+          curl -fsSL -o tessdata/tur.traineddata https://github.com/tesseract-ocr/tessdata_fast/raw/main/tur.traineddata
+
+      # İndirilen PDF'ler ve OCR/tablo önbelleği çalıştırmalar arasında korunur
+      - name: PDF önbelleği
+        uses: actions/cache@v4
+        with:
+          path: data/raw
+          key: raw-${{ github.run_id }}
+          restore-keys: raw-
+
+      - name: Testler
+        run: python -m pytest tests -q -p no:cacheprovider
+
+      - name: Resmî Gazete ilanlarını topla (son 60 gün)
+        run: |
+          python -I -X utf8 toplayici/resmigazete.py --gun 60
+          # 75 günden eski PDF klasörlerini önbellekten at
+          find data/raw/rg -mindepth 1 -maxdepth 1 -type d -mtime +75 -exec rm -rf {} + || true
+
+      - name: Birleştir ve denetle
+        run: |
+          python -I -X utf8 toplayici/birlestir.py
+          python -I -X utf8 - <<'EOF'
+          import json, sys
+          d = json.load(open("web/veri/ilanlar.json", encoding="utf-8"))
+          n = len(d["ilanlar"])
+          print(f"{n} kayıt, güncelleme {d['guncelleme']}")
+          if n == 0:
+              sys.exit("Hiç kayıt yok: kaynak erişilemedi olabilir, yayın yapılmıyor")
+          EOF
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: web
+
+  yayinla:
+    needs: guncelle
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.dagit.outputs.page_url }}
+    steps:
+      - id: dagit
+        uses: actions/deploy-pages@v4
