@@ -406,6 +406,8 @@ def iller_cikar(yol: Path, sayfa_idx: list[int], metin: str, sayfa_ocr: dict[int
     tablolar: list[dict] = []
     onbellek_yol = yol.with_suffix(".tablo.json")
     onbellek = json.loads(onbellek_yol.read_text(encoding="utf-8")) if onbellek_yol.exists() else {}
+    # Eski sürümün önbelleğe yazdığı ortam hatalarını at (yeniden denensin)
+    onbellek = {k: v for k, v in onbellek.items() if not any("tablo OCR hatası" in s for s in v.get("sorunlar", []))}
     degisti = False
     try:
         with pdfplumber.open(yol) as p:
@@ -422,8 +424,10 @@ def iller_cikar(yol: Path, sayfa_idx: list[int], metin: str, sayfa_ocr: dict[int
                         img = p.pages[i].to_image(resolution=300).original
                         onbellek[anahtar] = taranmis_tablo(img)
                         degisti = True
-                    except Exception as e:  # noqa: BLE001  (Tesseract yok vb.)
-                        onbellek[anahtar] = {"satirlar": [], "basliklar": [], "sorunlar": [f"tablo OCR hatası: {e}"]}
+                    except Exception as e:  # noqa: BLE001  (Tesseract/numpy yok vb.)
+                        # Ortam hatası önbelleğe YAZILMAZ: ortam düzelince bir sonraki çalıştırma yeniden dener
+                        tablolar.append({"satirlar": [], "basliklar": [], "sorunlar": [f"tablo OCR hatası: {e}"]})
+                        continue
                 tablolar.append(onbellek[anahtar])
     except Exception as e:  # noqa: BLE001
         sorunlar.append(f"PDF tablo okuma hatası: {e}")

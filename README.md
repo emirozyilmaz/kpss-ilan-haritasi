@@ -10,7 +10,7 @@ OCR için (taranmış PDF ilanları): `winget install UB-Mannheim.TesseractOCR` 
 OCR sonuçları PDF'in yanına `.ocr.txt` olarak önbelleğe yazılır.
 
 ```powershell
-python -m pip install pdfplumber requests pytesseract
+python -m pip install pdfplumber requests pytesseract numpy
 python -I -X utf8 toplayici/resmigazete.py --gun 30   # son 30 günün Resmî Gazete ilanları
 python -I -X utf8 toplayici/birlestir.py              # web/veri/ilanlar.json üretir
 python -m http.server 8765 -d web                     # http://localhost:8765

@@ -34,7 +34,7 @@ jobs:
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq tesseract-ocr
-          python -m pip install -q pdfplumber requests pytesseract pytest
+          python -m pip install -q pdfplumber requests pytesseract numpy pytest
           # Yereldeki ile aynı Türkçe model (tessdata_fast)
           mkdir -p tessdata
           curl -fsSL -o tessdata/tur.traineddata https://github.com/tesseract-ocr/tessdata_fast/raw/main/tur.traineddata
