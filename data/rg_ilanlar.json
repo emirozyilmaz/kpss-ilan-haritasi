@@ -53,16 +53,11 @@
   ],
   "ozet": "rda çalışmasına engel olabilecek sağlık sorunu ve benzeri engelleri bulunmamak. 12- Destek Personeli kadrolarına başvuran adaylar için 2026 KPSS-P94 puanı esas alındığından başvuru tarihi itibariyle herhangi bir önlisans veya lisans programlarında kayıtlı öğrenci ve yükseköğretim mezunu olmamak. 13-Sağlık Birimleri/Hastane bünyesinde görev yapmak üzere başvuru yapacak adayların görevini devamlı yapmasına engel olabilecek sağlık sorunu, kan-yare fobisi ve benzeri engelleri bulunmamak. 14- Başvuru yapacak adayların son başvuru tarihi itibarıyla 35 yaşını doldurmamış olmak. 15- Destek Persone",
   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261205-4-16.pdf",
-  "iller": [
-   {
-    "il": "İstanbul",
-    "adet": null,
-    "pozisyon": null,
-    "uygun_pozisyon": null,
-    "kaynak": "metin"
-   }
-  ],
-  "il_durumu": "aday"
+  "iller": [],
+  "il_durumu": "yok",
+  "tablo_sorunlari": [
+   "OCR metninden aday il alınmadı"
+  ]
  },
  {
   "id": "rg-ba338d000b",
@@ -82,51 +77,16 @@
   ],
   "ozet": "ık beyan formunu iletmesi yeterli olacaktır.) Tekniker (Bilgisayar) Pozisyonu İçi a) Bilgisayar ve Enformasyon Sistemleri, Bilişim Sistemleri ve Teknolojileri, Bilgisayar Teknolojileri ve Yönetimi, Bilgisayar Teknolojisi, Bilgisayar Donanımı, Bilgisayar Teknolojileri ve Bilişim Sistemleri, Muhabere ve Elektronik Bilgi Sistemleri, Bulut Bilişim Operatörlüğü, Bilgisayar Proyramullığı, Bilgisayar Programcılığı (İnternet), Bilgisayar Programlama, Bilgisayar Teknolojisi ve Programlama, Web Teknolojileri ve Programlama, Bilgisayar Bilimleri, Arka- Yüz Yazılım Geliştirme, Ön-Yüz Yazılım Geliştirme",
   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4-16.pdf",
-  "iller": [
-   {
-    "il": "İstanbul",
-    "adet": null,
-    "pozisyon": null,
-    "uygun_pozisyon": null,
-    "kaynak": "metin"
-   },
-   {
-    "il": "Bursa",
-    "adet": null,
-    "pozisyon": null,
-    "uygun_pozisyon": null,
-    "kaynak": "metin"
-   },
-   {
-    "il": "Erzurum",
-    "adet": null,
-    "pozisyon": null,
-    "uygun_pozisyon": null,
-    "kaynak": "metin"
-   },
-   {
-    "il": "Van",
-    "adet": null,
-    "pozisyon": null,
-    "uygun_pozisyon": null,
-    "kaynak": "metin"
-   },
-   {
-    "il": "Malatya",
-    "adet": null,
-    "pozisyon": null,
-    "uygun_pozisyon": null,
-    "kaynak": "metin"
-   }
-  ],
-  "il_durumu": "aday",
+  "iller": [],
+  "il_durumu": "yok",
   "tablo_sorunlari": [
    "sol sütunda il adı satırı bulunamadı",
    "tablo satırı yok",
    "ilanda 'toplam N' ifadesi bulunamadı; hücre toplamı doğrulanamadı",
    "sol sütunda il adı satırı bulunamadı",
    "tablo satırı yok",
-   "ilanda 'toplam N' ifadesi bulunamadı; hücre toplamı doğrulanamadı"
+   "ilanda 'toplam N' ifadesi bulunamadı; hücre toplamı doğrulanamadı",
+   "OCR metninden aday il alınmadı"
   ]
  },
  {
@@ -243,105 +203,14 @@
    4,
    6
   ],
-  "iller": [
-   {
-    "il": "Adana",
-    "adet": null,
-    "pozisyon": null,
-    "uygun_pozisyon": null,
-    "kaynak": "metin"
-   },
-   {
-    "il": "Ankara",
-    "adet": null,
-    "pozisyon": null,
-    "uygun_pozisyon": null,
-    "kaynak": "metin"
-   },
-   {
-    "il": "Antalya",
-    "adet": null,
-    "pozisyon": null,
-    "uygun_pozisyon": null,
-    "kaynak": "metin"
-   },
-   {
-    "il": "Bolu",
-    "adet": null,
-    "pozisyon": null,
-    "uygun_pozisyon": null,
-    "kaynak": "metin"
-   },
-   {
-    "il": "Düzce",
-    "adet": null,
-    "pozisyon": null,
-    "uygun_pozisyon": null,
-    "kaynak": "metin"
-   },
-   {
-    "il": "İstanbul",
-    "adet": null,
-    "pozisyon": null,
-    "uygun_pozisyon": null,
-    "kaynak": "metin"
-   },
-   {
-    "il": "İzmir",
-    "adet": null,
-    "pozisyon": null,
-    "uygun_pozisyon": null,
-    "kaynak": "metin"
-   },
-   {
-    "il": "Kayseri",
-    "adet": null,
-    "pozisyon": null,
-    "uygun_pozisyon": null,
-    "kaynak": "metin"
-   },
-   {
-    "il": "Mardin",
-    "adet": null,
-    "pozisyon": null,
-    "uygun_pozisyon": null,
-    "kaynak": "metin"
-   },
-   {
-    "il": "Mersin",
-    "adet": null,
-    "pozisyon": null,
-    "uygun_pozisyon": null,
-    "kaynak": "metin"
-   },
-   {
-    "il": "Samsun",
-    "adet": null,
-    "pozisyon": null,
-    "uygun_pozisyon": null,
-    "kaynak": "metin"
-   },
-   {
-    "il": "Tunceli",
-    "adet": null,
-    "pozisyon": null,
-    "uygun_pozisyon": null,
-    "kaynak": "metin"
-   },
-   {
-    "il": "Zonguldak",
-    "adet": null,
-    "pozisyon": null,
-    "uygun_pozisyon": null,
-    "kaynak": "metin"
-   }
-  ],
-  "il_durumu": "aday",
+  "iller": [],
+  "il_durumu": "yok",
   "tablo_sorunlari": [
    "hücre okunamadı: 'ANKARA' sütun 1",
    "hücre okunamadı: 'İZMİR' sütun 1",
    "sütun 1 başlığı okunamadı/eşleşmedi: None",
-   "hücre toplamı 18 != ilandaki toplam 21"
+   "hücre toplamı 18 != ilandaki toplam 21",
+   "OCR metninden aday il alınmadı"
   ]
  },
  {
@@ -532,132 +401,13 @@
    13,
    15
   ],
-  "iller": [
-   {
-    "il": "Ankara",
-    "adet": null,
-    "pozisyon": null,
-    "uygun_pozisyon": null,
-    "kaynak": "metin"
-   },
-   {
-    "il": "Bayburt",
-    "adet": null,
-    "pozisyon": null,
-    "uygun_pozisyon": null,
-    "kaynak": "metin"
-   },
-   {
-    "il": "Bursa",
-    "adet": null,
-    "pozisyon": null,
-    "uygun_pozisyon": null,
-    "kaynak": "metin"
-   },
-   {
-    "il": "Eskişehir",
-    "adet": null,
-    "pozisyon": null,
-    "uygun_pozisyon": null,
-    "kaynak": "metin"
-   },
-   {
-    "il": "Gaziantep",
-    "adet": null,
-    "pozisyon": null,
-    "uygun_pozisyon": null,
-    "kaynak": "metin"
-   },
-   {
-    "il": "İstanbul",
-    "adet": null,
-    "pozisyon": null,
-    "uygun_pozisyon": null,
-    "kaynak": "metin"
-   },
-   {
-    "il": "İzmir",
-    "adet": null,
-    "pozisyon": null,
-    "uygun_pozisyon": null,
-    "kaynak": "metin"
-   },
-   {
-    "il": "Kırşehir",
-    "adet": null,
-    "pozisyon": null,
-    "uygun_pozisyon": null,
-    "kaynak": "metin"
-   },
-   {
-    "il": "Kocaeli",
-    "adet": null,
-    "pozisyon": null,
-    "uygun_pozisyon": null,
-    "kaynak": "metin"
-   },
-   {
-    "il": "Mersin",
-    "adet": null,
-    "pozisyon": null,
-    "uygun_pozisyon": null,
-    "kaynak": "metin"
-   },
-   {
-    "il": "Muğla",
-    "adet": null,
-    "pozisyon": null,
-    "uygun_pozisyon": null,
-    "kaynak": "metin"
-   },
-   {
-    "il": "Nevşehir",
-    "adet": null,
-    "pozisyon": null,
-    "uygun_pozisyon": null,
-    "kaynak": "metin"
-   },
-   {
-    "il": "Siirt",
-    "adet": null,
-    "pozisyon": null,
-    "uygun_pozisyon": null,
-    "kaynak": "metin"
-   },
-   {
-    "il": "Sinop",
-    "adet": null,
-    "pozisyon": null,
-    "uygun_pozisyon": null,
-    "kaynak": "metin"
-   },
-   {
-    "il": "Şanlıurfa",
-    "adet": null,
-    "pozisyon": null,
-    "uygun_pozisyon": null,
-    "kaynak": "metin"
-   },
-   {
-    "il": "Yozgat",
-    "adet": null,
-    "pozisyon": null,
-    "uygun_pozisyon": null,
-    "kaynak": "metin"
-   },
-   {
-    "il": "Afyon",
-    "adet": null,
-    "pozisyon": null,
-    "uygun_pozisyon": null,
-    "kaynak": "metin"
-   }
-  ],
-  "il_durumu": "aday",
+  "iller": [],
+  "il_durumu": "yok",
   "tablo_sorunlari": [
    "hücre okunamadı: 'BAYBURT' sütun 1",
    "sütun 1 başlığı okunamadı/eşleşmedi: None",
-   "hücre toplamı 26 != ilandaki toplam 27"
+   "hücre toplamı 26 != ilandaki toplam 27",
+   "OCR metninden aday il alınmadı"
   ]
  },
  {
@@ -778,156 +528,8 @@
   ],
   "ozet": "ne Yağlar ve Yağlama LAR MUAYENE İSTANBUL MERKEZ TEŞKİLATI 1 ÖNLİSANS | &esspo3 İTeknobjisi vaya Silih Sanayi Teknikeriği önlisans 6 ) programlarının birinden mezun olmak. N Bilçisayar Programcılgı, Bilgisayar Programcılçı (İntemen). TEKNİKER > Bilgisayar © Programlama, Bilgisayar o Tekroljisi vel (BİLGİSAYAR) A ARR GR MAN : ÖNLİSANS | KPSSPSA İonramlama, Web Teknalajleri ve Proçramlama önlisans programlarının birinden mezun olmak, İSTANBUL MERKEZ TESKİLATI z JAĞRI ADLI TIP ŞLBE MUDURLUĞU 1 ARTVİN ADLİ TİP $33£ MÜDÜRLÜĞÜ 1 AYDIN ADI 1 ŞLİRE MÜDÜRLÜĞÜ 1 DENİZLİ ADLİ TIP GRUP BAŞKANLIĞI 1 ERZ",
   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261120-4-15.pdf",
-  "iller": [
-   {
-    "il": "İstanbul",
-    "adet": null,
-    "pozisyon": null,
-    "uygun_pozisyon": null,
-    "kaynak": "metin"
-   },
-   {
-    "il": "Antalya",
-    "adet": null,
-    "pozisyon": null,
-    "uygun_pozisyon": null,
-    "kaynak": "metin"
-   },
-   {
-    "il": "Bursa",
-    "adet": null,
-    "pozisyon": null,
-    "uygun_pozisyon": null,
-    "kaynak": "metin"
-   },
-   {
-    "il": "Erzurum",
-    "adet": null,
-    "pozisyon": null,
-    "uygun_pozisyon": null,
-    "kaynak": "metin"
-   },
-   {
-    "il": "İzmir",
-    "adet": null,
-    "pozisyon": null,
-    "uygun_pozisyon": null,
-    "kaynak": "metin"
-   },
-   {
-    "il": "Kayseri",
-    "adet": null,
-    "pozisyon": null,
-    "uygun_pozisyon": null,
-    "kaynak": "metin"
-   },
-   {
-    "il": "Denizli",
-    "adet": null,
-    "pozisyon": null,
-    "uygun_pozisyon": null,
-    "kaynak": "metin"
-   },
-   {
-    "il": "Trabzon",
-    "adet": null,
-    "pozisyon": null,
-    "uygun_pozisyon": null,
-    "kaynak": "metin"
-   },
-   {
-    "il": "Samsun",
-    "adet": null,
-    "pozisyon": null,
-    "uygun_pozisyon": null,
-    "kaynak": "metin"
-   },
-   {
-    "il": "Adana",
-    "adet": null,
-    "pozisyon": null,
-    "uygun_pozisyon": null,
-    "kaynak": "metin"
-   },
-   {
-    "il": "Gaziantep",
-    "adet": null,
-    "pozisyon": null,
-    "uygun_pozisyon": null,
-    "kaynak": "metin"
-   },
-   {
-    "il": "Hatay",
-    "adet": null,
-    "pozisyon": null,
-    "uygun_pozisyon": null,
-    "kaynak": "metin"
-   },
-   {
-    "il": "Konya",
-    "adet": null,
-    "pozisyon": null,
-    "uygun_pozisyon": null,
-    "kaynak": "metin"
-   },
-   {
-    "il": "Ankara",
-    "adet": null,
-    "pozisyon": null,
-    "uygun_pozisyon": null,
-    "kaynak": "metin"
-   },
-   {
-    "il": "Diyarbakır",
-    "adet": null,
-    "pozisyon": null,
-    "uygun_pozisyon": null,
-    "kaynak": "metin"
-   },
-   {
-    "il": "Malatya",
-    "adet": null,
-    "pozisyon": null,
-    "uygun_pozisyon": null,
-    "kaynak": "metin"
-   },
-   {
-    "il": "Artvin",
-    "adet": null,
-    "pozisyon": null,
-    "uygun_pozisyon": null,
-    "kaynak": "metin"
-   },
-   {
-    "il": "Aydın",
-    "adet": null,
-    "pozisyon": null,
-    "uygun_pozisyon": null,
-    "kaynak": "metin"
-   },
-   {
-    "il": "Muğla",
-    "adet": null,
-    "pozisyon": null,
-    "uygun_pozisyon": null,
-    "kaynak": "metin"
-   },
-   {
-    "il": "Van",
-    "adet": null,
-    "pozisyon": null,
-    "uygun_pozisyon": null,
-    "kaynak": "metin"
-   },
-   {
-    "il": "Şanlıurfa",
-    "adet": null,
-    "pozisyon": null,
-    "uygun_pozisyon": null,
-    "kaynak": "metin"
-   }
-  ],
-  "il_durumu": "aday",
+  "iller": [],
+  "il_durumu": "yok",
   "tablo_sorunlari": [
    "sol sütunda il adı satırı bulunamadı",
    "tablo satırı yok",
@@ -940,7 +542,8 @@
    "ilanda 'toplam N' ifadesi bulunamadı; hücre toplamı doğrulanamadı",
    "sol sütunda il adı satırı bulunamadı",
    "tablo satırı yok",
-   "ilanda 'toplam N' ifadesi bulunamadı; hücre toplamı doğrulanamadı"
+   "ilanda 'toplam N' ifadesi bulunamadı; hücre toplamı doğrulanamadı",
+   "OCR metninden aday il alınmadı"
   ]
  },
  {
@@ -1000,6 +603,283 @@
   ],
   "ozet": "ik, elektrik-elektronik, endüstri, fizik, matematik, haberleşme mühendislikleri ile fakültelerin matematik, istatistik, bilgisayar bilimleri, bilgisayar enformatik, bilgisayar enformasyon sistemleri, bilgisayar teknolojisi ve bilişim sistemleri, bilişim sistemleri ve teknolojileri, enformasyon teknolojileri, fizik, matematik bilgisayar, yönetim bilişim sistemleri, iktisat, işletme, maliye, siyaset bilimi ve kamu yönetimi, çalışma ekonomisi ve endüstri ilişkileri, uluslararası ilişkiler bölümlerinin birinden veya bunlara denkliği yetkili makamlarca kabul edilen yurt dışı öğretim kurumlarından m",
   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261110-4-2.pdf",
+  "iller": [],
+  "il_durumu": "yok"
+ },
+ {
+  "id": "rg-75f1189153",
+  "kaynak": "Resmî Gazete",
+  "kurum": "Tokat İli Tanoba Belediye Başkanlığından",
+  "baslik": "İLK DEFA ATANMAK ÜZERE MEMUR ALIM İLANI",
+  "il": "Tokat",
+  "ilce": "Tanoba",
+  "yayin_tarihi": "2026-11-08",
+  "son_basvuru": "2026-12-18",
+  "durum": "uygun",
+  "nedenler": [
+   "Herhangi bir önlisans programı mezunu alınıyor",
+   "KPSS P93 puanı isteniyor"
+  ],
+  "ozet": "ları taşımak kaydıyla belirtilen boş kadroya açıktan atama yoluyla memur alınacaktır. KPSS KPSS Sıra Kadro Hizmet Kadro Kadro Niteliği Cinsiyeti Puan Taban No Ünvanı Sınıfı Derecesi Adedi Türü Puanı -Herhangi bir önlisans Erkek/ programından mezun olmak, P93 En az 60 1 Memur GİH 9 1 Kadın -En az (B) sınıfı sürücü belgesine puan sahip olmak, BAŞVURU GENEL VE ÖZEL ŞARTLARI Belediyemizin yukarıda belirtilen boş memur kadrosu için yapılacak başvurularda aranan genel ve özel şartlar aşağıdadır. 1. BAŞVURU GENEL ŞARTLARI: İlan edilen memur kadrosuna atanmak için başvuracak adayların, 657 sayılı Devl",
+  "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261108-4-8.pdf",
+  "iller": [],
+  "il_durumu": "yok"
+ },
+ {
+  "id": "rg-e7bb5e4686",
+  "kaynak": "Resmî Gazete",
+  "kurum": "Cumhurbaşkanlığı Milli Saraylar İdaresi Başkanlığından",
+  "baslik": "38 SÖZLEŞMELİ PERSONEL ALINMASINA İLİŞKİN SINAV İLANI",
+  "il": null,
+  "ilce": null,
+  "yayin_tarihi": "2026-11-07",
+  "son_basvuru": "2026-11-17",
+  "durum": "uygun",
+  "nedenler": [
+   "Herhangi bir önlisans programı mezunu alınıyor",
+   "KPSS P93 puanı isteniyor"
+  ],
+  "ozet": "hizmet birimlerinde, gece ve gündüz, iç ve dış mekânlarında 24 saat esasına göre vardiyalı sistemde çalışmaya engel durumu bulunmamak, 5- Son başvuru tarihi itibarıyla 45 yaşını doldurmamış olmak. 6- Herhangi bir ön lisans bölümünden mezun olmak. 2.Grup: Unvanı : Restoratör (Kalemkar) Kadro Adedi : 5 Öğrenim Grubu : Ön Lisans Sınav Usulü : KPSS P93 + Uygulamalı + Sözlü Sınav Özel Şartları : 1- ÖSYM tarafından 2026 yılında yapılan Kamu Personeli Seçme Sınavında KPSS P93 puan türünde en az 60 (altmış) puan almış olmak. 2- Son başvuru tarihi itibarıyla 35 yaşını doldurmamış olmak 3- Meslek Yüksek",
+  "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261107-4-1.pdf",
+  "iller": [],
+  "il_durumu": "yok"
+ },
+ {
+  "id": "rg-c86b86d31a",
+  "kaynak": "Resmî Gazete",
+  "kurum": "Muğla İli Ula Belediye Başkanlığından",
+  "baslik": "İLK DEFA ATANMAK ÜZERE ZABITA MEMURU ALIM İLANI",
+  "il": "Muğla",
+  "ilce": "Ula",
+  "yayin_tarihi": "2026-11-07",
+  "son_basvuru": "2026-12-23",
+  "durum": "uygun",
+  "nedenler": [
+   "Herhangi bir önlisans programı mezunu alınıyor",
+   "KPSS P93 puanı isteniyor"
+  ],
+  "ozet": "ıyla belirtilen boş kadrolara açıktan atama yoluyla zabıta memuru alımı yapılacaktır. KPSS KPSS Sıra Kadro Hizmet Kadro Kadro Niteliği Cinsiyeti Puan Taban No Ünvanı Sınıfı Derecesi Adedi Türü Puanı -Herhangi bir önlisans programından mezun En az Zabıta olmak. Erkek/ 1 GİH 11 4 P93 70 Memuru -En az (B) sınıfı sürücü Kadın puan belgesine sahip olmak. BAŞVURU GENEL VE ÖZEL ŞARTLARI Belediyemizin yukarıda belirtilen boş zabıta memuru kadroları için yapılacak başvurularda aranan genel ve özel şartlar aşağıda belirtilmiştir. 1. BAŞVURU GENEL ŞARTLARI: İlan edilen boş zabıta memuru kadrolarına atanm",
+  "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261107-4-12.pdf",
+  "iller": [],
+  "il_durumu": "yok"
+ },
+ {
+  "id": "rg-c18ea086e8",
+  "kaynak": "Resmî Gazete",
+  "kurum": "İzmir Demokrasi Üniversitesi Rektörlüğünden",
+  "baslik": "SÖZLEŞMELİ AVUKAT ALIM İLANI (S2026/3)",
+  "il": "İzmir",
+  "ilce": null,
+  "yayin_tarihi": "2026-11-07",
+  "son_basvuru": "2026-11-20",
+  "durum": "olasi",
+  "nedenler": [
+   "Önlisans kadrosu var; bölüm şartı kontrol edilmeli",
+   "KPSS P93 puanı isteniyor"
+  ],
+  "ozet": "ezuniyete uygun puan türünde; istenen puan ve/veya üzeri puan alınması gerekmektedir. (İlan edilen kadrolarda belirtilen öğrenim durumuna göre; Lisans mezunları için 2026 KPSS B grubu KPSS(P3) puanı, Önlisans mezunları için 2026 KPSS B grubu KPSS(P93) puanı, Lise mezunları için 2026 KPSS B grubu KPSS(P94) puanı geçerlidir.) 8. 7315 sayılı Güvenlik Soruşturması ve Arşiv Araştırması Kanunu ile Güvenlik Soruşturması ve Arşiv Araştırma Yönetmeliği uyarınca yaptırılacak olan arşiv araştırması sonucu olumlu olmak, 9. Başvuracak adaylardan 657 sayılı Devlet Memurları Kanununun 4/B maddesine göre kamu",
+  "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261107-4-13.pdf",
+  "iller": [
+   {
+    "il": "İzmir",
+    "adet": null,
+    "pozisyon": null,
+    "uygun_pozisyon": null,
+    "kaynak": "metin"
+   }
+  ],
+  "il_durumu": "aday"
+ },
+ {
+  "id": "rg-24afca4ea2",
+  "kaynak": "Resmî Gazete",
+  "kurum": "Marmara Üniversitesi Rektörlüğünden",
+  "baslik": "657 SAYILI DEVLET MEMURLARI KANUNUNUN DEĞİŞİK 4/B MADDESİNE GÖRE",
+  "il": null,
+  "ilce": null,
+  "yayin_tarihi": "2026-11-06",
+  "son_basvuru": "2026-11-20",
+  "durum": "uygun",
+  "nedenler": [
+   "Önlisans + Bilgisayar Programcılığı aynı kadro şartında geçiyor",
+   "KPSS P93 puanı isteniyor"
+  ],
+  "ozet": "ramından mezun olmak. 2-Son başvuru tarihi itibariyle 30 yaşını T01 Tekniker 3 ÖNLİSANS KADIN/ERKEK doldurmamış olmak. 3-Yükseköğretim kurumlarında örgün (Lisans) eğitim öğrencisi kaydı bulunmamak. 1-Bilgisayar Programcılığı, Bilgisayar Programcılığı (İnternet), Bilgisayar Programlama, Bilgisayar Teknolojisi ve Programlama, Web Teknolojileri ve Programlama, Bilgisayar Bilimleri, Arka-Yüz T02 Tekniker 4 ÖNLİSANS KADIN/ERKEK Yazılım Geliştirme, Ön-Yüz Yazılım Geliştirme önlisans programlarının birinden mezun olmak. 2-Son başvuru tarihi itibariyle 30 yaşını doldurmamış olmak. 3-Yükseköğretim kuru",
+  "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261106-4-8.pdf",
+  "iller": [],
+  "il_durumu": "yok"
+ },
+ {
+  "id": "rg-1a26a23a89",
+  "kaynak": "Resmî Gazete",
+  "kurum": "Türkiye Şeker Fabrikaları A.Ş . Genel Müdürlüğünden",
+  "baslik": "TÜRKİYE ŞEKER FABRİKALARI A.Ş. GENEL MÜDÜRLÜĞÜ",
+  "il": null,
+  "ilce": null,
+  "yayin_tarihi": "2026-11-05",
+  "son_basvuru": "2026-11-15",
+  "durum": "olasi",
+  "nedenler": [
+   "Önlisans kadrosu var; bölüm şartı kontrol edilmeli",
+   "KPSS P93 puanı isteniyor"
+  ],
+  "ozet": "inin alanlar dahil) veya muadili yerli ve yabancı Ziraat Mühendisi diploması veren 2 P3 70 Ankara (2) fakültelerin; Tarla Bitkileri, Bahçe Bitkileri bölümlerinin birinden mezun olmak. Yapı Ressamlığı ön lisans 2026 KPSSP93 1 P93 70 Kastamonu (1) programından mezun olmak. puanı en yüksek olandan başlamak üzere atama yapılacak her bir Afyon (1) Makine ön lisans programından pozisyon adedinin Ankara (2) 6 P93 70 mezun olmak. 5 (beş) katına Eskişehir (2) kadar (son sıradaki Tokat/Turhal (1) adayla eşit puan alanlar dahil) 1.4-Erkek adayların askerlik hizmetini yapmış, muaf veya erteletmiş olma şar",
+  "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261105-4-12.pdf",
+  "iller": [],
+  "il_durumu": "yok",
+  "tablo_sorunlari": [
+   "ilanda 'toplam N' ifadesi bulunamadı; hücre toplamı doğrulanamadı"
+  ]
+ },
+ {
+  "id": "rg-f524ad27ba",
+  "kaynak": "Resmî Gazete",
+  "kurum": "Zafer Kalkınma Ajansından",
+  "baslik": "PERSONEL ALIM İLANI",
+  "il": "Kütahya",
+  "ilce": null,
+  "yayin_tarihi": "2026-11-04",
+  "son_basvuru": "2026-12-14",
+  "durum": "olasi",
+  "nedenler": [
+   "Önlisans kadrosu var; bölüm şartı kontrol edilmeli"
+  ],
+  "ozet": "değerlendirmelerde dikkate alınacaktır (Adayların bu konuda sahip oldukları belgeleri başvuruyla birlikte sunması gerekmektedir.): * Doktora / yüksek lisans / ikinci lisans / yan dal / çift ana dal / ön lisans yapmış olmak, * Birden fazla yabancı dili iyi derecede bilmek ve belgelendirmek (ÖSYM tarafından kabul edilen yabancı dil puanı / belgesi dikkate alınacaktır.) * Sürücü belgesi sahibi ve aktif olarak araç kullanıyor olmak, * Ajansın faaliyet gösterdiği aşağıda sayılan alanlarda fiilen çalışmış ve bunu belgelendirebiliyor olmak veya süresi en az 30 saat / 5 gün olan ve belgelendirilebilen",
+  "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261104-4-7.pdf",
+  "iller": [],
+  "il_durumu": "yok"
+ },
+ {
+  "id": "rg-d1ac5a7e2e",
+  "kaynak": "Resmî Gazete",
+  "kurum": "İstanbul İli Gaziosmanpaşa Belediye Başkanlığından",
+  "baslik": "İLK DEFA ATANMAK ÜZERE ZABITA MEMURU ALIM İLANI",
+  "il": "İstanbul",
+  "ilce": "Gaziosmanpaşa",
+  "yayin_tarihi": "2026-11-01",
+  "son_basvuru": "2026-12-11",
+  "durum": "olasi",
+  "nedenler": [
+   "Önlisans kadrosu var; bölüm şartı kontrol edilmeli",
+   "KPSS P93 puanı isteniyor"
+  ],
+  "ozet": "p olmak. - Mahalli idareler, mahalli idareler (zabıta), yerel yönetimler, halkla ilişkiler, adalet, acil durum ve afet En az Zabıta Erkek/ 3 GİH 10 13 yönetimi, ilk ve acil yardım P93 65 Memuru Kadın önlisans programlarının puan birinden mezun olmak. -En az (B) sınıfı sürücü belgesine sahip olmak. BAŞVURU GENEL VE ÖZEL ŞARTLARI Belediyemizin yukarıda belirtilen boş zabıta memuru kadroları için yapılacak başvurularda aranan genel ve özel şartlar aşağıda belirtilmiştir. 1- BAŞVURU GENEL ŞARTLARI: İlan edilen boş zabıta memuru kadrolarına atanmak için başvuracak adayların, 657 sayılı Devlet Memur",
+  "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261101-4-2.pdf",
+  "iller": [],
+  "il_durumu": "yok"
+ },
+ {
+  "id": "rg-e4a5a239d3",
+  "kaynak": "Resmî Gazete",
+  "kurum": "Konya İli Karatay Belediye Başkanlığından",
+  "baslik": "İLK DEFA ATANMAK ÜZERE ZABITA MEMURU ALIM İLANI",
+  "il": "Konya",
+  "ilce": "Karatay",
+  "yayin_tarihi": "2026-10-31",
+  "son_basvuru": "2026-12-18",
+  "durum": "olasi",
+  "nedenler": [
+   "Önlisans kadrosu var; bölüm şartı kontrol edilmeli",
+   "KPSS P93 puanı isteniyor"
+  ],
+  "ozet": "erecesi Adedi Türü Puanı -Mahalli İdareler, Mahalli İdareler (Zabıta), Yerel Yönetimler, Pazarlama, Pazarlama ve Satış, En az Zabıta Piyasa Araştırmaları ve Kadın/ 1 GİH 7-8 9 P93 60 Memuru Pazarlama önlisans Erkek Puan programlarının birinden mezun olmak. -En az (B) sınıfı sürücü belgesine sahip olmak. BAŞVURU GENEL VE ÖZEL ŞARTLARI Belediyemizin yukarıda belirtilen boş zabıta memuru kadroları için yapılacak başvurularda aranan genel ve özel şartlar aşağıda belirtilmiştir. 1. BAŞVURU GENEL ŞARTLARI: İlan edilen boş zabıta memuru kadrolarına atanmak için başvuracak adayların, 657 sayılı Devlet",
+  "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/10/20261031-4-22.pdf",
+  "iller": [],
+  "il_durumu": "yok"
+ },
+ {
+  "id": "rg-d1266389d2",
+  "kaynak": "Resmî Gazete",
+  "kurum": "İzmir Büyükşehir Belediye Başkanlığından",
+  "baslik": "İLK DEFA ATANMAK ÜZERE ZABITA MEMURU ALIM İLANI",
+  "il": "İzmir",
+  "ilce": null,
+  "yayin_tarihi": "2026-10-25",
+  "son_basvuru": "2026-12-04",
+  "durum": "olasi",
+  "nedenler": [
+   "Önlisans kadrosu var; bölüm şartı kontrol edilmeli",
+   "KPSS P93 puanı isteniyor"
+  ],
+  "ozet": "rın Yerel Yönetimler, Kamu Yönetimi, Siyaset En az Zabıta Bilimi ve Kamu 4 GİH 9 6 Kadın P3 65 Memuru Yönetimi Puan programlarının birinden mezun olmak, En az (B) sınıfı sürücü belgesine sahip olmak. Ön lisans düzeyinden eğitim veren kurumların adalet, yerel yönetimler, özel En az Zabıta güvenlik ve koruma 5 GİH 10 24 Erkek P93 65 Memuru programlarının Puan birinden mezun olmak, En az (B) sınıfı sürücü belgesine sahip olmak. Ön lisans düzeyinden eğitim veren kurumların adalet, yerel yönetimler, özel En az Zabıta güvenlik ve koruma 6 GİH 10 6 Kadın P93 65 Memuru programlarının Puan birinden mez",
+  "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/10/20261025-4-5.pdf",
+  "iller": [],
+  "il_durumu": "yok"
+ },
+ {
+  "id": "rg-6abaee5868",
+  "kaynak": "Resmî Gazete",
+  "kurum": "Kıyı Emniyeti Genel Müdürlüğünden",
+  "baslik": "9 KİŞİLİK DAİMİ İŞÇİ STATÜSÜNDE PERSONEL ALIM İLANI",
+  "il": null,
+  "ilce": null,
+  "yayin_tarihi": "2026-10-19",
+  "son_basvuru": null,
+  "durum": "uygun",
+  "nedenler": [
+   "Herhangi bir önlisans programı mezunu alınıyor",
+   "KPSS P93 puanı isteniyor"
+  ],
+  "ozet": "addenin birinci fıkrasının (ğ) bendinde belirtilen terör olaylarının sebep ve tesiri sonucu malul sayılmayacak şekilde yaralananlardan sağlık raporu ve terörle mücadelede yaralandığını Büro Personeli Herhangi bir ön lisans gösteren komutanlık yazısı ile durumunu belgelendirmek. (Memur) (Eski 1 Ön Lisans programından mezun KPSSP93 • İŞKUR’da ilan edilen iş gücü talebinin son başvuru Hükümlü/TMY) olmak. tarihi itibariyle 36 yaşından gün almamış olmak. • Herhangi bir Sosyal Güvenlik Kurumundan emeklilik, yaşlılık ve malullük aylığı almamış olmak. : • Başvuru yapan adaylardan sınav (yazılı veya sö",
+  "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/10/20261019-4-10.pdf",
+  "iller": [
+   {
+    "il": "İstanbul",
+    "adet": null,
+    "pozisyon": null,
+    "uygun_pozisyon": null,
+    "kaynak": "metin"
+   },
+   {
+    "il": "Mersin",
+    "adet": null,
+    "pozisyon": null,
+    "uygun_pozisyon": null,
+    "kaynak": "metin"
+   }
+  ],
+  "il_durumu": "aday"
+ },
+ {
+  "id": "rg-398868a6ed",
+  "kaynak": "Resmî Gazete",
+  "kurum": "Düzce Üniversitesi Rektörlüğünden",
+  "baslik": "SÖZLEŞMELİ PERSONEL ALIM İLANI (2026 -3)",
+  "il": "Düzce",
+  "ilce": null,
+  "yayin_tarihi": "2026-10-14",
+  "son_basvuru": "2026-10-28",
+  "durum": "uygun",
+  "nedenler": [
+   "Herhangi bir önlisans programı mezunu alınıyor",
+   "KPSS P93 puanı isteniyor",
+   "Metin taranmış PDF'ten OCR ile okundu; okuma hatası olabilir"
+  ],
+  "ozet": "aylar Üniversitemiz Sağlık Uygulama ve Araştırma Merkezi (Hastane) emrinde görev yapacaktır. İLAN NO 20260308 e va Koruma ve Güvenlik Görevlisi ÖĞRENİM — | Önlisans ADEDİ 2 Yükseköğretim kurumlarının herhangi bir önlisans programından mezun olmak, 10/06/2004 tarihli ve 5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanunun 10, Maddesinde yer alan şartları taşımak. 2024 KPSS P93 puan türünden sınava girmiş olmak, Son başvuru tarihi itibariyle geçerlilik süresi dolmamış silahlı/silahsız özel güvenlik görevlisi kimlik kartına sahip olmak İç ve dış mekânlarda vardiyalı çalışmasına engel bir durumu bu",
+  "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/10/20261014-4-8.pdf",
+  "iller": [],
+  "il_durumu": "yok",
+  "tablo_sorunlari": [
+   "OCR metninden aday il alınmadı"
+  ]
+ },
+ {
+  "id": "rg-167177f8d4",
+  "kaynak": "Resmî Gazete",
+  "kurum": "İstanbul Teknik Üniversitesi Rektörlüğünden",
+  "baslik": "657 sayılı Devlet Memurları Kanunu'nun 4 üncü maddesinin (RK) fıkrası ile 06.06.1978 tarih ve 7/15754 sayılı Rakanlar Ku",
+  "il": "İstanbul",
+  "ilce": null,
+  "yayin_tarihi": "2026-10-13",
+  "son_basvuru": null,
+  "durum": "uygun",
+  "nedenler": [
+   "Herhangi bir önlisans programı mezunu alınıyor",
+   "KPSS P93 puanı isteniyor",
+   "Metin taranmış PDF'ten OCR ile okundu; okuma hatası olabilir"
+  ],
+  "ozet": "erinin, yerine getirilmesini tazhlül eder. Bu pozisyonda istihdam edilecekler vardiyalı çalışma sistemine göre çalıştırılabilir. KGG-I Koruma ve Güvenlik Görevlisi |“ Erkek 2024 KPSS P93 a) Herhangi bir önlisans programından mezunu olmak b) Son başturu tarihi iibariyle 35 yaşımı doldurmamış olmak. 6) 2024 KPSS P93 puan türünden 60 ve üzeri puan almış olmak. $) Son başvuru tarihi itibarıyla geçerlilik süresi dolmamış olan özel güvenlik görevlisi kimlik kartına sahip olmak. d) Askerlik ile ilişiği bulunmamak, ©) 5188 sayılı Ozel Güvenlik Hizmetlerine Dair Kanunun 10 uncu maddesind",
+  "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/10/20261013-4-14.pdf",
   "iller": [],
   "il_durumu": "yok"
  }

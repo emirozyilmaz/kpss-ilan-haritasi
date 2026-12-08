@@ -1,0 +1,60 @@
+# Veri şeması v2 (sözleşme)
+
+`web/veri/ilanlar.json` → `{"guncelleme": ISO, "surum": 2, "ilanlar": [İlan]}`.
+v1 alanları (`id, kaynak, kurum, baslik, il, ilce, yayin_tarihi, son_basvuru, durum, nedenler, ozet, url, sayfa?, iller, il_durumu`)
+**aynen kalır**; `durum` = "Bilgisayar Programcılığı önlisans" hazır profilinin sonucu (uygun | olasi | incelenmeli | uygun_degil).
+Yeni alanlar eklenir; **`null` = ilandan okunamadı (bilinmiyor)**, boş liste = "yok/şart konmamış" DEĞİLDİR, bilinmiyorsa `null` yazılır.
+
+## İlan (yeni alanlar)
+
+| Alan | Tip | Açıklama |
+|---|---|---|
+| `kapsam` | `"genel"` | Artık tüm öğrenim düzeylerinin personel ilanları yayımlanır (akademik ve iptal hariç). |
+| `kurum_turu` | `bakanlik \| belediye \| universite \| yargi \| ajans_kurul \| diger` | Kurum adından. |
+| `kadro_turu` | `"4/B sözleşmeli" \| "657 memur" \| "daimi işçi" \| "geçici işçi" \| "diğer" \| null` | |
+| `basvuru_yolu` | `[{"tur": "kariyer_kapisi\|kurum_sitesi\|edevlet\|sahsen\|posta\|eposta\|iskur\|diger", "url"?: str, "not"?: str}] \| null` | İlandan; birden çok olabilir. `null` = okunamadı. |
+| `pozisyon_bazli` | bool | `true`: `pozisyonlar` ilandaki pozisyon tablosundan satır satır çıkarıldı. `false`: tek "ilan geneli" kaydı (şartlar ilanın tamamından toplandı; satırlar arası karışma olabilir → UI uyarır). |
+| `pozisyonlar` | `[Pozisyon]` | En az 1 öğe. |
+
+## Pozisyon
+
+| Alan | Tip | Açıklama |
+|---|---|---|
+| `ad` | str \| null | "Tekniker (Bilgisayar)", "Zabıta Memuru"; ilan geneli kaydında null. |
+| `adet` | int \| null | |
+| `ogrenim` | `["ortaogretim","onlisans","lisans","yukseklisans"]` alt kümesi \| null | Bu pozisyona kabul edilen düzeyler. |
+| `bolumler` | [str] \| null | İlandaki bölüm/program adları (ham, kısaltılmış). |
+| `herhangi_bolum` | bool \| null | "herhangi bir önlisans programı" vb. |
+| `puan_turu` | str \| null | "P3", "P93", "P94", "KPSSP10"… |
+| `taban_puan` | number \| null | |
+| `yas_ust` | int \| null | En büyük tamamlanmış yaş, dahil (bkz. Netleştirmeler). `dogum_alt` varsa o esas. |
+| `dogum_alt` | "YYYY-MM-DD" \| null | "01.01.1991 ve sonrası doğumlu". |
+| `cinsiyet` | `"kadin" \| "erkek" \| "hepsi" \| null` | |
+| `ehliyet` | [str] \| null | ["B"], ["D","E"]… |
+| `boy_min` | `{"erkek": int?, "kadin": int?}` \| null | cm |
+| `ozel_kontenjan` | str \| null | "engelli", "eski hükümlü/TMY", "şehit yakını"… (yalnız bu gruba açık). |
+| `diger` | [str] | Kısa şart notları (askerlik, sertifika, deneyim…), en çok ~6, her biri ≤ 60 karakter. |
+| `iller` | [{il, adet}] \| null | Pozisyonun görev yerleri (tablodan); yoksa ilanın `iller`'i geçerli. |
+| `kaynak` | `"tablo" \| "metin" \| "elle"` | |
+
+## Netleştirmeler (altın set sonrası, 08.12)
+- **`sartlar_okundu`** (pozisyon, bool): pozisyonun şart metni/satırı okunabildi (metinli PDF ya da güvenilir OCR).
+  `true` iken **kısıt alanları** (`yas_ust`, `dogum_alt`, `ehliyet`, `boy_min`, `ozel_kontenjan`) `null` ise = "ilanda bu şart yok" (kısıt uygulanmaz).
+  `false` iken `null` = okunamadı (bilinmiyor). **Gerekli alanlar** (`ogrenim`, `bolumler`/`herhangi_bolum`, `puan_turu`) için `null` her zaman bilinmiyor.
+- `cinsiyet`: ilan susuyorsa `"hepsi"`.
+- `puan_turu`: **liste** (`["P94","P93"]`); değerler `P3, P93, P94, P10…, EKPSS`; KPSSP3 → P3.
+- `yas_ust` = başvurabilecek **en büyük tamamlanmış yaş (dahil)**: "N yaşını doldurmamış" → N-1; "N yaşından gün almamış" → N; "N yaşından büyük olmamak" / "N yaşını geçmemiş" → N.
+- `iller` içinde "MERKEZ" satırı → `{"il": <kurumun merkez ili, genelde Ankara>, "merkez": true}`.
+- Birime göre değişen şart (ör. bazı illerde D+SRC) → `diger` notu; ana alan en geniş/ortak şartı tutar.
+- Pozisyon kimliği: `ad` tekrarlayabilir; sıra (tablodaki satır sırası) korunur.
+
+## Eşleştirme (UI, istemci tarafı) — üç değerli
+Profil: öğrenim düzeyi, bölüm (serbest metin + hazır liste), puan türü + puan, doğum tarihi/yaş, cinsiyet, ehliyet.
+Her pozisyon her şart için **uyar / uymaz / bilinmiyor** verir. Pozisyon sonucu: herhangi biri *uymaz* → uymaz;
+hepsi *uyar* → uygun; aksi halde *şartı okunamadı*. İlan sonucu = pozisyonların en iyisi. **Bilinmiyor hiçbir zaman gizlenmez**
+("Şartı okunamadı — ilana bakın" grubunda gösterilir). Profil yalnız `localStorage`'da tutulur (URL'ye yazılmaz).
+İlk ziyarette profil boştur; "Bilgisayar Programcılığı önlisans" hazır profili tek dokunuşla seçilir.
+
+## Elle düzeltmeler (`data/elle_dogrulanan.json`)
+`"durum": "elendi"` artık yayından düşürmez; `durum` = `"uygun_degil"` (BP profili) olarak kalır ve kayıt yayımlanır.
+Elle kayıt `pozisyonlar`/`basvuru_yolu` da verebilir; otomatik sonucu ezer.

@@ -1,0 +1,1896 @@
+[
+ {
+  "pdf": "rg/20261129/20261129-4-5.pdf",
+  "sayfa": [
+   7,
+   9
+  ],
+  "kurum": "Gelir İdaresi Başkanlığı",
+  "beklenen": {
+   "kadro_turu": "4/B sözleşmeli",
+   "basvuru_yolu": [
+    {
+     "tur": "kariyer_kapisi",
+     "url": "https://kariyerkapisi.gov.tr/isealim",
+     "not": "e-Devlet 'Gelir İdaresi Başkanlığı - Kariyer Kapısı Kamu İşe Alım' hizmeti veya Kariyer Kapısı sitesi"
+    }
+   ],
+   "pozisyon_bazli": true,
+   "pozisyonlar": [
+    {
+     "ad": "Tekniker (Elektrik)",
+     "adet": 5,
+     "ogrenim": [
+      "onlisans"
+     ],
+     "bolumler": [
+      "Elektrik",
+      "Elektrik-Elektronik Teknolojisi",
+      "Endüstriyel Otomasyon Teknolojileri",
+      "Endüstriyel Elektronik"
+     ],
+     "bolumler_tam": false,
+     "herhangi_bolum": false,
+     "puan_turu": [
+      "P93"
+     ],
+     "taban_puan": 70,
+     "yas_ust": 34,
+     "dogum_alt": "1991-01-01",
+     "cinsiyet": "hepsi",
+     "ehliyet": null,
+     "boy_min": null,
+     "ozel_kontenjan": null,
+     "iller": [
+      {
+       "il": "Ankara",
+       "adet": 1,
+       "merkez": true
+      },
+      {
+       "il": "Gaziantep",
+       "adet": 1
+      },
+      {
+       "il": "İstanbul",
+       "adet": 2
+      },
+      {
+       "il": "Samsun",
+       "adet": 1
+      }
+     ],
+     "sartlar_okundu": true
+    },
+    {
+     "ad": "Tekniker (İnşaat)",
+     "adet": 5,
+     "ogrenim": [
+      "onlisans"
+     ],
+     "bolumler": [
+      "İnşaat",
+      "İnşaat Teknikerliği",
+      "İnşaat Teknolojisi"
+     ],
+     "bolumler_tam": false,
+     "herhangi_bolum": false,
+     "puan_turu": [
+      "P93"
+     ],
+     "taban_puan": 70,
+     "yas_ust": 34,
+     "dogum_alt": "1991-01-01",
+     "cinsiyet": "hepsi",
+     "ehliyet": null,
+     "boy_min": null,
+     "ozel_kontenjan": null,
+     "iller": [
+      {
+       "il": "Ankara",
+       "adet": 1
+      },
+      {
+       "il": "Gaziantep",
+       "adet": 1
+      },
+      {
+       "il": "İzmir",
+       "adet": 2
+      },
+      {
+       "il": "Zonguldak",
+       "adet": 1
+      }
+     ],
+     "sartlar_okundu": true
+    },
+    {
+     "ad": "Tekniker (İklimlendirme)",
+     "adet": 3,
+     "ogrenim": [
+      "onlisans"
+     ],
+     "bolumler": [
+      "İklimlendirme-Soğutma",
+      "Soğutma Tesisatçılığı",
+      "Soğutma Tesisatı",
+      "Soğutma ve Havalandırma",
+      "İklimlendirme Teknolojisi"
+     ],
+     "bolumler_tam": false,
+     "herhangi_bolum": false,
+     "puan_turu": [
+      "P93"
+     ],
+     "taban_puan": 70,
+     "yas_ust": 34,
+     "dogum_alt": "1991-01-01",
+     "cinsiyet": "hepsi",
+     "ehliyet": null,
+     "boy_min": null,
+     "ozel_kontenjan": null,
+     "iller": [
+      {
+       "il": "Adana",
+       "adet": 1
+      },
+      {
+       "il": "İstanbul",
+       "adet": 2
+      }
+     ],
+     "sartlar_okundu": true
+    },
+    {
+     "ad": "Tekniker (Tesisat)",
+     "adet": 2,
+     "ogrenim": [
+      "onlisans"
+     ],
+     "bolumler": [
+      "Doğalgaz, Isıtma ve Sıhhi Tesisat Teknolojisi",
+      "Sıhhi Tesisat",
+      "Sıhhi Tesisat ve Doğalgaz",
+      "Doğalgaz ve Isıtma",
+      "Tesisat Teknolojisi"
+     ],
+     "bolumler_tam": false,
+     "herhangi_bolum": false,
+     "puan_turu": [
+      "P93"
+     ],
+     "taban_puan": 70,
+     "yas_ust": 34,
+     "dogum_alt": "1991-01-01",
+     "cinsiyet": "hepsi",
+     "ehliyet": null,
+     "boy_min": null,
+     "ozel_kontenjan": null,
+     "iller": [
+      {
+       "il": "Antalya",
+       "adet": 1
+      },
+      {
+       "il": "İzmir",
+       "adet": 1
+      }
+     ],
+     "sartlar_okundu": true
+    },
+    {
+     "ad": "Tekniker (Bilgisayar)",
+     "adet": 8,
+     "ogrenim": [
+      "onlisans"
+     ],
+     "bolumler": [
+      "Bilgisayar Programcılığı",
+      "Bilgisayar Teknolojisi",
+      "Bilgisayar Destekli Tasarım ve Animasyon",
+      "Bilgisayar Operatörlüğü"
+     ],
+     "bolumler_tam": false,
+     "herhangi_bolum": false,
+     "puan_turu": [
+      "P93"
+     ],
+     "taban_puan": 70,
+     "yas_ust": 34,
+     "dogum_alt": "1991-01-01",
+     "cinsiyet": "hepsi",
+     "ehliyet": null,
+     "boy_min": null,
+     "ozel_kontenjan": null,
+     "iller": [
+      {
+       "il": "Ankara",
+       "adet": 1,
+       "merkez": true
+      },
+      {
+       "il": "Ağrı",
+       "adet": 1
+      },
+      {
+       "il": "İstanbul",
+       "adet": 1
+      },
+      {
+       "il": "Kırşehir",
+       "adet": 1
+      },
+      {
+       "il": "Konya",
+       "adet": 1
+      },
+      {
+       "il": "Ordu",
+       "adet": 1
+      },
+      {
+       "il": "Sinop",
+       "adet": 1
+      },
+      {
+       "il": "Van",
+       "adet": 1
+      }
+     ],
+     "sartlar_okundu": true
+    }
+   ]
+  },
+  "kanit": "s.7: 'Tekniker pozisyonu için toplam 23 (yirmi üç)' + görev yeri tablosu; s.8: '35 (otuz beş) yaşını doldurmamış olmak (01.01.1991 tarih ve sonraki doğumlular)', 'KPSS P93 puan türünden en az 70 puan', 'Tekniker (Bilgisayar) pozisyonu için; Bilgisayar Programcılığı, Bilgisayar Teknolojisi, ...'; başvuru s.8 IV. s.9 okunmadı."
+ },
+ {
+  "pdf": "rg/20261129/20261129-4-5.pdf",
+  "sayfa": [
+   13,
+   15
+  ],
+  "kurum": "Gelir İdaresi Başkanlığı",
+  "beklenen": {
+   "kadro_turu": "4/B sözleşmeli",
+   "basvuru_yolu": [
+    {
+     "tur": "kariyer_kapisi",
+     "url": "https://kariyerkapisi.gov.tr/isealim",
+     "not": "e-Devlet 'Gelir İdaresi Başkanlığı - Kariyer Kapısı Kamu İşe Alım' hizmeti veya Kariyer Kapısı sitesi"
+    }
+   ],
+   "pozisyon_bazli": true,
+   "pozisyonlar": [
+    {
+     "ad": "Destek Personeli (Şoför)",
+     "adet": 27,
+     "ogrenim": [
+      "onlisans"
+     ],
+     "bolumler": [
+      "Otobüs Şoförlüğü (Kaptanlık)",
+      "Otobüs Şoförlüğü",
+      "Otobüs Kaptanlığı"
+     ],
+     "bolumler_tam": false,
+     "herhangi_bolum": false,
+     "puan_turu": [
+      "P93"
+     ],
+     "taban_puan": 70,
+     "yas_ust": 34,
+     "dogum_alt": "1991-01-01",
+     "cinsiyet": "hepsi",
+     "ehliyet": [
+      "D"
+     ],
+     "boy_min": null,
+     "ozel_kontenjan": null,
+     "iller": [
+      {
+       "il": "Ankara",
+       "adet": 2,
+       "merkez": true
+      },
+      {
+       "il": "Afyonkarahisar",
+       "adet": 1
+      },
+      {
+       "il": "Ankara",
+       "adet": 2
+      },
+      {
+       "il": "Bayburt",
+       "adet": 1
+      },
+      {
+       "il": "Bursa",
+       "adet": 1
+      },
+      {
+       "il": "Eskişehir",
+       "adet": 1
+      },
+      {
+       "il": "Gaziantep",
+       "adet": 1
+      },
+      {
+       "il": "İstanbul",
+       "adet": 7
+      },
+      {
+       "il": "İzmir",
+       "adet": 2
+      },
+      {
+       "il": "Kırşehir",
+       "adet": 1
+      },
+      {
+       "il": "Kocaeli",
+       "adet": 1
+      },
+      {
+       "il": "Mersin",
+       "adet": 1
+      },
+      {
+       "il": "Muğla",
+       "adet": 1
+      },
+      {
+       "il": "Nevşehir",
+       "adet": 1
+      },
+      {
+       "il": "Siirt",
+       "adet": 1
+      },
+      {
+       "il": "Sinop",
+       "adet": 1
+      },
+      {
+       "il": "Şanlıurfa",
+       "adet": 1
+      },
+      {
+       "il": "Yozgat",
+       "adet": 1
+      }
+     ],
+     "sartlar_okundu": true
+    }
+   ]
+  },
+  "kanit": "s.13: 'Destek Personeli (Şoför) pozisyonu için toplam 27 (yirmi yedi)' + tablo; s.14: 'Otobüs Şoförlüğü (Kaptanlık), Otobüs Şoförlüğü, Otobüs Kaptanlığı ön lisans', 'KPSS P93 puan türünden en az 70', 'D sınıfı sürücü belgesi', '35 yaşını doldurmamış (01.01.1991 ...)'. s.15 okunmadı."
+ },
+ {
+  "pdf": "rg/20261204/20261204-4-16.pdf",
+  "sayfa": null,
+  "kurum": "Tarım ve Orman Bakanlığı Doğa Koruma ve Millî Parklar Genel Müdürlüğü",
+  "beklenen": {
+   "kadro_turu": "4/B sözleşmeli",
+   "basvuru_yolu": [
+    {
+     "tur": "kariyer_kapisi",
+     "url": "https://kariyerkapisi.gov.tr",
+     "not": "e-Devlet 'Tarım ve Orman Bakanlığı - Kariyer Kapısı Kamu İşe Alım' hizmeti veya Kariyer Kapısı; posta/diğer yollar kabul edilmez"
+    }
+   ],
+   "pozisyon_bazli": true,
+   "pozisyonlar": [
+    {
+     "ad": "Mühendis (Gıda)",
+     "adet": 1,
+     "ogrenim": [
+      "lisans"
+     ],
+     "bolumler": [
+      "Gıda Mühendisliği",
+      "Gıda İşleme Mühendisliği"
+     ],
+     "bolumler_tam": false,
+     "herhangi_bolum": false,
+     "puan_turu": [
+      "P3"
+     ],
+     "taban_puan": 70,
+     "yas_ust": null,
+     "dogum_alt": null,
+     "cinsiyet": "hepsi",
+     "ehliyet": null,
+     "boy_min": null,
+     "ozel_kontenjan": null,
+     "iller": [
+      {
+       "il": "Ankara",
+       "adet": 1
+      }
+     ],
+     "sartlar_okundu": true
+    },
+    {
+     "ad": "Destek Personeli (Şoför)",
+     "adet": 2,
+     "ogrenim": [
+      "ortaogretim"
+     ],
+     "bolumler": null,
+     "bolumler_tam": false,
+     "herhangi_bolum": true,
+     "puan_turu": [
+      "P94"
+     ],
+     "taban_puan": 50,
+     "yas_ust": null,
+     "dogum_alt": null,
+     "cinsiyet": "hepsi",
+     "ehliyet": [
+      "D"
+     ],
+     "boy_min": null,
+     "ozel_kontenjan": null,
+     "iller": [
+      {
+       "il": "Ankara",
+       "adet": 2
+      }
+     ],
+     "sartlar_okundu": true
+    },
+    {
+     "ad": "Destek Personeli (Temizlik)",
+     "adet": 12,
+     "ogrenim": [
+      "ortaogretim"
+     ],
+     "bolumler": null,
+     "bolumler_tam": false,
+     "herhangi_bolum": true,
+     "puan_turu": [
+      "P94"
+     ],
+     "taban_puan": 50,
+     "yas_ust": null,
+     "dogum_alt": null,
+     "cinsiyet": "hepsi",
+     "ehliyet": null,
+     "boy_min": null,
+     "ozel_kontenjan": null,
+     "iller": [
+      {
+       "il": "Ankara",
+       "adet": 12
+      }
+     ],
+     "sartlar_okundu": true
+    },
+    {
+     "ad": "Destek Personeli (Aşçı)",
+     "adet": 2,
+     "ogrenim": [
+      "ortaogretim"
+     ],
+     "bolumler": null,
+     "bolumler_tam": false,
+     "herhangi_bolum": true,
+     "puan_turu": [
+      "P94"
+     ],
+     "taban_puan": 50,
+     "yas_ust": null,
+     "dogum_alt": null,
+     "cinsiyet": "hepsi",
+     "ehliyet": null,
+     "boy_min": null,
+     "ozel_kontenjan": null,
+     "iller": [
+      {
+       "il": "Ankara",
+       "adet": 2
+      }
+     ],
+     "sartlar_okundu": true
+    },
+    {
+     "ad": "Tekniker (Bilgisayar)",
+     "adet": 1,
+     "ogrenim": [
+      "onlisans"
+     ],
+     "bolumler": [
+      "Bilgisayar ve Enformasyon Sistemleri",
+      "Bilişim Sistemleri ve Teknolojileri",
+      "Bilgisayar Teknolojileri ve Yönetimi",
+      "Bilgisayar Teknolojisi",
+      "Bilgisayar Donanımı"
+     ],
+     "bolumler_tam": false,
+     "herhangi_bolum": false,
+     "puan_turu": [
+      "P93"
+     ],
+     "taban_puan": 70,
+     "yas_ust": null,
+     "dogum_alt": null,
+     "cinsiyet": "hepsi",
+     "ehliyet": null,
+     "boy_min": null,
+     "ozel_kontenjan": null,
+     "iller": [
+      {
+       "il": "Ankara",
+       "adet": 1
+      }
+     ],
+     "sartlar_okundu": true
+    },
+    {
+     "ad": "Tekniker (Gıda)",
+     "adet": 1,
+     "ogrenim": [
+      "onlisans"
+     ],
+     "bolumler": [
+      "Gıda Teknolojisi",
+      "Gıda Teknikerliği",
+      "Fermantasyon",
+      "Fermantasyon Teknikerliği",
+      "Fermente Ürünler"
+     ],
+     "bolumler_tam": false,
+     "herhangi_bolum": false,
+     "puan_turu": [
+      "P93"
+     ],
+     "taban_puan": 70,
+     "yas_ust": null,
+     "dogum_alt": null,
+     "cinsiyet": "hepsi",
+     "ehliyet": null,
+     "boy_min": null,
+     "ozel_kontenjan": null,
+     "iller": [
+      {
+       "il": "Ankara",
+       "adet": 1
+      }
+     ],
+     "sartlar_okundu": true
+    },
+    {
+     "ad": "Teknisyen (Tesisat Teknolojisi ve İklimlendirme)",
+     "adet": 1,
+     "ogrenim": [
+      "ortaogretim"
+     ],
+     "bolumler": [
+      "Tesisat Teknolojisi Alanı ve Dalları",
+      "Tesisat Teknolojisi ve İklimlendirme Alanı ve Dalları"
+     ],
+     "bolumler_tam": false,
+     "herhangi_bolum": false,
+     "puan_turu": [
+      "P94"
+     ],
+     "taban_puan": 50,
+     "yas_ust": null,
+     "dogum_alt": null,
+     "cinsiyet": "hepsi",
+     "ehliyet": null,
+     "boy_min": null,
+     "ozel_kontenjan": null,
+     "iller": [
+      {
+       "il": "Ankara",
+       "adet": 1
+      }
+     ],
+     "sartlar_okundu": true
+    },
+    {
+     "ad": "Teknisyen (Elektrik-Elektronik)",
+     "adet": 1,
+     "ogrenim": [
+      "ortaogretim"
+     ],
+     "bolumler": [
+      "Elektrik-Elektronik Teknolojisi Alanı ve Dalları"
+     ],
+     "bolumler_tam": false,
+     "herhangi_bolum": false,
+     "puan_turu": [
+      "P94"
+     ],
+     "taban_puan": 50,
+     "yas_ust": null,
+     "dogum_alt": null,
+     "cinsiyet": "hepsi",
+     "ehliyet": null,
+     "boy_min": null,
+     "ozel_kontenjan": null,
+     "iller": [
+      {
+       "il": "Ankara",
+       "adet": 1
+      }
+     ],
+     "sartlar_okundu": true
+    },
+    {
+     "ad": "Avukat",
+     "adet": 10,
+     "ogrenim": [
+      "lisans"
+     ],
+     "bolumler": [
+      "Hukuk"
+     ],
+     "bolumler_tam": false,
+     "herhangi_bolum": false,
+     "puan_turu": [
+      "P3"
+     ],
+     "taban_puan": 70,
+     "yas_ust": null,
+     "dogum_alt": null,
+     "cinsiyet": "hepsi",
+     "ehliyet": null,
+     "boy_min": null,
+     "ozel_kontenjan": null,
+     "iller": null,
+     "sartlar_okundu": true
+    },
+    {
+     "ad": "Biolog",
+     "adet": 12,
+     "ogrenim": [
+      "lisans"
+     ],
+     "bolumler": [
+      "Biyoloji",
+      "Tıbbi Biyolojik Bilimler",
+      "Biyoloji Bilimleri ve Biyomühendislik",
+      "Moleküler Biyoloji",
+      "Moleküler Biyoloji ve Genetik"
+     ],
+     "bolumler_tam": false,
+     "herhangi_bolum": false,
+     "puan_turu": [
+      "P3"
+     ],
+     "taban_puan": 70,
+     "yas_ust": null,
+     "dogum_alt": null,
+     "cinsiyet": "hepsi",
+     "ehliyet": null,
+     "boy_min": null,
+     "ozel_kontenjan": null,
+     "iller": null,
+     "sartlar_okundu": true
+    },
+    {
+     "ad": "Veteriner Hekim",
+     "adet": 25,
+     "ogrenim": [
+      "lisans"
+     ],
+     "bolumler": [
+      "Veteriner"
+     ],
+     "bolumler_tam": false,
+     "herhangi_bolum": false,
+     "puan_turu": [
+      "P3"
+     ],
+     "taban_puan": 70,
+     "yas_ust": null,
+     "dogum_alt": null,
+     "cinsiyet": "hepsi",
+     "ehliyet": null,
+     "boy_min": null,
+     "ozel_kontenjan": null,
+     "iller": null,
+     "sartlar_okundu": true
+    },
+    {
+     "ad": "Orman Muhafaza Memuru",
+     "adet": 86,
+     "ogrenim": [
+      "onlisans"
+     ],
+     "bolumler": [
+      "Ormancılık ve Orman Ürünleri",
+      "Orman İşletmeciliği",
+      "Ormancılık",
+      "Orman Ürünleri",
+      "Odun Dışı Orman Ürünleri"
+     ],
+     "bolumler_tam": false,
+     "herhangi_bolum": false,
+     "puan_turu": [
+      "P93"
+     ],
+     "taban_puan": 70,
+     "yas_ust": null,
+     "dogum_alt": null,
+     "cinsiyet": "erkek",
+     "ehliyet": null,
+     "boy_min": null,
+     "ozel_kontenjan": null,
+     "iller": null,
+     "sartlar_okundu": true
+    },
+    {
+     "ad": "Koruma ve Güvenlik Görevlisi",
+     "adet": 36,
+     "ogrenim": [
+      "ortaogretim"
+     ],
+     "bolumler": null,
+     "bolumler_tam": false,
+     "herhangi_bolum": true,
+     "puan_turu": [
+      "P94"
+     ],
+     "taban_puan": 50,
+     "yas_ust": null,
+     "dogum_alt": null,
+     "cinsiyet": "erkek",
+     "ehliyet": null,
+     "boy_min": {
+      "erkek": 160
+     },
+     "ozel_kontenjan": null,
+     "iller": null,
+     "sartlar_okundu": true
+    },
+    {
+     "ad": "Destek Personeli (Şoför)",
+     "adet": 96,
+     "ogrenim": [
+      "ortaogretim"
+     ],
+     "bolumler": null,
+     "bolumler_tam": false,
+     "herhangi_bolum": true,
+     "puan_turu": [
+      "P94"
+     ],
+     "taban_puan": 50,
+     "yas_ust": null,
+     "dogum_alt": null,
+     "cinsiyet": "hepsi",
+     "ehliyet": [
+      "B"
+     ],
+     "boy_min": null,
+     "ozel_kontenjan": null,
+     "iller": null,
+     "sartlar_okundu": true
+    },
+    {
+     "ad": "Destek Personeli (Temizlik)",
+     "adet": 54,
+     "ogrenim": [
+      "ortaogretim"
+     ],
+     "bolumler": null,
+     "bolumler_tam": false,
+     "herhangi_bolum": true,
+     "puan_turu": [
+      "P94"
+     ],
+     "taban_puan": 50,
+     "yas_ust": null,
+     "dogum_alt": null,
+     "cinsiyet": "hepsi",
+     "ehliyet": null,
+     "boy_min": null,
+     "ozel_kontenjan": null,
+     "iller": null,
+     "sartlar_okundu": true
+    },
+    {
+     "ad": "Mühendis (Bilgisayar)",
+     "adet": 1,
+     "ogrenim": [
+      "lisans"
+     ],
+     "bolumler": [
+      "Bilgisayar Mühendisliği",
+      "Bilgisayar Bilimleri Mühendisliği",
+      "Bilgisayar Bilimi ve Mühendisliği",
+      "Bilişim Sistemleri Mühendisliği",
+      "Bilgisayar ve Enformatik Mühendisliği"
+     ],
+     "bolumler_tam": false,
+     "herhangi_bolum": false,
+     "puan_turu": [
+      "P3"
+     ],
+     "taban_puan": 70,
+     "yas_ust": null,
+     "dogum_alt": null,
+     "cinsiyet": "hepsi",
+     "ehliyet": null,
+     "boy_min": null,
+     "ozel_kontenjan": null,
+     "iller": null,
+     "sartlar_okundu": true
+    },
+    {
+     "ad": "Mühendis (Harita)",
+     "adet": 6,
+     "ogrenim": [
+      "lisans"
+     ],
+     "bolumler": [
+      "Jeodezi ve Fotogrametri Mühendisliği",
+      "Jeodezi ve Haritacılık Mühendisliği",
+      "Harita Mühendisliği",
+      "Geomatik Mühendisliği"
+     ],
+     "bolumler_tam": false,
+     "herhangi_bolum": false,
+     "puan_turu": [
+      "P3"
+     ],
+     "taban_puan": 70,
+     "yas_ust": null,
+     "dogum_alt": null,
+     "cinsiyet": "hepsi",
+     "ehliyet": null,
+     "boy_min": null,
+     "ozel_kontenjan": null,
+     "iller": null,
+     "sartlar_okundu": true
+    },
+    {
+     "ad": "Mühendis (İnşaat)",
+     "adet": 5,
+     "ogrenim": [
+      "lisans"
+     ],
+     "bolumler": [
+      "İnşaat Mühendisliği"
+     ],
+     "bolumler_tam": false,
+     "herhangi_bolum": false,
+     "puan_turu": [
+      "P3"
+     ],
+     "taban_puan": 70,
+     "yas_ust": null,
+     "dogum_alt": null,
+     "cinsiyet": "hepsi",
+     "ehliyet": null,
+     "boy_min": null,
+     "ozel_kontenjan": null,
+     "iller": null,
+     "sartlar_okundu": true
+    },
+    {
+     "ad": "Mühendis (Elektrik-Elektronik)",
+     "adet": 1,
+     "ogrenim": [
+      "lisans"
+     ],
+     "bolumler": [
+      "Elektrik Mühendisliği",
+      "Elektrik ve Elektronik Mühendisliği",
+      "Elektrik-Elektronik Mühendisliği"
+     ],
+     "bolumler_tam": false,
+     "herhangi_bolum": false,
+     "puan_turu": [
+      "P3"
+     ],
+     "taban_puan": 70,
+     "yas_ust": null,
+     "dogum_alt": null,
+     "cinsiyet": "hepsi",
+     "ehliyet": null,
+     "boy_min": null,
+     "ozel_kontenjan": null,
+     "iller": null,
+     "sartlar_okundu": true
+    },
+    {
+     "ad": "Mühendis (Makine)",
+     "adet": 1,
+     "ogrenim": [
+      "lisans"
+     ],
+     "bolumler": [
+      "Makine Mühendisliği",
+      "Makine ve İmalat Mühendisliği",
+      "Makine ve Üretim Mühendisliği",
+      "Makine ve Malzeme Mühendisliği"
+     ],
+     "bolumler_tam": false,
+     "herhangi_bolum": false,
+     "puan_turu": [
+      "P3"
+     ],
+     "taban_puan": 70,
+     "yas_ust": null,
+     "dogum_alt": null,
+     "cinsiyet": "hepsi",
+     "ehliyet": null,
+     "boy_min": null,
+     "ozel_kontenjan": null,
+     "iller": null,
+     "sartlar_okundu": true
+    },
+    {
+     "ad": "Mühendis (Su Ürünleri)",
+     "adet": 1,
+     "ogrenim": [
+      "lisans"
+     ],
+     "bolumler": [
+      "Su Ürünleri",
+      "Su Ürünleri Mühendisliği"
+     ],
+     "bolumler_tam": false,
+     "herhangi_bolum": false,
+     "puan_turu": [
+      "P3"
+     ],
+     "taban_puan": 70,
+     "yas_ust": null,
+     "dogum_alt": null,
+     "cinsiyet": "hepsi",
+     "ehliyet": null,
+     "boy_min": null,
+     "ozel_kontenjan": null,
+     "iller": null,
+     "sartlar_okundu": true
+    },
+    {
+     "ad": "Mühendis (Orman)",
+     "adet": 42,
+     "ogrenim": [
+      "lisans"
+     ],
+     "bolumler": [
+      "Orman Mühendisliği"
+     ],
+     "bolumler_tam": false,
+     "herhangi_bolum": false,
+     "puan_turu": [
+      "P3"
+     ],
+     "taban_puan": 70,
+     "yas_ust": null,
+     "dogum_alt": null,
+     "cinsiyet": "hepsi",
+     "ehliyet": null,
+     "boy_min": null,
+     "ozel_kontenjan": null,
+     "iller": null,
+     "sartlar_okundu": true
+    },
+    {
+     "ad": "Mühendis (Orman Endüstri)",
+     "adet": 5,
+     "ogrenim": [
+      "lisans"
+     ],
+     "bolumler": [
+      "Ağaç İşleri Endüstri Mühendisliği",
+      "Ağaç İşleri Endüstrisi Mühendisliği",
+      "Orman Endüstrisi Mühendisliği"
+     ],
+     "bolumler_tam": false,
+     "herhangi_bolum": false,
+     "puan_turu": [
+      "P3"
+     ],
+     "taban_puan": 70,
+     "yas_ust": null,
+     "dogum_alt": null,
+     "cinsiyet": "hepsi",
+     "ehliyet": null,
+     "boy_min": null,
+     "ozel_kontenjan": null,
+     "iller": null,
+     "sartlar_okundu": true
+    },
+    {
+     "ad": "Tekniker (Av ve Yaban Hayvanı)",
+     "adet": 1,
+     "ogrenim": [
+      "onlisans"
+     ],
+     "bolumler": [
+      "Av ve Yaban Hayatı",
+      "Avcılık ve Yaban Hayatı"
+     ],
+     "bolumler_tam": false,
+     "herhangi_bolum": false,
+     "puan_turu": [
+      "P93"
+     ],
+     "taban_puan": 70,
+     "yas_ust": null,
+     "dogum_alt": null,
+     "cinsiyet": "hepsi",
+     "ehliyet": null,
+     "boy_min": null,
+     "ozel_kontenjan": null,
+     "iller": null,
+     "sartlar_okundu": true
+    },
+    {
+     "ad": "Tekniker (Makine)",
+     "adet": 1,
+     "ogrenim": [
+      "onlisans"
+     ],
+     "bolumler": [
+      "Makine",
+      "İş Makineleri",
+      "Makine Yağları ve Yağlama Teknolojisi",
+      "Bilgisayar Destekli Makine",
+      "Termik Santral Makineleri"
+     ],
+     "bolumler_tam": false,
+     "herhangi_bolum": false,
+     "puan_turu": [
+      "P93"
+     ],
+     "taban_puan": 70,
+     "yas_ust": null,
+     "dogum_alt": null,
+     "cinsiyet": "hepsi",
+     "ehliyet": null,
+     "boy_min": null,
+     "ozel_kontenjan": null,
+     "iller": null,
+     "sartlar_okundu": true
+    },
+    {
+     "ad": "Tekniker (Elektrik)",
+     "adet": 1,
+     "ogrenim": [
+      "onlisans"
+     ],
+     "bolumler": [
+      "Elektrik",
+      "Elektrik Teknolojisi",
+      "Elektronik",
+      "Elektrik-Elektronik",
+      "Endüstriyel Elektronik"
+     ],
+     "bolumler_tam": false,
+     "herhangi_bolum": false,
+     "puan_turu": [
+      "P93"
+     ],
+     "taban_puan": 70,
+     "yas_ust": null,
+     "dogum_alt": null,
+     "cinsiyet": "hepsi",
+     "ehliyet": null,
+     "boy_min": null,
+     "ozel_kontenjan": null,
+     "iller": null,
+     "sartlar_okundu": true
+    },
+    {
+     "ad": "Tekniker (Harita)",
+     "adet": 1,
+     "ogrenim": [
+      "onlisans"
+     ],
+     "bolumler": [
+      "Harita",
+      "Harita Kadastro",
+      "Harita ve Maden Ölçme",
+      "Harita Teknikerliği",
+      "Harita ve Kadastro"
+     ],
+     "bolumler_tam": false,
+     "herhangi_bolum": false,
+     "puan_turu": [
+      "P93"
+     ],
+     "taban_puan": 70,
+     "yas_ust": null,
+     "dogum_alt": null,
+     "cinsiyet": "hepsi",
+     "ehliyet": null,
+     "boy_min": null,
+     "ozel_kontenjan": null,
+     "iller": null,
+     "sartlar_okundu": true
+    }
+   ]
+  },
+  "kanit": "İlk 8 pozisyon merkez (Ankara), sonraki 19 taşra. s.1: 'toplam 406 personel'; s.9 merkez tablosu: 'Mühendis (Gıda) 1, Şoför 2, Temizlik 12, Aşçı 2, Bilgisayar 1, Gıda 1, ... TOPLAM 21'; s.12 taşra genel toplam satırı: '10 12 25 86 36 96 54 1 6 5 1 1 1 42 5 1 1 1 1 385'; s.3 'Tekniker (Bilgisayar) ... KPSSP93 ... asgari 70'; s.5 KGG 'f) 160 cm'den kısa boylu olmamak', 'h) Cinsiyeti erkek olmak'; s.6 OMM 'ç) Cinsiyeti erkek olmak'; s.4 taşra şoför 'En az B sınıfı' (İstanbul ve Van DKMP Md. için 'en az D sınıfı sürücü belgesi ile SRC'); s.7 başvuru. Taşra il/birim dağılımı (s.10-12) okunmadı -> iller null."
+ },
+ {
+  "pdf": "rg/20261203/20261203-4-8.pdf",
+  "sayfa": null,
+  "kurum": "Karayolları Genel Müdürlüğü",
+  "beklenen": {
+   "kadro_turu": "4/B sözleşmeli",
+   "basvuru_yolu": [
+    {
+     "tur": "kariyer_kapisi",
+     "url": "https://kariyerkapisi.gov.tr/isealim",
+     "not": "sadece Kariyer Kapısı; şahsen/posta kabul edilmez"
+    }
+   ],
+   "pozisyon_bazli": true,
+   "pozisyonlar": [
+    {
+     "ad": "Elektrik Elektronik Mühendisi",
+     "adet": 2,
+     "ogrenim": [
+      "lisans"
+     ],
+     "bolumler": [
+      "Elektrik Mühendisliği",
+      "Elektrik ve Elektronik Mühendisliği",
+      "Elektrik-Elektronik Mühendisliği",
+      "Elektronik Mühendisliği",
+      "Mikroelektronik Mühendisliği"
+     ],
+     "bolumler_tam": false,
+     "herhangi_bolum": false,
+     "puan_turu": [
+      "P3"
+     ],
+     "taban_puan": 70,
+     "yas_ust": null,
+     "dogum_alt": null,
+     "cinsiyet": "hepsi",
+     "ehliyet": null,
+     "boy_min": null,
+     "ozel_kontenjan": null,
+     "iller": [
+      {
+       "il": "Ankara",
+       "adet": 2
+      }
+     ],
+     "sartlar_okundu": true
+    },
+    {
+     "ad": "İnşaat Mühendisi",
+     "adet": 4,
+     "ogrenim": [
+      "lisans"
+     ],
+     "bolumler": [
+      "İnşaat Mühendisliği"
+     ],
+     "bolumler_tam": false,
+     "herhangi_bolum": false,
+     "puan_turu": [
+      "P3"
+     ],
+     "taban_puan": 70,
+     "yas_ust": null,
+     "dogum_alt": null,
+     "cinsiyet": "hepsi",
+     "ehliyet": null,
+     "boy_min": null,
+     "ozel_kontenjan": null,
+     "iller": [
+      {
+       "il": "Ankara",
+       "adet": 1
+      },
+      {
+       "il": "Bursa",
+       "adet": 1
+      },
+      {
+       "il": "Kastamonu",
+       "adet": 2
+      }
+     ],
+     "sartlar_okundu": true
+    },
+    {
+     "ad": "Harita Mühendisi",
+     "adet": 2,
+     "ogrenim": [
+      "lisans"
+     ],
+     "bolumler": [
+      "Jeodezi ve Fotogrametri Mühendisliği",
+      "Jeodezi ve Haritacılık Mühendisliği",
+      "Harita Mühendisliği",
+      "Geomatik Mühendisliği"
+     ],
+     "bolumler_tam": false,
+     "herhangi_bolum": false,
+     "puan_turu": [
+      "P3"
+     ],
+     "taban_puan": 70,
+     "yas_ust": null,
+     "dogum_alt": null,
+     "cinsiyet": "hepsi",
+     "ehliyet": null,
+     "boy_min": null,
+     "ozel_kontenjan": null,
+     "iller": [
+      {
+       "il": "Ankara",
+       "adet": 1
+      },
+      {
+       "il": "Erzurum",
+       "adet": 1
+      }
+     ],
+     "sartlar_okundu": true
+    },
+    {
+     "ad": "Makine Mühendisi",
+     "adet": 1,
+     "ogrenim": [
+      "lisans"
+     ],
+     "bolumler": [
+      "Makine Mühendisliği",
+      "Makine ve İmalat Mühendisliği",
+      "Makine ve Üretim Mühendisliği",
+      "Makine ve Malzeme Mühendisliği"
+     ],
+     "bolumler_tam": false,
+     "herhangi_bolum": false,
+     "puan_turu": [
+      "P3"
+     ],
+     "taban_puan": 70,
+     "yas_ust": null,
+     "dogum_alt": null,
+     "cinsiyet": "hepsi",
+     "ehliyet": null,
+     "boy_min": null,
+     "ozel_kontenjan": null,
+     "iller": [
+      {
+       "il": "Kastamonu",
+       "adet": 1
+      }
+     ],
+     "sartlar_okundu": true
+    },
+    {
+     "ad": "İnşaat Teknikeri",
+     "adet": 1,
+     "ogrenim": [
+      "onlisans"
+     ],
+     "bolumler": [
+      "İnşaat",
+      "İnşaat Teknikerliği",
+      "İnşaat Teknolojisi",
+      "Beton Teknolojisi",
+      "Hazır Beton Teknolojisi"
+     ],
+     "bolumler_tam": false,
+     "herhangi_bolum": false,
+     "puan_turu": [
+      "P93"
+     ],
+     "taban_puan": 70,
+     "yas_ust": null,
+     "dogum_alt": null,
+     "cinsiyet": "hepsi",
+     "ehliyet": [
+      "B"
+     ],
+     "boy_min": null,
+     "ozel_kontenjan": null,
+     "iller": [
+      {
+       "il": "Kayseri",
+       "adet": 1
+      }
+     ],
+     "sartlar_okundu": true
+    },
+    {
+     "ad": "Büro Personeli (Lisans Mezunu)",
+     "adet": 4,
+     "ogrenim": [
+      "lisans"
+     ],
+     "bolumler": [
+      "Ekonomi",
+      "İktisat",
+      "İş İdaresi ve İktisat",
+      "Ekonomi ve İdari Bilimler",
+      "Ekonomi-Yönetim Bilimleri"
+     ],
+     "bolumler_tam": false,
+     "herhangi_bolum": false,
+     "puan_turu": [
+      "P3"
+     ],
+     "taban_puan": 70,
+     "yas_ust": null,
+     "dogum_alt": null,
+     "cinsiyet": "hepsi",
+     "ehliyet": null,
+     "boy_min": null,
+     "ozel_kontenjan": null,
+     "iller": [
+      {
+       "il": "Ankara",
+       "adet": 3
+      },
+      {
+       "il": "Antalya",
+       "adet": 1
+      }
+     ],
+     "sartlar_okundu": true
+    }
+   ]
+  },
+  "kanit": "s.1: 'toplam 14 sözleşmeli personel', 'sadece https://kariyerkapisi.gov.tr/isealim üzerinden'; s.4 (görüntü): 'İNŞAAT MÜHENDİSİ ... Genel Müdürlük (Ankara) 1, 14. Bölge (Bursa) 1, 15. Bölge (Kastamonu) 2'; s.5 (yalnız metin katmanı): 'İNŞAAT TEKNİKERİ ... KPSSP93 ... en az 70 ... B Sınıfı sürücü belgesi ... 6. Bölge Müdürlüğü (Kayseri) 1', 'BÜRO PERSONELİ (LİSANS MEZUNU) ... Genel Müdürlük (Ankara) 3, 13. Bölge (Antalya) 1'."
+ },
+ {
+  "pdf": "rg/20261129/20261129-4-7.pdf",
+  "sayfa": null,
+  "kurum": "Bursa Büyükşehir Belediye Başkanlığı",
+  "beklenen": {
+   "kadro_turu": "657 memur",
+   "basvuru_yolu": [
+    {
+     "tur": "sahsen",
+     "not": "yalnızca şahsen; posta/elektronik kabul edilmez"
+    }
+   ],
+   "pozisyon_bazli": true,
+   "pozisyonlar": [
+    {
+     "ad": "Zabıta Memuru",
+     "adet": 45,
+     "ogrenim": [
+      "onlisans"
+     ],
+     "bolumler": null,
+     "bolumler_tam": false,
+     "herhangi_bolum": true,
+     "puan_turu": [
+      "P93"
+     ],
+     "taban_puan": 70,
+     "yas_ust": 29,
+     "dogum_alt": null,
+     "cinsiyet": "erkek",
+     "ehliyet": [
+      "B"
+     ],
+     "boy_min": {
+      "erkek": 167
+     },
+     "ozel_kontenjan": null,
+     "iller": null,
+     "sartlar_okundu": true
+    },
+    {
+     "ad": "Zabıta Memuru",
+     "adet": 22,
+     "ogrenim": [
+      "lisans"
+     ],
+     "bolumler": [
+      "İşletme",
+      "İktisat",
+      "Kamu Yönetimi",
+      "Siyaset Bilimi ve Kamu Yönetimi",
+      "Maliye"
+     ],
+     "bolumler_tam": false,
+     "herhangi_bolum": false,
+     "puan_turu": [
+      "P3"
+     ],
+     "taban_puan": 70,
+     "yas_ust": 29,
+     "dogum_alt": null,
+     "cinsiyet": "erkek",
+     "ehliyet": [
+      "B"
+     ],
+     "boy_min": {
+      "erkek": 167
+     },
+     "ozel_kontenjan": null,
+     "iller": null,
+     "sartlar_okundu": true
+    },
+    {
+     "ad": "Zabıta Memuru",
+     "adet": 13,
+     "ogrenim": [
+      "lisans"
+     ],
+     "bolumler": [
+      "İşletme",
+      "İktisat",
+      "Kamu Yönetimi",
+      "Siyaset Bilimi ve Kamu Yönetimi",
+      "Maliye"
+     ],
+     "bolumler_tam": false,
+     "herhangi_bolum": false,
+     "puan_turu": [
+      "P3"
+     ],
+     "taban_puan": 70,
+     "yas_ust": 29,
+     "dogum_alt": null,
+     "cinsiyet": "kadin",
+     "ehliyet": [
+      "B"
+     ],
+     "boy_min": {
+      "kadin": 160
+     },
+     "ozel_kontenjan": null,
+     "iller": null,
+     "sartlar_okundu": true
+    },
+    {
+     "ad": "Zabıta Memuru",
+     "adet": 5,
+     "ogrenim": [
+      "lisans"
+     ],
+     "bolumler": [
+      "Turizm Rehberliği",
+      "Turizm ve Otel İşletmeciliği",
+      "Seyahat İşletmeciliği ve Turizm Rehberliği",
+      "Seyahat İşletmeciliği",
+      "Turizm İşletmeciliği"
+     ],
+     "bolumler_tam": false,
+     "herhangi_bolum": false,
+     "puan_turu": [
+      "P3"
+     ],
+     "taban_puan": 70,
+     "yas_ust": 29,
+     "dogum_alt": null,
+     "cinsiyet": "kadin",
+     "ehliyet": [
+      "B"
+     ],
+     "boy_min": {
+      "kadin": 160
+     },
+     "ozel_kontenjan": null,
+     "iller": null,
+     "sartlar_okundu": true
+    },
+    {
+     "ad": "Zabıta Memuru",
+     "adet": 5,
+     "ogrenim": [
+      "lisans"
+     ],
+     "bolumler": [
+      "Turizm Rehberliği",
+      "Turizm ve Otel İşletmeciliği",
+      "Seyahat İşletmeciliği ve Turizm Rehberliği",
+      "Seyahat İşletmeciliği",
+      "Turizm İşletmeciliği"
+     ],
+     "bolumler_tam": false,
+     "herhangi_bolum": false,
+     "puan_turu": [
+      "P3"
+     ],
+     "taban_puan": 70,
+     "yas_ust": 29,
+     "dogum_alt": null,
+     "cinsiyet": "erkek",
+     "ehliyet": [
+      "B"
+     ],
+     "boy_min": {
+      "erkek": 167
+     },
+     "ozel_kontenjan": null,
+     "iller": null,
+     "sartlar_okundu": true
+    }
+   ]
+  },
+  "kanit": "s.1 tablo: '1 Zabıta Memuru GİH 10 45 Herhangi bir ön lisans ... Erkek P93 70'; '3 ... 13 ... işletme, iktisat, kamu yönetimi ... Kadın P3 70'; s.2 (metin katmanı): 'erkeklerde en az 1.67 metre, kadınlarda en az 1.60 metre', 'Sınavın yapıldığı tarihte 30 yaşını doldurmamış'; s.3: 'Başvurular yalnızca şahsen yapılacaktır'."
+ },
+ {
+  "pdf": "rg/20261127/20261127-4-8.pdf",
+  "sayfa": null,
+  "kurum": "Dışişleri Bakanlığı Avrupa Birliği Başkanlığı",
+  "beklenen": {
+   "kadro_turu": "4/B sözleşmeli",
+   "basvuru_yolu": [
+    {
+     "tur": "kariyer_kapisi",
+     "url": "https://kariyerkapisi.gov.tr/isealim",
+     "not": "e-Devlet / Cumhurbaşkanlığı Kariyer Kapısı; posta/diğer kabul edilmez"
+    }
+   ],
+   "pozisyon_bazli": true,
+   "pozisyonlar": [
+    {
+     "ad": "Sözleşmeli Destek Personeli (Şoför)",
+     "adet": 5,
+     "ogrenim": [
+      "ortaogretim",
+      "onlisans"
+     ],
+     "bolumler": null,
+     "bolumler_tam": false,
+     "herhangi_bolum": true,
+     "puan_turu": [
+      "P94",
+      "P93"
+     ],
+     "taban_puan": 70,
+     "yas_ust": null,
+     "dogum_alt": null,
+     "cinsiyet": "hepsi",
+     "ehliyet": [
+      "B"
+     ],
+     "boy_min": null,
+     "ozel_kontenjan": null,
+     "iller": [
+      {
+       "il": "Ankara",
+       "adet": 5
+      }
+     ],
+     "sartlar_okundu": true
+    }
+   ]
+  },
+  "kanit": "s.2 Ek-1 tablo: '4/B SÖZLEŞMELİ | SÖZLEŞMELİ DESTEK PERSONELİ (ŞOFÖR) | MERKEZ | ANKARA ÇANKAYA | 5 | ORTAÖĞRETİM VEYA ÖN LİSANS | P94 P93', 'ortaöğretim mezunları için KPSS P94, ön lisans mezunları için KPSS P93 puan türünden en az 70', 'En az B sınıfı sürücü belgesine ... 3 yıldır sahip'; s.1 (metin katmanı) 3.a başvuru. Yaş: yalnız '657 sK 40. madde yaş şartları'."
+ },
+ {
+  "pdf": "rg/20261106/20261106-4-8.pdf",
+  "sayfa": null,
+  "kurum": "Marmara Üniversitesi Rektörlüğü",
+  "beklenen": {
+   "kadro_turu": "4/B sözleşmeli",
+   "basvuru_yolu": [
+    {
+     "tur": "kariyer_kapisi",
+     "url": "https://kariyerkapisi.gov.tr/isealim"
+    },
+    {
+     "tur": "sahsen",
+     "not": "çevrim içi başvurudan sonra belgelerin şahsen teslimi zorunlu (Göztepe Yerleşkesi Personel Daire Bşk.)"
+    }
+   ],
+   "pozisyon_bazli": true,
+   "pozisyonlar": [
+    {
+     "ad": "Mühendis (M01)",
+     "adet": 1,
+     "ogrenim": [
+      "lisans"
+     ],
+     "bolumler": [
+      "İnşaat Mühendisliği"
+     ],
+     "bolumler_tam": false,
+     "herhangi_bolum": false,
+     "puan_turu": [
+      "P3"
+     ],
+     "taban_puan": null,
+     "yas_ust": 29,
+     "dogum_alt": null,
+     "cinsiyet": "hepsi",
+     "ehliyet": null,
+     "boy_min": null,
+     "ozel_kontenjan": null,
+     "iller": null,
+     "sartlar_okundu": true
+    },
+    {
+     "ad": "Mühendis (M02)",
+     "adet": 2,
+     "ogrenim": [
+      "lisans"
+     ],
+     "bolumler": [
+      "Elektrik Mühendisliği",
+      "Elektrik ve Elektronik Mühendisliği",
+      "Elektrik-Elektronik Mühendisliği"
+     ],
+     "bolumler_tam": false,
+     "herhangi_bolum": false,
+     "puan_turu": [
+      "P3"
+     ],
+     "taban_puan": null,
+     "yas_ust": 29,
+     "dogum_alt": null,
+     "cinsiyet": "hepsi",
+     "ehliyet": null,
+     "boy_min": null,
+     "ozel_kontenjan": null,
+     "iller": null,
+     "sartlar_okundu": true
+    },
+    {
+     "ad": "Tekniker (T01)",
+     "adet": 3,
+     "ogrenim": [
+      "onlisans"
+     ],
+     "bolumler": [
+      "Elektrik",
+      "Elektrik Teknolojisi"
+     ],
+     "bolumler_tam": false,
+     "herhangi_bolum": false,
+     "puan_turu": [
+      "P93"
+     ],
+     "taban_puan": null,
+     "yas_ust": 29,
+     "dogum_alt": null,
+     "cinsiyet": "hepsi",
+     "ehliyet": null,
+     "boy_min": null,
+     "ozel_kontenjan": null,
+     "iller": null,
+     "sartlar_okundu": true
+    },
+    {
+     "ad": "Tekniker (T02)",
+     "adet": 4,
+     "ogrenim": [
+      "onlisans"
+     ],
+     "bolumler": [
+      "Bilgisayar Programcılığı",
+      "Bilgisayar Programcılığı (İnternet)",
+      "Bilgisayar Programlama",
+      "Bilgisayar Teknolojisi ve Programlama",
+      "Web Teknolojileri ve Programlama"
+     ],
+     "bolumler_tam": false,
+     "herhangi_bolum": false,
+     "puan_turu": [
+      "P93"
+     ],
+     "taban_puan": null,
+     "yas_ust": 29,
+     "dogum_alt": null,
+     "cinsiyet": "hepsi",
+     "ehliyet": null,
+     "boy_min": null,
+     "ozel_kontenjan": null,
+     "iller": null,
+     "sartlar_okundu": true
+    }
+   ]
+  },
+  "kanit": "s.1 tablo: 'M01 Mühendis 1 LİSANS KADIN/ERKEK 1-İnşaat Mühendisliği lisans ... 30 yaşını doldurmamış'; 'T01 Tekniker 3 ÖNLİSANS KADIN/ERKEK 1-Elektrik veya Elektrik Teknolojisi önlisans'; 'T02 Tekniker 4 ÖNLİSANS ... Bilgisayar Programcılığı, ...'; 'Lisans mezunları için 2026 KPSS (P3) ve Önlisans mezunları için 2026 KPSS (P93)'; s.2 (metin katmanı): 'https://kariyerkapisi.gov.tr/isealim ... Posta ile yapılan müracaatlar kabul edilmeyecektir', '... belgeleri şahsen ... teslim etmeyen adayların başvuruları ... geçersiz'. Taban puan yazmıyor."
+ },
+ {
+  "pdf": "rg/20261108/20261108-4-8.pdf",
+  "sayfa": null,
+  "kurum": "Tokat İli Tanoba Belediye Başkanlığı",
+  "beklenen": {
+   "kadro_turu": "657 memur",
+   "basvuru_yolu": [
+    {
+     "tur": "eposta",
+     "not": "bilgi@tanoba.bel.tr"
+    },
+    {
+     "tur": "sahsen"
+    },
+    {
+     "tur": "posta",
+     "not": "iadeli taahhütlü"
+    }
+   ],
+   "pozisyon_bazli": true,
+   "pozisyonlar": [
+    {
+     "ad": "Memur",
+     "adet": 1,
+     "ogrenim": [
+      "onlisans"
+     ],
+     "bolumler": null,
+     "bolumler_tam": false,
+     "herhangi_bolum": true,
+     "puan_turu": [
+      "P93"
+     ],
+     "taban_puan": 60,
+     "yas_ust": null,
+     "dogum_alt": null,
+     "cinsiyet": "hepsi",
+     "ehliyet": [
+      "B"
+     ],
+     "boy_min": null,
+     "ozel_kontenjan": null,
+     "iller": null,
+     "sartlar_okundu": true
+    }
+   ]
+  },
+  "kanit": "s.1 tablo: '1 Memur GİH 9 1 -Herhangi bir önlisans programından mezun olmak, -En az (B) sınıfı sürücü belgesine sahip olmak, Erkek/Kadın P93 En az 60 puan'; s.2 (metin katmanı) 4.a 'bilgi@tanoba.bel.tr mail adresine', 4.b 'Şahsen veya iadeli taahhütlü posta yolu ile'."
+ },
+ {
+  "pdf": "rg/20261107/20261107-4-12.pdf",
+  "sayfa": null,
+  "kurum": "Muğla İli Ula Belediye Başkanlığı",
+  "beklenen": {
+   "kadro_turu": "657 memur",
+   "basvuru_yolu": [
+    {
+     "tur": "sahsen",
+     "not": "posta/diğer kabul edilmez"
+    }
+   ],
+   "pozisyon_bazli": true,
+   "pozisyonlar": [
+    {
+     "ad": "Zabıta Memuru",
+     "adet": 4,
+     "ogrenim": [
+      "onlisans"
+     ],
+     "bolumler": null,
+     "bolumler_tam": false,
+     "herhangi_bolum": true,
+     "puan_turu": [
+      "P93"
+     ],
+     "taban_puan": 70,
+     "yas_ust": 29,
+     "dogum_alt": null,
+     "cinsiyet": "hepsi",
+     "ehliyet": [
+      "B"
+     ],
+     "boy_min": {
+      "erkek": 167,
+      "kadin": 160
+     },
+     "ozel_kontenjan": null,
+     "iller": null,
+     "sartlar_okundu": true
+    }
+   ]
+  },
+  "kanit": "s.1 tablo: '1 Zabıta Memuru GİH 11 4 -Herhangi bir önlisans programından mezun olmak. -En az (B) sınıfı sürücü belgesine sahip olmak. Erkek/Kadın P93 En az 70 puan'; s.1: 'erkeklerde en az 1.67 metre, kadınlarda en az 1.60 metre', 'Sınavın yapıldığı tarihte 30 yaşını doldurmamış'; s.2 (metin katmanı): 'Başvurular şahsen yapılacaktır'."
+ },
+ {
+  "pdf": "rg/20261019/20261019-4-10.pdf",
+  "sayfa": null,
+  "kurum": "Kıyı Emniyeti Genel Müdürlüğü",
+  "beklenen": {
+   "kadro_turu": "daimi işçi",
+   "basvuru_yolu": [
+    {
+     "tur": "iskur",
+     "url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx",
+     "not": "İŞKUR web sayfası veya İŞKUR hizmet merkezlerine şahsen; kuruma yapılan başvuru geçersiz"
+    }
+   ],
+   "pozisyon_bazli": true,
+   "pozisyonlar": [
+    {
+     "ad": "Büro Personeli (Memur) (Eski Hükümlü/TMY)",
+     "adet": 1,
+     "ogrenim": [
+      "onlisans"
+     ],
+     "bolumler": null,
+     "bolumler_tam": false,
+     "herhangi_bolum": true,
+     "puan_turu": [
+      "P93"
+     ],
+     "taban_puan": null,
+     "yas_ust": 36,
+     "dogum_alt": null,
+     "cinsiyet": "hepsi",
+     "ehliyet": null,
+     "boy_min": null,
+     "ozel_kontenjan": "eski hükümlü/TMY",
+     "iller": [
+      {
+       "il": "İstanbul",
+       "adet": 1
+      }
+     ],
+     "sartlar_okundu": true
+    },
+    {
+     "ad": "Büro Personeli (Memur) (Engelli)",
+     "adet": 5,
+     "ogrenim": [
+      "onlisans"
+     ],
+     "bolumler": [
+      "İnsan Kaynakları Yönetimi",
+      "Bilgi Yönetimi",
+      "Bilgi ve Belge Yönetimi",
+      "Halkla İlişkiler ve Tanıtım",
+      "Büro Yönetimi ve Yönetici Asistanlığı"
+     ],
+     "bolumler_tam": false,
+     "herhangi_bolum": false,
+     "puan_turu": [
+      "EKPSS"
+     ],
+     "taban_puan": null,
+     "yas_ust": 36,
+     "dogum_alt": null,
+     "cinsiyet": "hepsi",
+     "ehliyet": null,
+     "boy_min": null,
+     "ozel_kontenjan": "engelli",
+     "iller": [
+      {
+       "il": "İstanbul",
+       "adet": 5
+      }
+     ],
+     "sartlar_okundu": true
+    },
+    {
+     "ad": "Deniz Trafik Operatörü (Mersin)",
+     "adet": 3,
+     "ogrenim": [
+      "lisans"
+     ],
+     "bolumler": [
+      "Denizcilik alanında lisans düzeyinde eğitim veren yükseköğretim kurumları"
+     ],
+     "bolumler_tam": false,
+     "herhangi_bolum": false,
+     "puan_turu": [
+      "P3"
+     ],
+     "taban_puan": null,
+     "yas_ust": null,
+     "dogum_alt": null,
+     "cinsiyet": "hepsi",
+     "ehliyet": null,
+     "boy_min": null,
+     "ozel_kontenjan": null,
+     "iller": [
+      {
+       "il": "Mersin",
+       "adet": 3
+      }
+     ],
+     "sartlar_okundu": true
+    }
+   ]
+  },
+  "kanit": "s.1: '9 KİŞİLİK DAİMİ İŞÇİ', 'Başvurular Türkiye İş Kurumu Üzerinden', 'Büro Personeli (Memur) (Eski Hükümlü/TMY) 1 Ön Lisans Herhangi bir ön lisans programından mezun olmak. KPSSP93', '36 yaşından gün almamış olmak' (yas_ust=35 olarak yazıldı); s.3: 'Büro Personeli (Memur) (Engelli) 5 Ön Lisans ... EKPSS', 'en az yüzde 40 engelli'; s.4: 'Deniz Trafik Operatörü (Mersin) 3 Lisans ... KPSSP3'; s.2/s.6 (metin katmanı): 'İSTANBUL ilindeki işyerimizde', 'MERSİN ilinde istihdam'; s.7: 'Türkiye İş Kurumu web sayfasından ya da ... Hizmet Merkezlerine şahsen'. Taban puan yok; DTO için yaş şartı yok (s.5-6 yalnız metin katmanından okundu)."
+ }
+]

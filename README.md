@@ -32,8 +32,9 @@ Actions → "İlanları güncelle ve yayınla" → Run workflow.
 |---|---|
 | Resmî Gazete – Çeşitli İlanlar (`resmigazete.gov.tr/ilanlar/eskiilanlar/...-4.htm`) | **Çalışıyor.** Günlük indeks + ilan PDF'leri. |
 | ÖSYM KPSS tercih kılavuzları | Site otomatik indirmeyi engelliyor → kılavuz elle indirilip `data/raw/osym/` altına konacak; ayrıştırıcı yazılacak. |
-| ilan.gov.tr | Veri servisi otomatik isteklere 403 veriyor; kullanılmıyor. RG'de yayımlanmayan ilanlar kaçabilir (kapsam kısmi). |
-| Kariyer Kapısı | Bu oturumdan alan adları çözümlenmedi (nedeni belirsiz); henüz bağlanmadı. |
+| ilan.gov.tr | Veri servisi otomatik isteklere 403 veriyor; resmî API/RSS yok (08.12.2026 araştırması); kullanılmıyor. RG'de yayımlanmayan ilanlar kaçabilir (kapsam kısmi). |
+| Kariyer Kapısı | Resmî API/RSS/açık veri yok; başvuru e-Devlet girişli. Bağlanmadı. |
+| İlçe sınırları | geoBoundaries TUR ADM2 + ADM1 2021 (OpenStreetMap, **ODbL 1.0**, © OpenStreetMap katkıcıları). `toplayici/ilceler.py` ile il başına `web/veri/ilceler/<slug>.json` (973 ilçe). Kaynak: `https://www.geoboundaries.org/api/current/gbOpen/TUR/ADM2/` (simplified GeoJSON). |
 
 ## Sınıflandırma (`toplayici/resmigazete.py`)
 

@@ -1,24 +1,222 @@
-{"guncelleme":"2026-12-08T09:00:00+03:00",
- "ilanlar":[
- {"id":"orn-1","kaynak":"Resmî Gazete","kurum":"Kırşehir İli Mucur Belediye Başkanlığından","baslik":"MEMUR ALIM İLANI","il":"Kırşehir","ilce":"Mucur","yayin_tarihi":"2026-12-03","son_basvuru":"2026-12-20","durum":"uygun","nedenler":["Herhangi bir önlisans programı mezunu alınıyor","KPSS P93 puanı isteniyor"],"ozet":"Belediyemiz bünyesinde istihdam edilmek üzere 2 memur alınacaktır. (Örnek veri)","url":"https://www.resmigazete.gov.tr/ornek-1.pdf","il_durumu":"yok"},
- {"id":"orn-2","kaynak":"Resmî Gazete","kurum":"İSTANBUL Büyükşehir Belediyesi Başkanlığından","baslik":"BİLGİ İŞLEM TEKNİKERİ ALIMI","il":"İSTANBUL","ilce":"Kadıköy","yayin_tarihi":"2026-12-01","son_basvuru":"2026-12-15","durum":"uygun","nedenler":["Bilgisayar Programcılığı programı açıkça sayılmış","KPSS P93 puanı isteniyor"],"ozet":"Bilgisayar Programcılığı mezunu 3 teknik personel alınacaktır. (Örnek veri)","url":"https://www.resmigazete.gov.tr/ornek-2.pdf","sayfa":2,"il_durumu":"yok"},
- {"id":"orn-3","kaynak":"Resmî Gazete","kurum":"İstanbul Üniversitesi Rektörlüğünden","baslik":"SÖZLEŞMELİ BİLGİSAYAR İŞLETMENİ ALIMI","il":"istanbul","ilce":null,"yayin_tarihi":"2026-12-02","son_basvuru":"2026-12-18","durum":"olasi","nedenler":["Ön lisans mezunu şartı var, bölüm ayrıntısı belirsiz"],"ozet":"Bilgisayar işletmeni kadrosu için başvurular alınacaktır. (Örnek veri)","url":"https://www.resmigazete.gov.tr/ornek-3.pdf","il_durumu":"yok"},
- {"id":"orn-4","kaynak":"Resmî Gazete","kurum":"Ankara Sağlık Müdürlüğünden","baslik":"SÖZLEŞMELİ PERSONEL İLANI","il":"Ankara","ilce":"Çankaya","yayin_tarihi":"2026-11-10","son_basvuru":"2026-11-25","durum":"uygun","nedenler":["Önlisans mezunu alınıyor"],"ozet":"Başvuru süresi dolmuş örnek ilan. (Örnek veri)","url":"https://www.resmigazete.gov.tr/ornek-4.pdf","il_durumu":"yok"},
- {"id":"orn-5","kaynak":"ÖSYM KPSS-2026/2","kurum":"Çeşitli Kurumlar","baslik":"KPSS-2026/2 TERCİH KILAVUZU","il":null,"ilce":null,"yayin_tarihi":"2026-12-05","son_basvuru":null,"durum":"incelenmeli","nedenler":["Birden çok ilde kadro var, konum ayrıştırılamadı"],"ozet":"Kılavuzdaki kadrolar tek tek incelenmelidir. (Örnek veri)","url":"https://www.osym.gov.tr/","il_durumu":"yok"},
- {"id":"orn-6","kaynak":"Resmî Gazete","kurum":"İzmir İli Bornova Belediye Başkanlığından","baslik":"TEKNİKER ALIM İLANI","il":"İzmir","ilce":"Bornova","yayin_tarihi":"2026-12-04","son_basvuru":null,"durum":"incelenmeli","nedenler":["Son başvuru tarihi metinden çıkarılamadı","Program şartı belirsiz"],"ozet":"İlan metni elle kontrol edilmelidir. (Örnek veri)","url":"https://www.resmigazete.gov.tr/ornek-6.pdf","il_durumu":"yok"},
- {"id":"orn-7","kaynak":"Resmî Gazete","kurum":"Konya İli Selçuklu Belediye Başkanlığından","baslik":"MEMUR ALIM İLANI","il":"Konya","ilce":"Selçuklu","yayin_tarihi":"2026-12-06","son_basvuru":"2026-12-30","durum":"olasi","nedenler":["Önlisans mezunu alınıyor","KPSS puan türü belirsiz"],"ozet":"Belediye bünyesinde memur alımı. (Örnek veri)","url":"https://www.resmigazete.gov.tr/ornek-7.pdf","il_durumu":"yok"},
- {"id":"orn-8","kaynak":"Resmî Gazete","kurum":"Gelir İdaresi Başkanlığından","baslik":"SÖZLEŞMELİ TEKNİKER GİRİŞ SINAVI İLANI","il":null,"ilce":null,"yayin_tarihi":"2026-11-29","son_basvuru":"2026-12-09","durum":"uygun","nedenler":["Tekniker (Bilgisayar) için Bilgisayar Programcılığı önlisans mezunu","2026 KPSS Önlisans veya P93'ten en az 70 puan","01.01.1991 ve sonrası doğumlu (35 yaş sınırı)","Görev yeri: ilandaki 8 Bilgisayar kadrosu; adaylar en fazla 5 tercih yapar"],"ozet":"8 ilde Tekniker (Bilgisayar) kadrosu. (Örnek veri)","url":"https://www.resmigazete.gov.tr/ornek-8.pdf","sayfa":[7,9],"il_durumu":"kesin","iller":[
-  {"il":"Ankara","adet":1,"pozisyon":"Tekniker (Bilgisayar)","uygun_pozisyon":true,"kaynak":"elle","merkez":true},
-  {"il":"Ağrı","adet":1,"pozisyon":"Tekniker (Bilgisayar)","uygun_pozisyon":true,"kaynak":"elle"},
-  {"il":"İstanbul","adet":1,"pozisyon":"Tekniker (Bilgisayar)","uygun_pozisyon":true,"kaynak":"elle"},
-  {"il":"Kırşehir","adet":1,"pozisyon":"Tekniker (Bilgisayar)","uygun_pozisyon":true,"kaynak":"elle"},
-  {"il":"Konya","adet":1,"pozisyon":"Tekniker (Bilgisayar)","uygun_pozisyon":true,"kaynak":"elle"},
-  {"il":"Ordu","adet":1,"pozisyon":"Tekniker (Bilgisayar)","uygun_pozisyon":true,"kaynak":"elle"},
-  {"il":"Sinop","adet":1,"pozisyon":"Tekniker (Bilgisayar)","uygun_pozisyon":true,"kaynak":"elle"},
-  {"il":"Van","adet":1,"pozisyon":"Tekniker (Bilgisayar)","uygun_pozisyon":true,"kaynak":"elle"}]},
- {"id":"orn-9","kaynak":"Resmî Gazete","kurum":"Tarım ve Orman Bakanlığından","baslik":"SÖZLEŞMELİ PERSONEL ALIM İLANI","il":null,"ilce":null,"yayin_tarihi":"2026-12-04","son_basvuru":"2026-12-13","durum":"uygun","nedenler":["Önlisans + Bilgisayar Programcılığı aynı kadro şartında geçiyor","KPSS P93 puanı isteniyor","Yalnız erkek adaylar alınıyor","Metin taranmış PDF'ten OCR ile okundu; okuma hatası olabilir"],"ozet":"Görev yerleri metinde geçiyor, kadro dağılımı doğrulanmadı. (Örnek veri)","url":"https://www.resmigazete.gov.tr/ornek-9.pdf","il_durumu":"aday","iller":[
-  {"il":"İstanbul","adet":null,"pozisyon":null,"uygun_pozisyon":null,"kaynak":"metin"},
-  {"il":"Bursa","adet":null,"pozisyon":null,"uygun_pozisyon":null,"kaynak":"metin"},
-  {"il":"Erzurum","adet":null,"pozisyon":null,"uygun_pozisyon":null,"kaynak":"metin"},
-  {"il":"Van","adet":null,"pozisyon":null,"uygun_pozisyon":null,"kaynak":"metin"}]}
- ]}
+{
+ "guncelleme": "2026-12-08T09:00+03:00",
+ "surum": 2,
+ "ilanlar": [
+  {
+   "id": "ornek-gib-2026-12",
+   "kaynak": "Resmî Gazete",
+   "kurum": "Gelir İdaresi Başkanlığından",
+   "baslik": "Sözleşmeli Tekniker ve Mühendis Alım İlanı",
+   "il": null,
+   "ilce": null,
+   "yayin_tarihi": "2026-11-29",
+   "son_basvuru": "2026-12-09",
+   "durum": "uygun",
+   "nedenler": ["Tekniker (Bilgisayar) için Bilgisayar Programcılığı önlisans mezunu aranıyor"],
+   "ozet": "Örnek kayıt: pozisyon tablosundan çıkarılmış şartlar.",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/ornek-gib.pdf",
+   "sayfa": 2,
+   "iller": [
+    {"il": "Ankara", "adet": 3},
+    {"il": "İstanbul", "adet": 2},
+    {"il": "Konya", "adet": 1},
+    {"il": "Van", "adet": 1},
+    {"il": "Ağrı", "adet": 1}
+   ],
+   "il_durumu": "kesin",
+   "kapsam": "genel",
+   "kurum_turu": "ajans_kurul",
+   "kadro_turu": "4/B sözleşmeli",
+   "basvuru_yolu": [{"tur": "kariyer_kapisi", "url": "https://kariyerkapisi.gov.tr/isealim"}],
+   "pozisyon_bazli": true,
+   "pozisyonlar": [
+    {"ad": "Tekniker (Bilgisayar)", "adet": 5, "ogrenim": ["onlisans"], "bolumler": ["Bilgisayar Programcılığı", "Bilgisayar Teknolojisi ve Programlama"], "herhangi_bolum": false, "puan_turu": "P93", "taban_puan": 70, "yas_ust": 35, "dogum_alt": "1991-01-01", "cinsiyet": "hepsi", "ehliyet": null, "boy_min": null, "ozel_kontenjan": null, "diger": ["Erkekler için askerlikle ilişiği olmamak"], "iller": [{"il": "Ankara", "adet": 2}, {"il": "İstanbul", "adet": 2}, {"il": "Konya", "adet": 1}], "kaynak": "tablo"},
+    {"ad": "Tekniker (Elektrik)", "adet": 2, "ogrenim": ["onlisans"], "bolumler": ["Elektrik", "Elektrik Enerjisi Üretim, İletim ve Dağıtımı"], "herhangi_bolum": false, "puan_turu": "P93", "taban_puan": 70, "yas_ust": 35, "dogum_alt": "1991-01-01", "cinsiyet": "hepsi", "ehliyet": ["B"], "boy_min": null, "ozel_kontenjan": null, "diger": [], "iller": [{"il": "Van", "adet": 1}, {"il": "Ağrı", "adet": 1}], "kaynak": "tablo"},
+    {"ad": "Mühendis (Bilgisayar)", "adet": 2, "ogrenim": ["lisans", "yukseklisans"], "bolumler": ["Bilgisayar Mühendisliği", "Yazılım Mühendisliği"], "herhangi_bolum": false, "puan_turu": "P3", "taban_puan": 75, "yas_ust": 35, "dogum_alt": null, "cinsiyet": "hepsi", "ehliyet": null, "boy_min": null, "ozel_kontenjan": null, "diger": [], "iller": [{"il": "Ankara", "adet": 1}, {"il": "İstanbul", "adet": 1}], "kaynak": "tablo"}
+   ]
+  },
+  {
+   "id": "ornek-selcuklu-2026-12",
+   "kaynak": "Resmî Gazete",
+   "kurum": "Selçuklu Belediye Başkanlığından",
+   "baslik": "Zabıta Memuru ve Bilgisayar İşletmeni Alım İlanı",
+   "il": "Konya",
+   "ilce": "Selçuklu",
+   "yayin_tarihi": "2026-12-01",
+   "son_basvuru": "2026-12-18",
+   "durum": "uygun",
+   "nedenler": ["Bilgisayar İşletmeni için Bilgisayar Programcılığı önlisans mezunu aranıyor"],
+   "ozet": "Örnek kayıt: ilçeli belediye ilanı.",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/ornek-selcuklu.pdf",
+   "iller": [],
+   "il_durumu": "yok",
+   "kapsam": "genel",
+   "kurum_turu": "belediye",
+   "kadro_turu": "657 memur",
+   "basvuru_yolu": [
+    {"tur": "sahsen", "not": "Belediye İnsan Kaynakları Müdürlüğüne mesai saatlerinde"},
+    {"tur": "eposta", "not": "İlandaki kurumsal e-posta adresine"}
+   ],
+   "pozisyon_bazli": true,
+   "pozisyonlar": [
+    {"ad": "Zabıta Memuru", "adet": 10, "ogrenim": ["ortaogretim", "onlisans"], "bolumler": null, "herhangi_bolum": true, "puan_turu": "P94", "taban_puan": 60, "yas_ust": 30, "dogum_alt": null, "cinsiyet": "hepsi", "ehliyet": ["B"], "boy_min": {"erkek": 170, "kadin": 160}, "ozel_kontenjan": null, "diger": ["Sağlık engeli bulunmamak"], "iller": null, "kaynak": "tablo"},
+    {"ad": "Bilgisayar İşletmeni", "adet": 2, "ogrenim": ["onlisans"], "bolumler": ["Bilgisayar Programcılığı", "Bilgisayar Teknolojisi"], "herhangi_bolum": false, "puan_turu": "P93", "taban_puan": 65, "yas_ust": 35, "dogum_alt": null, "cinsiyet": "hepsi", "ehliyet": null, "boy_min": null, "ozel_kontenjan": null, "diger": [], "iller": null, "kaynak": "tablo"}
+   ]
+  },
+  {
+   "id": "ornek-ktu-2026-12",
+   "kaynak": "Resmî Gazete",
+   "kurum": "Karadeniz Teknik Üniversitesi Rektörlüğünden",
+   "baslik": "Sözleşmeli Personel Alım İlanı",
+   "il": "Trabzon",
+   "ilce": "Ortahisar",
+   "yayin_tarihi": "2026-12-03",
+   "son_basvuru": "2027-01-05",
+   "durum": "uygun",
+   "nedenler": ["Bilgisayar İşletmeni için Bilgisayar Programcılığı önlisans mezunu aranıyor"],
+   "ozet": "Örnek kayıt: üniversite ilanı, kurum sitesinden başvuru.",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/ornek-ktu.pdf",
+   "iller": [],
+   "il_durumu": "yok",
+   "kapsam": "genel",
+   "kurum_turu": "universite",
+   "kadro_turu": "4/B sözleşmeli",
+   "basvuru_yolu": [{"tur": "kurum_sitesi", "url": "https://www.ktu.edu.tr/"}],
+   "pozisyon_bazli": true,
+   "pozisyonlar": [
+    {"ad": "Bilgisayar İşletmeni", "adet": 3, "ogrenim": ["onlisans"], "bolumler": ["Bilgisayar Programcılığı", "Bilgisayar Teknolojisi ve Programlama"], "herhangi_bolum": false, "puan_turu": "P93", "taban_puan": 65, "yas_ust": null, "dogum_alt": null, "cinsiyet": null, "ehliyet": null, "boy_min": null, "ozel_kontenjan": null, "diger": ["Deneyim şartı yok"], "iller": null, "kaynak": "tablo"},
+    {"ad": "Sekreter", "adet": 2, "ogrenim": ["onlisans"], "bolumler": ["Büro Yönetimi ve Yönetici Asistanlığı"], "herhangi_bolum": false, "puan_turu": "P93", "taban_puan": 60, "yas_ust": null, "dogum_alt": null, "cinsiyet": null, "ehliyet": null, "boy_min": null, "ozel_kontenjan": null, "diger": [], "iller": null, "kaynak": "tablo"},
+    {"ad": "Hemşire", "adet": 4, "ogrenim": ["lisans"], "bolumler": ["Hemşirelik"], "herhangi_bolum": false, "puan_turu": "P3", "taban_puan": 70, "yas_ust": null, "dogum_alt": null, "cinsiyet": null, "ehliyet": null, "boy_min": null, "ozel_kontenjan": null, "diger": [], "iller": null, "kaynak": "tablo"}
+   ]
+  },
+  {
+   "id": "ornek-adliye-2026-12",
+   "kaynak": "Resmî Gazete",
+   "kurum": "Ankara Bölge Adliye Mahkemesi Başkanlığından",
+   "baslik": "Zabıt Katibi Alım İlanı",
+   "il": "Ankara",
+   "ilce": null,
+   "yayin_tarihi": "2026-12-02",
+   "son_basvuru": "2026-12-08",
+   "durum": "incelenmeli",
+   "nedenler": ["Bölüm şartı ilan metninden okunamadı"],
+   "ozet": "Örnek kayıt: pozisyon tablosu yok, şartlar ilan geneli.",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/ornek-adliye.pdf",
+   "iller": [],
+   "il_durumu": "yok",
+   "kapsam": "genel",
+   "kurum_turu": "yargi",
+   "kadro_turu": "657 memur",
+   "basvuru_yolu": [{"tur": "edevlet", "url": "https://www.turkiye.gov.tr/"}],
+   "pozisyon_bazli": false,
+   "pozisyonlar": [
+    {"ad": null, "adet": 6, "ogrenim": ["onlisans", "lisans"], "bolumler": null, "herhangi_bolum": null, "puan_turu": "P93", "taban_puan": null, "yas_ust": null, "dogum_alt": null, "cinsiyet": null, "ehliyet": null, "boy_min": null, "ozel_kontenjan": null, "diger": [], "iller": null, "kaynak": "metin"}
+   ]
+  },
+  {
+   "id": "ornek-tarim-2026-12",
+   "kaynak": "Resmî Gazete",
+   "kurum": "Tarım ve Orman Bakanlığından",
+   "baslik": "Sözleşmeli Ziraat Mühendisi ve Veteriner Hekim Alım İlanı",
+   "il": null,
+   "ilce": null,
+   "yayin_tarihi": "2026-12-04",
+   "son_basvuru": "2027-02-01",
+   "durum": "uygun_degil",
+   "nedenler": ["Yalnız lisans mezunlarına açık"],
+   "ozet": "Örnek kayıt: yalnız lisans pozisyonları, çok illi.",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/ornek-tarim.pdf",
+   "iller": [
+    {"il": "İzmir", "adet": 4},
+    {"il": "Manisa", "adet": 3},
+    {"il": "Aydın", "adet": 2}
+   ],
+   "il_durumu": "kesin",
+   "kapsam": "genel",
+   "kurum_turu": "bakanlik",
+   "kadro_turu": "4/B sözleşmeli",
+   "basvuru_yolu": [{"tur": "kariyer_kapisi"}],
+   "pozisyon_bazli": true,
+   "pozisyonlar": [
+    {"ad": "Ziraat Mühendisi", "adet": 5, "ogrenim": ["lisans"], "bolumler": ["Ziraat Mühendisliği"], "herhangi_bolum": false, "puan_turu": "P3", "taban_puan": 70, "yas_ust": 35, "dogum_alt": null, "cinsiyet": "hepsi", "ehliyet": ["B"], "boy_min": null, "ozel_kontenjan": null, "diger": [], "iller": [{"il": "İzmir", "adet": 3}, {"il": "Manisa", "adet": 2}], "kaynak": "tablo"},
+    {"ad": "Veteriner Hekim", "adet": 4, "ogrenim": ["lisans"], "bolumler": ["Veteriner Fakültesi"], "herhangi_bolum": false, "puan_turu": "P3", "taban_puan": 72, "yas_ust": 35, "dogum_alt": null, "cinsiyet": "hepsi", "ehliyet": null, "boy_min": null, "ozel_kontenjan": null, "diger": [], "iller": [{"il": "İzmir", "adet": 1}, {"il": "Manisa", "adet": 1}, {"il": "Aydın", "adet": 2}], "kaynak": "tablo"}
+   ]
+  },
+  {
+   "id": "ornek-beykoz-2026-12",
+   "kaynak": "Resmî Gazete",
+   "kurum": "Beykoz Belediye Başkanlığından",
+   "baslik": "Geçici İşçi Alım İlanı",
+   "il": "İstanbul",
+   "ilce": "Beykoz",
+   "yayin_tarihi": "2026-12-05",
+   "son_basvuru": "2026-12-14",
+   "durum": "incelenmeli",
+   "nedenler": ["Büro personeli için bölüm şartı yok, puan türü okunamadı"],
+   "ozet": "Örnek kayıt: İŞKUR üzerinden işçi alımı, özel kontenjanlı pozisyon.",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/ornek-beykoz.pdf",
+   "iller": [],
+   "il_durumu": "yok",
+   "kapsam": "genel",
+   "kurum_turu": "belediye",
+   "kadro_turu": "geçici işçi",
+   "basvuru_yolu": [{"tur": "iskur", "url": "https://esube.iskur.gov.tr/"}],
+   "pozisyon_bazli": true,
+   "pozisyonlar": [
+    {"ad": "Temizlik Görevlisi", "adet": 8, "ogrenim": ["ortaogretim"], "bolumler": null, "herhangi_bolum": true, "puan_turu": null, "taban_puan": null, "yas_ust": null, "dogum_alt": null, "cinsiyet": "hepsi", "ehliyet": null, "boy_min": null, "ozel_kontenjan": "engelli", "diger": [], "iller": null, "kaynak": "tablo"},
+    {"ad": "Büro Personeli", "adet": 3, "ogrenim": ["ortaogretim", "onlisans"], "bolumler": null, "herhangi_bolum": true, "puan_turu": null, "taban_puan": null, "yas_ust": 40, "dogum_alt": null, "cinsiyet": "hepsi", "ehliyet": null, "boy_min": null, "ozel_kontenjan": null, "diger": [], "iller": null, "kaynak": "tablo"}
+   ]
+  },
+  {
+   "id": "ornek-dhmi-2026-12",
+   "kaynak": "Resmî Gazete",
+   "kurum": "Devlet Hava Meydanları İşletmesi Genel Müdürlüğünden",
+   "baslik": "Daimi İşçi Alım İlanı (Tekniker)",
+   "il": "Antalya",
+   "ilce": null,
+   "yayin_tarihi": "2026-11-20",
+   "son_basvuru": "2026-12-03",
+   "durum": "uygun",
+   "nedenler": ["Bilgisayar Programcılığı önlisans mezunu aranıyor"],
+   "ozet": "Örnek kayıt: süresi dolmuş ilan, posta ve e-Devlet.",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/ornek-dhmi.pdf",
+   "iller": [],
+   "il_durumu": "yok",
+   "kapsam": "genel",
+   "kurum_turu": "diger",
+   "kadro_turu": "daimi işçi",
+   "basvuru_yolu": [
+    {"tur": "posta", "not": "Taahhütlü posta ile ilandaki adrese"},
+    {"tur": "edevlet", "url": "https://www.turkiye.gov.tr/"}
+   ],
+   "pozisyon_bazli": true,
+   "pozisyonlar": [
+    {"ad": "Bilişim Teknikeri", "adet": 2, "ogrenim": ["onlisans"], "bolumler": ["Bilgisayar Programcılığı", "Bilgisayar Teknolojisi"], "herhangi_bolum": false, "puan_turu": "P93", "taban_puan": 70, "yas_ust": 35, "dogum_alt": null, "cinsiyet": "erkek", "ehliyet": ["B"], "boy_min": {"erkek": 170}, "ozel_kontenjan": null, "diger": ["Vardiyalı çalışmaya engel hali olmamak"], "iller": null, "kaynak": "tablo"}
+   ]
+  },
+  {
+   "id": "ornek-daka-2026-12",
+   "kaynak": "Resmî Gazete",
+   "kurum": "Doğu Anadolu Kalkınma Ajansı Genel Sekreterliğinden",
+   "baslik": "Sözleşmeli Uzman Personel Alım İlanı",
+   "il": "Erzurum",
+   "ilce": null,
+   "yayin_tarihi": "2026-12-06",
+   "son_basvuru": "2026-12-22",
+   "durum": "incelenmeli",
+   "nedenler": ["Şartlar ilan metninden okunamadı"],
+   "ozet": "Örnek kayıt: çoğu şart okunamamış, başvuru yolu bilinmiyor.",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/ornek-daka.pdf",
+   "iller": [],
+   "il_durumu": "yok",
+   "kapsam": "genel",
+   "kurum_turu": "ajans_kurul",
+   "kadro_turu": null,
+   "basvuru_yolu": null,
+   "pozisyon_bazli": false,
+   "pozisyonlar": [
+    {"ad": null, "adet": null, "ogrenim": null, "bolumler": null, "herhangi_bolum": null, "puan_turu": null, "taban_puan": null, "yas_ust": null, "dogum_alt": null, "cinsiyet": null, "ehliyet": null, "boy_min": null, "ozel_kontenjan": null, "diger": [], "iller": null, "kaynak": "metin"}
+   ]
+  }
+ ]
+}
