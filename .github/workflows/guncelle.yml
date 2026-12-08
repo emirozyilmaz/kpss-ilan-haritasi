@@ -37,7 +37,7 @@ jobs:
           python -m pip install -q pdfplumber requests pytesseract numpy pytest
           # Yereldeki ile aynı Türkçe model (tessdata_fast)
           mkdir -p tessdata
-          curl -fsSL -o tessdata/tur.traineddata https://github.com/tesseract-ocr/tessdata_fast/raw/main/tur.traineddata
+          for l in tur eng osd; do curl -fsSL -o tessdata/$l.traineddata https://github.com/tesseract-ocr/tessdata_fast/raw/main/$l.traineddata; done
 
       # İndirilen PDF'ler ve OCR/tablo önbelleği çalıştırmalar arasında korunur
       - name: PDF önbelleği
