@@ -116,3 +116,58 @@ def test_kk_sartlar_ekte_incelenmeli():
          "ilanMetni": "AVRUPA BİRLİĞİ BAŞKANLIĞI sözleşmeli destek personeli. " + metin}
     k, _ = kk.kayit_olustur({"guid": "add4bb83-a310-4b00-9f8b-6771300863f5", "ilanBaslik": "ŞOFÖR", "ilanTuru": "Kamu"}, d)
     assert k["durum"] != "uygun_degil"      # ek atfı varsa kanıtsız "uygun değil" yayımlanmaz
+
+
+def _su(rg_yayin="2026-11-26", kk_yayin="2026-11-26"):
+    r = rg("rg-su", "Tarım ve Orman Bakanlığı Türkiye Su Enstitüsü Başkanlığından", "SÖZLEŞMELİ PERSONEL ALIM İLANI", None,
+           durum="uygun_degil", yayin_tarihi=rg_yayin, nedenler=[])
+    k = kkk("kk-su", "TÜRKİYE SU ENSTİTÜSÜ BAŞKANLIĞI", "SÖZLEŞMELİ PERSONEL ALIM İLANI - BİLGİSAYAR MÜHENDİSİ (İSTANBUL)",
+            "2026-12-25", durum="uygun_degil")
+    k["yayin_tarihi"] = kk_yayin
+    return r, k
+
+
+def test_tarihsiz_rg_kk_ile_birlesir():
+    r, k = _su()
+    out, ciftler = b.kk_birlestir([r], [k], log=lambda s: None)
+    assert ciftler == [("rg-su", "kk-su")] and len(out) == 1
+    assert out[0]["son_basvuru"] == "2026-12-25" and out[0]["son_basvuru_saat"] == "17:00"
+    assert "Son başvuru tarihi Kariyer Kapısı'ndan alındı" in out[0]["nedenler"]
+
+
+def test_tarihsiz_rg_pencere_disinda_birlesmez():
+    r, k = _su(rg_yayin="2026-10-01")
+    out, ciftler = b.kk_birlestir([r], [k], log=lambda s: None)
+    assert ciftler == [] and len(out) == 2
+
+
+def test_tarihsiz_rg_ayni_kurumda_birden_cok_aday_belirsiz():
+    r, k = _su()
+    k2 = dict(k, id="kk-su2", baslik="TÜRKİYE SU ENSTİTÜSÜ BAŞKANLIĞI - SÖZLEŞMELİ PERSONEL ALIM İLANI - AVUKAT")
+    logs = []
+    out, ciftler = b.kk_birlestir([r], [k, k2], log=logs.append)
+    assert ciftler == [] and len(out) == 3 and any("BELİRSİZ" in l for l in logs)
+    r2 = dict(r, id="rg-su2")
+    out, ciftler = b.kk_birlestir([r, r2], [k], log=logs.append)
+    assert ciftler == [] and len(out) == 3
+
+
+def _celiskili(**ek):
+    return ([rg("rg-a", "Mersin Üniversitesi Rektörlüğünden", "SÖZLEŞMELİ BİLİŞİM PERSONELİ ALIM İLANI", "2026-12-10",
+                durum="uygun_degil", **ek)],
+            [kkk("kk-a", "MERSİN ÜNİVERSİTESİ REKTÖRLÜĞÜ", "SÖZLEŞMELİ BİLİŞİM PERSONELİ ALIM İLANI", "2026-12-10", durum="uygun")])
+
+
+def test_elle_dogrulanmis_celiski_uyari_gostermez():
+    logs = []
+    rl, kl = _celiskili()
+    (s,) = b.kk_birlestir(rl, kl, log=logs.append, elle_idler={"rg-a"})[0]
+    assert "uyarilar" not in s and s["durum"] == "uygun_degil"
+    assert any(l.startswith("ÇELİŞKİ (elle doğrulanmış, RG esas)") for l in logs)
+
+
+def test_elle_olmayan_celiski_uyari_verir():
+    logs = []
+    rl, kl = _celiskili()
+    (s,) = b.kk_birlestir(rl, kl, log=logs.append)[0]
+    assert len(s["uyarilar"]) == 1 and any(l.startswith("ÇELİŞKİ:") for l in logs)

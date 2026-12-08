@@ -356,7 +356,8 @@ function sartKontrol(poz,p,bugun,ilan){
       var tam=false, genel=false;
       poz.bolumler.forEach(function(b){
         var k=anahtar(b); if(!k||!pb) return;
-        if(k===pb||pb.indexOf(k)>=0) tam=true; else if(k.indexOf(pb)>=0) genel=true;
+        // pozisyon öğesi çok kısaysa (çöp/kırpık, ör. "a") alt dize eşleşmesi kanıt sayılmaz
+        if(k===pb||(k.length>=5&&pb.indexOf(k)>=0)) tam=true; else if(k.indexOf(pb)>=0||pb.indexOf(k)>=0) genel=true;
       });
       // Hiç eşleşme yok: liste güvenilir okunmadıysa (OCR / sartlar_okundu değil) ya da eksik olduğu biliniyorsa listede yok ≠ uymaz
       if(tam) r.bolum="uyar";
@@ -709,7 +710,8 @@ function basvuruHtml(i,url){
     b.forEach(function(x){
       if(!x||!x.tur) return;
       var ad=BAS[x.tur]||"Başvuru", u=x.url?guvenliUrl(x.url):null;
-      if(u) h+='<a class="btn" href="'+esc(u)+'" target="_blank" rel="noopener">Başvuru: '+esc(ad)+'</a>';
+      var ilanSayfasi=x.tur==="kariyer_kapisi"&&/IlanDetay/i.test(u||"");
+      if(u) h+='<a class="btn" href="'+esc(u)+'" target="_blank" rel="noopener">'+(ilanSayfasi?"Kariyer Kapısı ilan sayfası":"Başvuru: "+esc(ad))+'</a>';
       else h+='<span class="btn bilgi">Başvuru: '+esc(ad)+(x.not?" — "+esc(x.not):"")+'</span>';
     });
   } else if(v2){

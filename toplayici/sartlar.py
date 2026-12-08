@@ -136,7 +136,7 @@ def taban_puanlari(metin: str) -> list[int]:
 
 
 def _yas_degerleri(metin: str) -> tuple[set[int], bool]:
-    """(değerler, okunamayan yaş kısıtı var mı). 'N yaşını doldurmamış' -> N-1, 'N yaşından gün almamış' -> N-1 (sıkı okuma: N. yaş gününden sonra başvurulamaz; yas_ust = en büyük tamamlanmış yaş, dahil; docs/sema-v2.md)."""
+    """(değerler, okunamayan yaş kısıtı var mı). 'N yaşını doldurmamış' -> N-1, 'N yaşından gün almamış' -> N-1 (sıkı okuma: dogum_alt yoksa en iyi yaklaşım; referans tarih ilanda ocak 1 olabilir; yas_ust = en büyük tamamlanmış yaş, dahil; docs/sema-v2.md)."""
     n = normalize(metin or "")
     deg: set[int] = set()
     for m in re.finditer(r"(\d{2})\s*(?:\([^)]{0,25}\)\s*)?yaşını\s+doldurmamış", n):
@@ -164,17 +164,29 @@ def _yas_notu(metin: str, yas: int | None) -> str | None:
         return None
     for m in re.finditer(_GUN_ALMAMIS, normalize(metin or "")):
         if int(m.group(1)) - 1 == yas:
-            return f"{m.group(1)} yaşından gün almamış: {m.group(1)}. yaş gününden sonra başvurulamaz"[:60]
+            return "Yaş sınırı ilandaki referans tarihine göre; ilana bakın"
     return None
+
+
+_AYLAR = {"ocak": 1, "şubat": 2, "subat": 2, "mart": 3, "nisan": 4, "mayıs": 5, "mayis": 5, "haziran": 6, "temmuz": 7,
+          "ağustos": 8, "agustos": 8, "eylül": 9, "eylul": 9, "ekim": 10, "kasım": 11, "kasim": 11, "aralık": 12, "aralik": 12}
+_AY_RE = "|".join(sorted(_AYLAR, key=len, reverse=True))
+_SONRA = r"(?:ve|veya)\s+(?:daha\s+)?(?:sonra\w*)"
+_DOGUM_SAYISAL = re.compile(r"(\d{1,2})\s*[./]\s*(\d{1,2})\s*[./]\s*(\d{4})\s*(?:tarih(?:i|li)?\s*)?" + _SONRA)
+_DOGUM_AYLI = re.compile(r"(\d{1,2})\s*(" + _AY_RE + r")\s*(\d{4})\s*(?:tarih(?:i|li)?\s*)?" + _SONRA)
+# "1 Ocak 1991 tarihinden sonra doğmuş/doğan" (tarih dahil sayılır: sayısal kuralla aynı, bkz. docs/sema-v2.md)
+_DOGUM_AYLI2 = re.compile(r"(\d{1,2})\s*(" + _AY_RE + r")\s*(\d{4})\s*tarihinden\s+(?:itibaren|sonra)\s+doğ")
 
 
 def _dogum_alt(metin: str) -> set[str]:
     n = normalize(metin or "")
     s = set()
-    for m in re.finditer(r"(\d{2})[./](\d{2})[./](\d{4})\s*(?:tarih(?:i|li)?\s*)?(?:ve|veya)\s+(?:sonra|sonraki|daha sonra)", n):
-        g, a, y = m.groups()
+    adaylar = [(m.group(1), m.group(2), m.group(3)) for m in _DOGUM_SAYISAL.finditer(n)]
+    for rx in (_DOGUM_AYLI, _DOGUM_AYLI2):
+        adaylar += [(m.group(1), str(_AYLAR[m.group(2)]), m.group(3)) for m in rx.finditer(n)]
+    for g, a, y in adaylar:
         if 1 <= int(a) <= 12 and 1 <= int(g) <= 31 and 1950 <= int(y) <= 2015:
-            s.add(f"{y}-{a}-{g}")
+            s.add(f"{int(y):04d}-{int(a):02d}-{int(g):02d}")
     return s
 
 

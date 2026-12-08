@@ -2373,13 +2373,13 @@
     "puan_turu": null,
     "taban_puan": null,
     "yas_ust": 35,
-    "dogum_alt": null,
+    "dogum_alt": "1991-01-01",
     "cinsiyet": null,
     "ehliyet": null,
     "boy_min": null,
     "ozel_kontenjan": null,
     "diger": [
-     "36 yaşından gün almamış: 36. yaş gününden sonra başvurulamaz"
+     "Yaş sınırı ilandaki referans tarihine göre; ilana bakın"
     ],
     "iller": null,
     "kaynak": "metin",
@@ -3569,7 +3569,7 @@
     "boy_min": null,
     "ozel_kontenjan": null,
     "diger": [
-     "35 yaşından gün almamış: 35. yaş gününden sonra başvurulamaz"
+     "Yaş sınırı ilandaki referans tarihine göre; ilana bakın"
     ],
     "iller": null,
     "kaynak": "metin",
@@ -3629,7 +3629,7 @@
     "boy_min": null,
     "ozel_kontenjan": null,
     "diger": [
-     "45 yaşından gün almamış: 45. yaş gününden sonra başvurulamaz"
+     "Yaş sınırı ilandaki referans tarihine göre; ilana bakın"
     ],
     "iller": null,
     "kaynak": "metin",
@@ -3946,7 +3946,7 @@
     "boy_min": null,
     "ozel_kontenjan": "eski hükümlü/TMY",
     "diger": [
-     "35 yaşından gün almamış: 35. yaş gününden sonra başvurulamaz"
+     "Yaş sınırı ilandaki referans tarihine göre; ilana bakın"
     ],
     "iller": null,
     "kaynak": "tablo",
@@ -3971,7 +3971,7 @@
     "boy_min": null,
     "ozel_kontenjan": "eski hükümlü/TMY",
     "diger": [
-     "35 yaşından gün almamış: 35. yaş gününden sonra başvurulamaz"
+     "Yaş sınırı ilandaki referans tarihine göre; ilana bakın"
     ],
     "iller": null,
     "kaynak": "tablo",
@@ -3996,7 +3996,7 @@
     "boy_min": null,
     "ozel_kontenjan": "eski hükümlü/TMY",
     "diger": [
-     "35 yaşından gün almamış: 35. yaş gününden sonra başvurulamaz"
+     "Yaş sınırı ilandaki referans tarihine göre; ilana bakın"
     ],
     "iller": null,
     "kaynak": "tablo",
@@ -4021,7 +4021,7 @@
     "boy_min": null,
     "ozel_kontenjan": "eski hükümlü/TMY",
     "diger": [
-     "35 yaşından gün almamış: 35. yaş gününden sonra başvurulamaz"
+     "Yaş sınırı ilandaki referans tarihine göre; ilana bakın"
     ],
     "iller": null,
     "kaynak": "tablo",
@@ -4044,7 +4044,7 @@
     "boy_min": null,
     "ozel_kontenjan": "eski hükümlü/TMY",
     "diger": [
-     "35 yaşından gün almamış: 35. yaş gününden sonra başvurulamaz"
+     "Yaş sınırı ilandaki referans tarihine göre; ilana bakın"
     ],
     "iller": null,
     "kaynak": "tablo",
@@ -4067,7 +4067,7 @@
     "boy_min": null,
     "ozel_kontenjan": "eski hükümlü/TMY",
     "diger": [
-     "35 yaşından gün almamış: 35. yaş gününden sonra başvurulamaz"
+     "Yaş sınırı ilandaki referans tarihine göre; ilana bakın"
     ],
     "iller": null,
     "kaynak": "tablo",
@@ -4090,7 +4090,7 @@
     "boy_min": null,
     "ozel_kontenjan": "eski hükümlü/TMY",
     "diger": [
-     "35 yaşından gün almamış: 35. yaş gününden sonra başvurulamaz"
+     "Yaş sınırı ilandaki referans tarihine göre; ilana bakın"
     ],
     "iller": null,
     "kaynak": "tablo",
@@ -4153,7 +4153,7 @@
     "puan_turu": null,
     "taban_puan": null,
     "yas_ust": null,
-    "dogum_alt": null,
+    "dogum_alt": "1996-01-01",
     "cinsiyet": null,
     "ehliyet": null,
     "boy_min": null,
@@ -4213,7 +4213,7 @@
     ],
     "taban_puan": 60,
     "yas_ust": null,
-    "dogum_alt": null,
+    "dogum_alt": "1991-01-01",
     "cinsiyet": null,
     "ehliyet": null,
     "boy_min": null,
@@ -4256,7 +4256,7 @@
     "puan_turu": null,
     "taban_puan": null,
     "yas_ust": 34,
-    "dogum_alt": null,
+    "dogum_alt": "1992-01-01",
     "cinsiyet": null,
     "ehliyet": null,
     "boy_min": null,
@@ -4592,7 +4592,7 @@
     "boy_min": null,
     "ozel_kontenjan": null,
     "diger": [
-     "35 yaşından gün almamış: 35. yaş gününden sonra başvurulamaz"
+     "Yaş sınırı ilandaki referans tarihine göre; ilana bakın"
     ],
     "iller": null,
     "kaynak": "tablo",
@@ -4734,13 +4734,13 @@
     ],
     "taban_puan": null,
     "yas_ust": 35,
-    "dogum_alt": null,
+    "dogum_alt": "1991-01-01",
     "cinsiyet": null,
     "ehliyet": null,
     "boy_min": null,
     "ozel_kontenjan": null,
     "diger": [
-     "36 yaşından gün almamış: 36. yaş gününden sonra başvurulamaz"
+     "Yaş sınırı ilandaki referans tarihine göre; ilana bakın"
     ],
     "iller": null,
     "kaynak": "metin",
@@ -4795,7 +4795,7 @@
     "boy_min": null,
     "ozel_kontenjan": null,
     "diger": [
-     "35 yaşından gün almamış: 35. yaş gününden sonra başvurulamaz"
+     "Yaş sınırı ilandaki referans tarihine göre; ilana bakın"
     ],
     "iller": null,
     "kaynak": "tablo",
@@ -4882,7 +4882,7 @@
     "puan_turu": null,
     "taban_puan": null,
     "yas_ust": null,
-    "dogum_alt": null,
+    "dogum_alt": "1991-01-01",
     "cinsiyet": null,
     "ehliyet": null,
     "boy_min": null,
@@ -8688,7 +8688,7 @@
     "puan_turu": null,
     "taban_puan": null,
     "yas_ust": 34,
-    "dogum_alt": null,
+    "dogum_alt": "1991-01-01",
     "cinsiyet": null,
     "ehliyet": null,
     "boy_min": null,
@@ -8858,7 +8858,7 @@
     "boy_min": null,
     "ozel_kontenjan": null,
     "diger": [
-     "36 yaşından gün almamış: 36. yaş gününden sonra başvurulamaz"
+     "Yaş sınırı ilandaki referans tarihine göre; ilana bakın"
     ],
     "iller": null,
     "kaynak": "metin",

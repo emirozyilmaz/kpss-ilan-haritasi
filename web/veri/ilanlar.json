@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-08T14:58+03:00",
+ "guncelleme": "2026-12-08T15:13+03:00",
  "surum": 2,
  "ilanlar": [
   {
@@ -351,7 +351,7 @@
      ],
      "taban_puan": 60,
      "yas_ust": null,
-     "dogum_alt": null,
+     "dogum_alt": "1991-01-01",
      "cinsiyet": null,
      "ehliyet": null,
      "boy_min": null,
@@ -418,7 +418,7 @@
      "puan_turu": null,
      "taban_puan": null,
      "yas_ust": null,
-     "dogum_alt": null,
+     "dogum_alt": "1996-01-01",
      "cinsiyet": null,
      "ehliyet": null,
      "boy_min": null,
@@ -2087,13 +2087,13 @@
      ],
      "taban_puan": null,
      "yas_ust": 35,
-     "dogum_alt": null,
+     "dogum_alt": "1991-01-01",
      "cinsiyet": null,
      "ehliyet": null,
      "boy_min": null,
      "ozel_kontenjan": null,
      "diger": [
-      "36 yaşından gün almamış: 36. yaş gününden sonra başvurulamaz"
+      "Yaş sınırı ilandaki referans tarihine göre; ilana bakın"
      ],
      "iller": null,
      "kaynak": "metin",
@@ -2662,13 +2662,13 @@
      "puan_turu": null,
      "taban_puan": null,
      "yas_ust": 35,
-     "dogum_alt": null,
+     "dogum_alt": "1991-01-01",
      "cinsiyet": null,
      "ehliyet": null,
      "boy_min": null,
      "ozel_kontenjan": null,
      "diger": [
-      "36 yaşından gün almamış: 36. yaş gününden sonra başvurulamaz"
+      "Yaş sınırı ilandaki referans tarihine göre; ilana bakın"
      ],
      "iller": null,
      "kaynak": "metin",
@@ -4982,7 +4982,7 @@
      "puan_turu": null,
      "taban_puan": null,
      "yas_ust": 34,
-     "dogum_alt": null,
+     "dogum_alt": "1991-01-01",
      "cinsiyet": null,
      "ehliyet": null,
      "boy_min": null,
@@ -5519,7 +5519,7 @@
      "boy_min": null,
      "ozel_kontenjan": "eski hükümlü/TMY",
      "diger": [
-      "35 yaşından gün almamış: 35. yaş gününden sonra başvurulamaz"
+      "Yaş sınırı ilandaki referans tarihine göre; ilana bakın"
      ],
      "iller": null,
      "kaynak": "tablo",
@@ -5544,7 +5544,7 @@
      "boy_min": null,
      "ozel_kontenjan": "eski hükümlü/TMY",
      "diger": [
-      "35 yaşından gün almamış: 35. yaş gününden sonra başvurulamaz"
+      "Yaş sınırı ilandaki referans tarihine göre; ilana bakın"
      ],
      "iller": null,
      "kaynak": "tablo",
@@ -5569,7 +5569,7 @@
      "boy_min": null,
      "ozel_kontenjan": "eski hükümlü/TMY",
      "diger": [
-      "35 yaşından gün almamış: 35. yaş gününden sonra başvurulamaz"
+      "Yaş sınırı ilandaki referans tarihine göre; ilana bakın"
      ],
      "iller": null,
      "kaynak": "tablo",
@@ -5594,7 +5594,7 @@
      "boy_min": null,
      "ozel_kontenjan": "eski hükümlü/TMY",
      "diger": [
-      "35 yaşından gün almamış: 35. yaş gününden sonra başvurulamaz"
+      "Yaş sınırı ilandaki referans tarihine göre; ilana bakın"
      ],
      "iller": null,
      "kaynak": "tablo",
@@ -5617,7 +5617,7 @@
      "boy_min": null,
      "ozel_kontenjan": "eski hükümlü/TMY",
      "diger": [
-      "35 yaşından gün almamış: 35. yaş gününden sonra başvurulamaz"
+      "Yaş sınırı ilandaki referans tarihine göre; ilana bakın"
      ],
      "iller": null,
      "kaynak": "tablo",
@@ -5640,7 +5640,7 @@
      "boy_min": null,
      "ozel_kontenjan": "eski hükümlü/TMY",
      "diger": [
-      "35 yaşından gün almamış: 35. yaş gününden sonra başvurulamaz"
+      "Yaş sınırı ilandaki referans tarihine göre; ilana bakın"
      ],
      "iller": null,
      "kaynak": "tablo",
@@ -5663,7 +5663,7 @@
      "boy_min": null,
      "ozel_kontenjan": "eski hükümlü/TMY",
      "diger": [
-      "35 yaşından gün almamış: 35. yaş gününden sonra başvurulamaz"
+      "Yaş sınırı ilandaki referans tarihine göre; ilana bakın"
      ],
      "iller": null,
      "kaynak": "tablo",
@@ -5821,7 +5821,7 @@
      "boy_min": null,
      "ozel_kontenjan": null,
      "diger": [
-      "35 yaşından gün almamış: 35. yaş gününden sonra başvurulamaz"
+      "Yaş sınırı ilandaki referans tarihine göre; ilana bakın"
      ],
      "iller": null,
      "kaynak": "tablo",
@@ -5875,7 +5875,7 @@
      "boy_min": null,
      "ozel_kontenjan": null,
      "diger": [
-      "35 yaşından gün almamış: 35. yaş gününden sonra başvurulamaz"
+      "Yaş sınırı ilandaki referans tarihine göre; ilana bakın"
      ],
      "iller": null,
      "kaynak": "tablo",
@@ -6194,7 +6194,7 @@
      "boy_min": null,
      "ozel_kontenjan": null,
      "diger": [
-      "35 yaşından gün almamış: 35. yaş gününden sonra başvurulamaz"
+      "Yaş sınırı ilandaki referans tarihine göre; ilana bakın"
      ],
      "iller": null,
      "kaynak": "metin",
@@ -6598,7 +6598,7 @@
      "puan_turu": null,
      "taban_puan": null,
      "yas_ust": 34,
-     "dogum_alt": null,
+     "dogum_alt": "1992-01-01",
      "cinsiyet": null,
      "ehliyet": null,
      "boy_min": null,
@@ -7078,7 +7078,7 @@
      "boy_min": null,
      "ozel_kontenjan": null,
      "diger": [
-      "45 yaşından gün almamış: 45. yaş gününden sonra başvurulamaz"
+      "Yaş sınırı ilandaki referans tarihine göre; ilana bakın"
      ],
      "iller": null,
      "kaynak": "metin",
@@ -7801,7 +7801,7 @@
      "puan_turu": null,
      "taban_puan": null,
      "yas_ust": null,
-     "dogum_alt": null,
+     "dogum_alt": "1991-01-01",
      "cinsiyet": null,
      "ehliyet": null,
      "boy_min": null,
@@ -8876,6 +8876,76 @@
    "son_basvuru_saat": "18:00"
   },
   {
+   "id": "rg-0ecaae3c7c",
+   "kaynak": "Resmî Gazete",
+   "kurum": "Tarım ve Orman Bakanlığı Türkiye Su Enstitüsü Başkanlığından",
+   "baslik": "SÖZLEŞMELİ PERSONEL ALIM İLANI",
+   "il": null,
+   "ilce": null,
+   "yayin_tarihi": "2026-11-26",
+   "son_basvuru": "2026-12-25",
+   "durum": "uygun_degil",
+   "nedenler": [
+    "Son başvuru tarihi Kariyer Kapısı'ndan alındı"
+   ],
+   "ozet": "Tarım ve Orman Bakanlığı Türkiye Su Enstitüsü Başkanlığından: SÖZLEŞMELİ PERSONEL ALIM İLANI 15/7/2018 tarihli ve 30479 sayılı Resmî Gazete’de yayımlanan 4 sayılı Cumhurbaşkanlığı Kararnamesi’nin 33’üncü Bölümü ile 375 sayılı Kanun Hükmünde Kararname’nin Ek 27’nci maddesi kapsamında, idari hizmet sözleşmesiyle Türkiye Su Enstitüsü’nde istihdam edilmek üzere; Türkiye Su Enstitüsü Sözleşmeli Personel Yönetmeliği hükümleri uyarınca, unvan ve nitelikleri aşağıda belirtilen 1 (bir) Mühendis (Bilgisayar Mühendisi) pozisyonuna sözleşmeli personel alımı yapılacaktır. I. BAŞVURU GENEL ŞARTLARI 1. 657 s",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261126-4-10.pdf",
+   "iller": [],
+   "il_durumu": "yok",
+   "kapsam": "genel",
+   "kurum_turu": "bakanlik",
+   "kadro_turu": "4/B sözleşmeli",
+   "basvuru_yolu": [
+    {
+     "tur": "kariyer_kapisi",
+     "url": "https://kariyerkapisi.gov.tr/isealim"
+    },
+    {
+     "tur": "edevlet"
+    },
+    {
+     "tur": "kariyer_kapisi",
+     "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=0e649e12-a1b8-4d2f-a855-540f983ac98e",
+     "not": "Kariyer Kapısı ilan sayfası"
+    },
+    {
+     "tur": "edevlet",
+     "url": "https://www.turkiye.gov.tr/turkiye-su-enstitusu-baskanligi-kariyer-kapisi-kamu-ise-alim"
+    }
+   ],
+   "pozisyon_bazli": false,
+   "pozisyonlar": [
+    {
+     "ad": null,
+     "adet": null,
+     "ogrenim": null,
+     "bolumler": null,
+     "herhangi_bolum": null,
+     "puan_turu": [
+      "P3"
+     ],
+     "taban_puan": 70,
+     "yas_ust": null,
+     "dogum_alt": null,
+     "cinsiyet": null,
+     "ehliyet": null,
+     "boy_min": null,
+     "ozel_kontenjan": null,
+     "diger": [],
+     "iller": null,
+     "kaynak": "metin",
+     "sartlar_okundu": false
+    }
+   ],
+   "ozel_kontenjan_ipucu": null,
+   "kaynaklar": [
+    "Resmî Gazete",
+    "Kariyer Kapısı"
+   ],
+   "kk_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=0e649e12-a1b8-4d2f-a855-540f983ac98e",
+   "son_basvuru_saat": "23:59"
+  },
+  {
    "id": "rg-47f86659e6",
    "kaynak": "Resmî Gazete",
    "kurum": "Bolu İli Mudurnu Belediye Başkanlığından",
@@ -9004,65 +9074,6 @@
     }
    ],
    "ozel_kontenjan_ipucu": null
-  },
-  {
-   "id": "kk-0e649e12a1b8",
-   "kaynak": "Kariyer Kapısı",
-   "kurum": "TÜRKİYE SU ENSTİTÜSÜ BAŞKANLIĞI",
-   "birim": "İDARİ VE MALİ İŞLER KOORDİNATÖRLÜĞÜ",
-   "baslik": "TÜRKİYE SU ENSTİTÜSÜ BAŞKANLIĞI - SÖZLEŞMELİ PERSONEL ALIM İLANI - BİLGİSAYAR MÜHENDİSİ (İSTANBUL)",
-   "il": "İstanbul",
-   "ilce": null,
-   "yayin_tarihi": "2026-11-26",
-   "son_basvuru": "2026-12-25",
-   "son_basvuru_saat": "23:59",
-   "durum": "uygun_degil",
-   "nedenler": [],
-   "ozet": "T.C. TARIM VE ORMAN BAKANLIĞI TÜRKİYE SU ENSTİTÜSÜ (İSTANBUL) SÖZLEŞMELİ PERSONEL ALIM İLANI 15/7/2018 tarihli ve 30479 sayılı Resmî Gazete’de yayımlanan 4 sayılı Cumhurbaşkanlığı Kararnamesi’nin 33’üncü Bölümü ile 375 sayılı Kanun Hükmünde Kararname’nin Ek 27’nci maddesi kapsamında, idari hizmet sözleşmesiyle Türkiye Su Enstitüsü’nde istihdam edilmek üzere; Türkiye Su Enstitüsü Sözleşmeli Personel Yönetmeliği hükümleri uyarınca, unvan ve nitelikleri aşağıda belirtilen 1 (bir) Mühendis (Bilgisayar Mühendisi) pozisyonuna sözleşmeli personel alımı yapılacaktır. I. BAŞVURU GENEL ŞARTLARI 1. 657 s",
-   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=0e649e12-a1b8-4d2f-a855-540f983ac98e",
-   "iller": [],
-   "il_durumu": "yok",
-   "kapsam": "genel",
-   "kurum_turu": "diger",
-   "kadro_turu": "4/B sözleşmeli",
-   "basvuru_yolu": [
-    {
-     "tur": "kariyer_kapisi",
-     "url": "https://kariyerkapisi.gov.tr/isealim"
-    },
-    {
-     "tur": "edevlet",
-     "url": "https://www.turkiye.gov.tr/turkiye-su-enstitusu-baskanligi-kariyer-kapisi-kamu-ise-alim"
-    }
-   ],
-   "pozisyon_bazli": false,
-   "pozisyonlar": [
-    {
-     "ad": null,
-     "adet": null,
-     "ogrenim": null,
-     "bolumler": null,
-     "herhangi_bolum": null,
-     "puan_turu": [
-      "P3"
-     ],
-     "taban_puan": 70,
-     "yas_ust": null,
-     "dogum_alt": null,
-     "cinsiyet": null,
-     "ehliyet": null,
-     "boy_min": null,
-     "ozel_kontenjan": null,
-     "diger": [],
-     "iller": null,
-     "kaynak": "metin",
-     "sartlar_okundu": false
-    }
-   ],
-   "ozel_kontenjan_ipucu": null,
-   "kaynaklar": [
-    "Kariyer Kapısı"
-   ]
   },
   {
    "id": "rg-4f979a165f",
@@ -9866,59 +9877,6 @@
      "herhangi_bolum": null,
      "puan_turu": null,
      "taban_puan": null,
-     "yas_ust": null,
-     "dogum_alt": null,
-     "cinsiyet": null,
-     "ehliyet": null,
-     "boy_min": null,
-     "ozel_kontenjan": null,
-     "diger": [],
-     "iller": null,
-     "kaynak": "metin",
-     "sartlar_okundu": false
-    }
-   ],
-   "ozel_kontenjan_ipucu": null
-  },
-  {
-   "id": "rg-0ecaae3c7c",
-   "kaynak": "Resmî Gazete",
-   "kurum": "Tarım ve Orman Bakanlığı Türkiye Su Enstitüsü Başkanlığından",
-   "baslik": "SÖZLEŞMELİ PERSONEL ALIM İLANI",
-   "il": null,
-   "ilce": null,
-   "yayin_tarihi": "2026-11-26",
-   "son_basvuru": null,
-   "durum": "uygun_degil",
-   "nedenler": [],
-   "ozet": "Tarım ve Orman Bakanlığı Türkiye Su Enstitüsü Başkanlığından: SÖZLEŞMELİ PERSONEL ALIM İLANI 15/7/2018 tarihli ve 30479 sayılı Resmî Gazete’de yayımlanan 4 sayılı Cumhurbaşkanlığı Kararnamesi’nin 33’üncü Bölümü ile 375 sayılı Kanun Hükmünde Kararname’nin Ek 27’nci maddesi kapsamında, idari hizmet sözleşmesiyle Türkiye Su Enstitüsü’nde istihdam edilmek üzere; Türkiye Su Enstitüsü Sözleşmeli Personel Yönetmeliği hükümleri uyarınca, unvan ve nitelikleri aşağıda belirtilen 1 (bir) Mühendis (Bilgisayar Mühendisi) pozisyonuna sözleşmeli personel alımı yapılacaktır. I. BAŞVURU GENEL ŞARTLARI 1. 657 s",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261126-4-10.pdf",
-   "iller": [],
-   "il_durumu": "yok",
-   "kapsam": "genel",
-   "kurum_turu": "bakanlik",
-   "kadro_turu": "4/B sözleşmeli",
-   "basvuru_yolu": [
-    {
-     "tur": "kariyer_kapisi",
-     "url": "https://kariyerkapisi.gov.tr/isealim"
-    },
-    {
-     "tur": "edevlet"
-    }
-   ],
-   "pozisyon_bazli": false,
-   "pozisyonlar": [
-    {
-     "ad": null,
-     "adet": null,
-     "ogrenim": null,
-     "bolumler": null,
-     "herhangi_bolum": null,
-     "puan_turu": [
-      "P3"
-     ],
-     "taban_puan": 70,
      "yas_ust": null,
      "dogum_alt": null,
      "cinsiyet": null,

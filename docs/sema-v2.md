@@ -28,7 +28,7 @@ Yeni alanlar eklenir; **`null` = ilandan okunamadı (bilinmiyor)**, boş liste =
 | `puan_turu` | str \| null | "P3", "P93", "P94", "KPSSP10"… |
 | `taban_puan` | number \| null | |
 | `yas_ust` | int \| null | En büyük tamamlanmış yaş, dahil (bkz. Netleştirmeler). `dogum_alt` varsa o esas. |
-| `dogum_alt` | "YYYY-MM-DD" \| null | "01.01.1991 ve sonrası doğumlu". |
+| `dogum_alt` | "YYYY-MM-DD" \| null | "01.01.1991 ve sonrası doğumlu" / "1 Ocak 1991 ve sonrası" / "1 Ocak 1991 tarihinden sonra doğmuş" (hepsi tarih dahil). |
 | `cinsiyet` | `"kadin" \| "erkek" \| "hepsi" \| null` | |
 | `ehliyet` | [str] \| null | ["B"], ["D","E"]… |
 | `boy_min` | `{"erkek": int?, "kadin": int?}` \| null | cm |
@@ -47,7 +47,7 @@ Yeni alanlar eklenir; **`null` = ilandan okunamadı (bilinmiyor)**, boş liste =
 - Boy: profilde boy girilmediyse kontrol yapılmaz (diğer profil alanları gibi). Özel kontenjan: profilde özel durum yoksa `ozel_kontenjan` dolu pozisyon *uymaz*.
 - `cinsiyet`: ilan susuyorsa `"hepsi"`.
 - `puan_turu`: **liste** (`["P94","P93"]`); değerler `P3, P93, P94, P10…, EKPSS`; KPSSP3 → P3.
-- `yas_ust` = başvurabilecek **en büyük tamamlanmış yaş (dahil)**: "N yaşını doldurmamış" → N-1; "N yaşından gün almamış" → **N-1** (sıkı okuma: N. yaş gününden sonra başvurulamaz; pozisyon `diger`'ine bu not düşülür); "N yaşından büyük olmamak" / "N yaşını geçmemiş" → N.
+- `yas_ust` = başvurabilecek **en büyük tamamlanmış yaş (dahil)**: "N yaşını doldurmamış" → N-1; "N yaşından gün almamış" → **N-1** (yaklaşım: referans tarih ilanda "ocak ayının 1. günü" gibi olabilir; metinde açık doğum tarihi varsa `dogum_alt` esas alınır; pozisyon `diger`'ine "Yaş sınırı ilandaki referans tarihine göre; ilana bakın" notu düşülür); "N yaşından büyük olmamak" / "N yaşını geçmemiş" → N.
 - `iller` içinde "MERKEZ" satırı → `{"il": <kurumun merkez ili, genelde Ankara>, "merkez": true}`.
 - Birime göre değişen şart (ör. bazı illerde D+SRC) → `diger` notu; ana alan en geniş/ortak şartı tutar.
 - Pozisyon kimliği: `ad` tekrarlayabilir; sıra (tablodaki satır sırası) korunur.

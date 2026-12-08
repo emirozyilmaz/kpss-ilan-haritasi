@@ -51,7 +51,7 @@ def test_gun_almamis_pozisyon_ve_not():
     metin = "Örnek Kurum:\nPERSONEL ALIM İLANI\nKPSS P93 ile Tekniker alınacaktır. Son başvuru tarihi itibariyle 36 (otuz altı) yaşından gün almamış olmak."
     poz = S.cikar_metin(metin, "Örnek Kurum")["pozisyonlar"][0]
     assert poz["yas_ust"] == 35
-    assert len(poz["diger"]) == 1 and len(poz["diger"][0]) <= 60 and "gün almamış" in poz["diger"][0] and "başvurulamaz" in poz["diger"][0]
+    assert len(poz["diger"]) == 1 and len(poz["diger"][0]) <= 60 and "referans tarihine göre" in poz["diger"][0] and "başvurulamaz" not in poz["diger"][0]
     # 'doldurmamış' kalıbında not yok
     poz2 = S.cikar_metin("Kurum:\nPERSONEL ALIM İLANI\n35 yaşını doldurmamış olmak.", "Kurum")["pozisyonlar"][0]
     assert poz2["yas_ust"] == 34 and poz2["diger"] == []
@@ -128,3 +128,18 @@ def test_bolum_kirpik_liste_tam_degil():
 def test_bolumler_tam_yalniz_false_yazilir():
     assert "bolumler_tam" not in S._poz("x", 1, None, ["a"], False, None, None, None, None, None, None, None, None, True, "tablo", True)
     assert S._poz("x", 1, None, ["a"], False, None, None, None, None, None, None, None, None, True, "tablo", False)["bolumler_tam"] is False
+
+
+def test_dogum_alt_ay_adli():
+    from sartlar import _dogum_alt
+    for t in ("ocak ayının birinci günü itibarıyla 36 yaşından gün almamış olmak (1 Ocak 1991 ve sonrası doğumlu olanlar)",
+              "01 OCAK 1991 tarihinden sonra doğmuş olmak", "1 Ocak 1991 ve daha sonra doğanlar", "01.01.1991 ve sonrası doğumlu"):
+        assert _dogum_alt(t) == {"1991-01-01"}, t
+    assert _dogum_alt("15 AĞUSTOS 1988 ve sonrası") == {"1988-08-15"}
+    assert _dogum_alt("1 Ocak 1991 tarihinde göreve başlamış olmak") == set()
+
+
+def test_gun_almamis_notu_referans_tarihli():
+    from sartlar import _yas_notu
+    n = _yas_notu("36 yaşından gün almamış olmak", 35)
+    assert n and "referans" in n and "başvurulamaz" not in n and len(n) <= 60
