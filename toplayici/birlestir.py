@@ -41,6 +41,13 @@ def main():
                     i["il"] = next(iter(farkli)) if len(farkli) == 1 else None
     # "elendi": elle incelemede bölüme kapalı olduğu görülen ilan; yayımlanmaz
     ilanlar = [i for i in ilanlar if i.get("durum") != "elendi"]
+    # Son başvuru tarihi okunamayan ilan 30 günden eskiyse büyük olasılıkla kapanmıştır: açık gibi gösterme
+    bugun = dt.datetime.now(dt.timezone(dt.timedelta(hours=3))).date()
+    sinir = (bugun - dt.timedelta(days=30)).isoformat()
+    eski = [i for i in ilanlar if not i.get("son_basvuru") and (i.get("yayin_tarihi") or "9999") < sinir]
+    for i in eski:
+        print(f"Tarihsiz ve 30 günden eski, yayımlanmıyor: {i['kurum']} ({i.get('yayin_tarihi')})")
+    ilanlar = [i for i in ilanlar if i not in eski]
     sira = {"uygun": 0, "olasi": 1, "incelenmeli": 2}
     ilanlar.sort(key=lambda i: (sira.get(i["durum"], 9), i.get("son_basvuru") or "9999"))
     simdi = dt.datetime.now(dt.timezone(dt.timedelta(hours=3))).isoformat(timespec="minutes")

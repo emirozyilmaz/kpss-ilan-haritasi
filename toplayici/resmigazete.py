@@ -197,8 +197,8 @@ def son_basvuru(metin: str) -> str | None:
         t = _tarihler(m.group(1))
         if t:
             return t[0].isoformat()
-    # 0b) 'Müracaatlar / Başvurular 04.12.2026 ile 21.12.2026 ...'
-    for m in re.finditer(rf"(?:ba[şs]vurular|m[üu]racaatlar)[^.]{{0,60}}?({_TARIH_SADE})\s*(?:ile|[-–])\s*({_TARIH_SADE})", metin, re.I):
+    # 0b) 'Müracaatlar / Başvurular 04.12.2026 ile 21.12.2026 ...', 'Başvuru Tarihleri: 06.11.2026- 20.11.2026'
+    for m in re.finditer(rf"(?:ba[şs]vurular|m[üu]racaatlar|ba[şs]vuru\s+tarihleri)[^.]{{0,60}}?({_TARIH_SADE})\s*(?:ile|[-–])\s*({_TARIH_SADE})", metin, re.I):
         t = _tarihler(m.group(2))
         if t:
             return t[0].isoformat()
@@ -387,6 +387,9 @@ def _kayit(k: dict, yol: Path, sayfalar: list[str], b0: int, b1: int, parca: int
     except Exception as e:  # noqa: BLE001  tablo hatası ilanı düşürmemeli
         print(f"  ! tablo çıkarılamadı ({yol.name}): {e}", file=sys.stderr)
         t = {"iller": [], "il_durumu": "yok", "sorunlar": [str(e)]}
+    if ocr and t["il_durumu"] == "aday":
+        # OCR metninden il tahmini yapılmaz (Tesseract sürümüne göre değişen gürültü); yalnız tablodan "kesin" kabul
+        t = {"iller": [], "il_durumu": "yok", "sorunlar": t["sorunlar"] + ["OCR metninden aday il alınmadı"]}
     kayit["iller"] = t["iller"]
     kayit["il_durumu"] = t["il_durumu"]
     if t["sorunlar"]:
