@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-08T14:29+03:00",
+ "guncelleme": "2026-12-08T14:58+03:00",
  "surum": 2,
  "ilanlar": [
   {
@@ -54,7 +54,8 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-e7bb5e4686",
@@ -106,7 +107,8 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-24afca4ea2",
@@ -246,7 +248,8 @@
      "kaynak": "tablo",
      "sartlar_okundu": true
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-9c05c93ff9",
@@ -298,7 +301,8 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-93cab17640-1",
@@ -357,7 +361,8 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-0fe3ecc48c",
@@ -423,7 +428,8 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-7e574eb20a-3",
@@ -516,6 +522,15 @@
      "tur": "kariyer_kapisi",
      "url": "https://kariyerkapisi.gov.tr/isealim",
      "not": "e-Devlet 'Gelir İdaresi Başkanlığı - Kariyer Kapısı Kamu İşe Alım' hizmeti veya Kariyer Kapısı sitesi"
+    },
+    {
+     "tur": "kariyer_kapisi",
+     "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=fbe6dbe7-e178-4680-8509-e91d11d9e505",
+     "not": "Kariyer Kapısı ilan sayfası"
+    },
+    {
+     "tur": "edevlet",
+     "url": "https://www.turkiye.gov.tr/gelir-idaresi-kariyer-kapisi-kamu-ise-alim"
     }
    ],
    "pozisyon_bazli": true,
@@ -763,7 +778,14 @@
       "Bölüm listesi kısaltıldı; tam liste ilanda"
      ]
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null,
+   "kaynaklar": [
+    "Resmî Gazete",
+    "Kariyer Kapısı"
+   ],
+   "kk_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=fbe6dbe7-e178-4680-8509-e91d11d9e505",
+   "son_basvuru_saat": "17:00"
   },
   {
    "id": "rg-3de14decab",
@@ -795,6 +817,19 @@
    "basvuru_yolu": [
     {
      "tur": "edevlet"
+    },
+    {
+     "tur": "kariyer_kapisi",
+     "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=667b7787-181b-4063-af99-0f8f07ba1293",
+     "not": "Kariyer Kapısı ilan sayfası"
+    },
+    {
+     "tur": "edevlet",
+     "url": "https://www.turkiye.gov.tr/icisleri-kariyer-kapisi-kamu-ise-alim"
+    },
+    {
+     "tur": "kurum_sitesi",
+     "url": "https://www.turkiye.gov.tr/icisleri-bakanligi-personel-sinav-basvurusu"
     }
    ],
    "pozisyon_bazli": true,
@@ -837,7 +872,14 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null,
+   "kaynaklar": [
+    "Resmî Gazete",
+    "Kariyer Kapısı"
+   ],
+   "kk_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=667b7787-181b-4063-af99-0f8f07ba1293",
+   "son_basvuru_saat": "16:00"
   },
   {
    "id": "rg-ba338d000b",
@@ -880,7 +922,17 @@
    "kapsam": "genel",
    "kurum_turu": "bakanlik",
    "kadro_turu": "4/B sözleşmeli",
-   "basvuru_yolu": null,
+   "basvuru_yolu": [
+    {
+     "tur": "kariyer_kapisi",
+     "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=5f3773b0-4c3d-403d-9194-f5878d185959",
+     "not": "Kariyer Kapısı ilan sayfası"
+    },
+    {
+     "tur": "edevlet",
+     "url": "https://www.turkiye.gov.tr/tarim-ve-orman-kariyer-kapisi-kamu-ise-alim"
+    }
+   ],
    "pozisyon_bazli": true,
    "pozisyonlar": [
     {
@@ -1005,7 +1057,8 @@
      "diger": [],
      "iller": null,
      "kaynak": "metin",
-     "sartlar_okundu": false
+     "sartlar_okundu": false,
+     "bolumler_tam": false
     },
     {
      "ad": "Teknisyen (Tesisat Teknolojisi ve İklimlendirme)",
@@ -1030,7 +1083,8 @@
      "diger": [],
      "iller": null,
      "kaynak": "metin",
-     "sartlar_okundu": false
+     "sartlar_okundu": false,
+     "bolumler_tam": false
     },
     {
      "ad": "Teknisyen (Elektrik-Elektronik)",
@@ -1102,7 +1156,8 @@
      "diger": [],
      "iller": null,
      "kaynak": "metin",
-     "sartlar_okundu": false
+     "sartlar_okundu": false,
+     "bolumler_tam": false
     },
     {
      "ad": "Destek Personeli (Temizlik)",
@@ -1204,7 +1259,8 @@
      "diger": [],
      "iller": null,
      "kaynak": "metin",
-     "sartlar_okundu": false
+     "sartlar_okundu": false,
+     "bolumler_tam": false
     },
     {
      "ad": "Mühendis (Harita)",
@@ -1229,7 +1285,8 @@
      "diger": [],
      "iller": null,
      "kaynak": "metin",
-     "sartlar_okundu": false
+     "sartlar_okundu": false,
+     "bolumler_tam": false
     },
     {
      "ad": "endis (İnşaat)",
@@ -1306,7 +1363,8 @@
      "diger": [],
      "iller": null,
      "kaynak": "metin",
-     "sartlar_okundu": false
+     "sartlar_okundu": false,
+     "bolumler_tam": false
     },
     {
      "ad": "Mühendis (Su Ürünleri)",
@@ -1432,7 +1490,8 @@
      "diger": [],
      "iller": null,
      "kaynak": "metin",
-     "sartlar_okundu": false
+     "sartlar_okundu": false,
+     "bolumler_tam": false
     },
     {
      "ad": "Tekniker (Harita)",
@@ -1460,7 +1519,8 @@
      "diger": [],
      "iller": null,
      "kaynak": "metin",
-     "sartlar_okundu": false
+     "sartlar_okundu": false,
+     "bolumler_tam": false
     },
     {
      "ad": "Veteriner Hekim",
@@ -1487,7 +1547,14 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null,
+   "kaynaklar": [
+    "Resmî Gazete",
+    "Kariyer Kapısı"
+   ],
+   "kk_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=5f3773b0-4c3d-403d-9194-f5878d185959",
+   "son_basvuru_saat": "23:59"
   },
   {
    "id": "rg-cfb47805d5",
@@ -1510,7 +1577,17 @@
    "kapsam": "genel",
    "kurum_turu": "bakanlik",
    "kadro_turu": "4/B sözleşmeli",
-   "basvuru_yolu": null,
+   "basvuru_yolu": [
+    {
+     "tur": "kariyer_kapisi",
+     "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=add4bb83-a310-4b00-9f8b-6771300863f5",
+     "not": "Kariyer Kapısı ilan sayfası"
+    },
+    {
+     "tur": "edevlet",
+     "url": "https://www.turkiye.gov.tr/avrupa-birligi-kariyer-kapisi-kamu-ise-alim"
+    }
+   ],
    "pozisyon_bazli": true,
    "pozisyonlar": [
     {
@@ -1540,7 +1617,14 @@
      "kaynak": "tablo",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null,
+   "kaynaklar": [
+    "Resmî Gazete",
+    "Kariyer Kapısı"
+   ],
+   "kk_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=add4bb83-a310-4b00-9f8b-6771300863f5",
+   "son_basvuru_saat": "23:59"
   },
   {
    "id": "rg-75f1189153",
@@ -1603,7 +1687,8 @@
      "kaynak": "tablo",
      "sartlar_okundu": true
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-c86b86d31a",
@@ -1652,8 +1737,8 @@
       "B"
      ],
      "boy_min": {
-      "erkek": 167,
-      "kadin": 160
+      "kadin": 160,
+      "erkek": 167
      },
      "ozel_kontenjan": null,
      "diger": [],
@@ -1661,7 +1746,8 @@
      "kaynak": "tablo",
      "sartlar_okundu": true
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-e6da6b1707",
@@ -1852,7 +1938,8 @@
      "kaynak": "tablo",
      "sartlar_okundu": true
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-1a26a23a89",
@@ -1900,7 +1987,8 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-c18ea086e8",
@@ -1958,7 +2046,8 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-27c626954e",
@@ -1997,18 +2086,21 @@
       "P93"
      ],
      "taban_puan": null,
-     "yas_ust": 36,
+     "yas_ust": 35,
      "dogum_alt": null,
      "cinsiyet": null,
      "ehliyet": null,
      "boy_min": null,
      "ozel_kontenjan": null,
-     "diger": [],
+     "diger": [
+      "36 yaşından gün almamış: 36. yaş gününden sonra başvurulamaz"
+     ],
      "iller": null,
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-d1266389d2",
@@ -2045,7 +2137,7 @@
       "lisans"
      ],
      "bolumler": [
-      "Lisans düzeyinde eğitim veren kurumların antrenörlük eğitimi",
+      "antrenörlük eğitimi",
       "beden eğitimi ve spor öğretmenliği",
       "spor yöneticiliği",
       "egzersiz ve spor bilimleri",
@@ -2078,7 +2170,7 @@
       "lisans"
      ],
      "bolumler": [
-      "Lisans düzeyinde eğitim veren kurumların antrenörlük eğitimi",
+      "antrenörlük eğitimi",
       "beden eğitimi ve spor öğretmenliği",
       "spor yöneticiliği",
       "egzersiz ve spor bilimleri",
@@ -2111,7 +2203,7 @@
       "lisans"
      ],
      "bolumler": [
-      "Lisans düzeyinde eğitim veren kurumların yerel yönetimler",
+      "yerel yönetimler",
       "kamu yönetimi",
       "siyaset bilimi ve kamu yönetimi"
      ],
@@ -2140,7 +2232,7 @@
       "lisans"
      ],
      "bolumler": [
-      "Lisans düzeyinde eğitim veren kurumların Yerel Yönetimler",
+      "Yerel Yönetimler",
       "Kamu Yönetimi",
       "Siyaset Bilimi ve Kamu Yönetimi"
      ],
@@ -2169,7 +2261,7 @@
       "onlisans"
      ],
      "bolumler": [
-      "Ön lisans düzeyinden eğitim veren kurumların adalet",
+      "adalet",
       "yerel yönetimler",
       "özel güvenlik ve koruma"
      ],
@@ -2198,7 +2290,7 @@
       "onlisans"
      ],
      "bolumler": [
-      "Ön lisans düzeyinden eğitim veren kurumların adalet",
+      "adalet",
       "yerel yönetimler",
       "özel güvenlik ve koruma"
      ],
@@ -2220,7 +2312,8 @@
      "kaynak": "tablo",
      "sartlar_okundu": true
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-64dd381e4c",
@@ -2269,7 +2362,8 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-2872a95751",
@@ -2316,7 +2410,8 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-d1ac5a7e2e",
@@ -2353,7 +2448,7 @@
       "lisans"
      ],
      "bolumler": [
-      "Lisans düzeyinde eğitim veren kurumların kamu yönetimi",
+      "kamu yönetimi",
       "yerel yönetimler",
       "işletme",
       "siyaset bilimi ve kamu yönetimi",
@@ -2372,8 +2467,8 @@
       "B"
      ],
      "boy_min": {
-      "erkek": 167,
-      "kadin": 160
+      "kadin": 160,
+      "erkek": 167
      },
      "ozel_kontenjan": null,
      "diger": [],
@@ -2388,7 +2483,7 @@
       "lisans"
      ],
      "bolumler": [
-      "Lisans düzeyinde eğitim veren kurumların inşaat mühendisliği",
+      "inşaat mühendisliği",
       "çevre mühendisliği",
       "veteriner",
       "gıda mühendisliği"
@@ -2405,8 +2500,8 @@
       "B"
      ],
      "boy_min": {
-      "erkek": 167,
-      "kadin": 160
+      "kadin": 160,
+      "erkek": 167
      },
      "ozel_kontenjan": null,
      "diger": [],
@@ -2441,8 +2536,8 @@
       "B"
      ],
      "boy_min": {
-      "erkek": 167,
-      "kadin": 160
+      "kadin": 160,
+      "erkek": 167
      },
      "ozel_kontenjan": null,
      "diger": [],
@@ -2450,7 +2545,8 @@
      "kaynak": "tablo",
      "sartlar_okundu": true
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-f524ad27ba",
@@ -2476,6 +2572,19 @@
     {
      "tur": "kurum_sitesi",
      "url": "https://zafer.gov.tr/ozgecmis"
+    },
+    {
+     "tur": "kariyer_kapisi",
+     "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=6e7cd2e5-b3d8-4c95-916b-6e1ff234b0b0",
+     "not": "Kariyer Kapısı ilan sayfası"
+    },
+    {
+     "tur": "kariyer_kapisi",
+     "url": "https://kariyerkapisi.gov.tr/Ups/Evraklar/zafer_tablo3_2026.pdf"
+    },
+    {
+     "tur": "edevlet",
+     "url": "https://www.turkiye.gov.tr/zafer-kalkinma-ajansi-kariyer-kapisi-kamu-ise-alim"
     }
    ],
    "pozisyon_bazli": false,
@@ -2499,7 +2608,14 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null,
+   "kaynaklar": [
+    "Resmî Gazete",
+    "Kariyer Kapısı"
+   ],
+   "kk_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=6e7cd2e5-b3d8-4c95-916b-6e1ff234b0b0",
+   "son_basvuru_saat": "23:59"
   },
   {
    "id": "rg-7c491c7f1f",
@@ -2528,6 +2644,11 @@
     },
     {
      "tur": "edevlet"
+    },
+    {
+     "tur": "kariyer_kapisi",
+     "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=23e7a18e-d4dc-4da0-b402-5048c419dd4f",
+     "not": "Kariyer Kapısı ilan sayfası"
     }
    ],
    "pozisyon_bazli": false,
@@ -2540,18 +2661,27 @@
      "herhangi_bolum": null,
      "puan_turu": null,
      "taban_puan": null,
-     "yas_ust": 36,
+     "yas_ust": 35,
      "dogum_alt": null,
      "cinsiyet": null,
      "ehliyet": null,
      "boy_min": null,
      "ozel_kontenjan": null,
-     "diger": [],
+     "diger": [
+      "36 yaşından gün almamış: 36. yaş gününden sonra başvurulamaz"
+     ],
      "iller": null,
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null,
+   "kaynaklar": [
+    "Resmî Gazete",
+    "Kariyer Kapısı"
+   ],
+   "kk_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=23e7a18e-d4dc-4da0-b402-5048c419dd4f",
+   "son_basvuru_saat": "17:00"
   },
   {
    "id": "rg-e4a5a239d3",
@@ -2607,8 +2737,8 @@
       "B"
      ],
      "boy_min": {
-      "erkek": 167,
-      "kadin": 160
+      "kadin": 160,
+      "erkek": 167
      },
      "ozel_kontenjan": null,
      "diger": [],
@@ -2616,7 +2746,8 @@
      "kaynak": "tablo",
      "sartlar_okundu": true
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-8a5ce8c32b",
@@ -2643,6 +2774,15 @@
    "basvuru_yolu": [
     {
      "tur": "kariyer_kapisi"
+    },
+    {
+     "tur": "kariyer_kapisi",
+     "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=f175acc7-8a3a-4916-8ecf-d26c5189ebe1",
+     "not": "Kariyer Kapısı ilan sayfası"
+    },
+    {
+     "tur": "edevlet",
+     "url": "https://www.turkiye.gov.tr/selcuk-universitesi-kariyer-kapisi-kamu-ise-alim"
     }
    ],
    "pozisyon_bazli": false,
@@ -2666,7 +2806,14 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null,
+   "kaynaklar": [
+    "Resmî Gazete",
+    "Kariyer Kapısı"
+   ],
+   "kk_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=f175acc7-8a3a-4916-8ecf-d26c5189ebe1",
+   "son_basvuru_saat": "13:00"
   },
   {
    "id": "rg-f34c2b6bc3",
@@ -2693,6 +2840,15 @@
     {
      "tur": "kariyer_kapisi",
      "url": "https://kariyerkapisi.gov.tr/isealim"
+    },
+    {
+     "tur": "kariyer_kapisi",
+     "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=c77b691f-b201-4bca-885b-a8fc19ce6b6e",
+     "not": "Kariyer Kapısı ilan sayfası"
+    },
+    {
+     "tur": "edevlet",
+     "url": "https://www.turkiye.gov.tr/alanya-alaaddin-keykubat-universitesi-kariyer-kapisi-kamu-ise-alim"
     }
    ],
    "pozisyon_bazli": true,
@@ -2930,7 +3086,14 @@
      "kaynak": "tablo",
      "sartlar_okundu": true
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null,
+   "kaynaklar": [
+    "Resmî Gazete",
+    "Kariyer Kapısı"
+   ],
+   "kk_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=c77b691f-b201-4bca-885b-a8fc19ce6b6e",
+   "son_basvuru_saat": "13:00"
   },
   {
    "id": "rg-1adfeffefb",
@@ -2961,6 +3124,19 @@
     {
      "tur": "kariyer_kapisi",
      "url": "https://kariyerkapisi.poy.trfisealim"
+    },
+    {
+     "tur": "kariyer_kapisi",
+     "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=30316ddf-e3f1-47a3-8bed-5b994ccd26f4",
+     "not": "Kariyer Kapısı ilan sayfası"
+    },
+    {
+     "tur": "kariyer_kapisi",
+     "url": "https://kariyerkapisi.gov.tr/isealim"
+    },
+    {
+     "tur": "edevlet",
+     "url": "https://www.turkiye.gov.tr/iuc-kariyer-kapisi-kamu-ise-alim"
     }
    ],
    "pozisyon_bazli": false,
@@ -2984,7 +3160,14 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null,
+   "kaynaklar": [
+    "Resmî Gazete",
+    "Kariyer Kapısı"
+   ],
+   "kk_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=30316ddf-e3f1-47a3-8bed-5b994ccd26f4",
+   "son_basvuru_saat": "13:00"
   },
   {
    "id": "rg-756fe2fd68",
@@ -3033,7 +3216,8 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-ad7f576e38",
@@ -3083,7 +3267,8 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-614e9b4022",
@@ -3132,7 +3317,8 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-d6605560c2",
@@ -3180,7 +3366,8 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": "şehit yakını/gazi"
   },
   {
    "id": "rg-a36a729595",
@@ -3231,7 +3418,8 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-6f6e8688ae",
@@ -3284,7 +3472,8 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-ad69ec7ab3",
@@ -3331,7 +3520,8 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-af4db2b7a9-2",
@@ -3387,7 +3577,8 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-2baa62bb96",
@@ -3434,7 +3625,8 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-af4db2b7a9-1",
@@ -3484,7 +3676,8 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-b73beff112",
@@ -3530,7 +3723,8 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-d6381ee592",
@@ -3570,13 +3764,14 @@
      "cinsiyet": null,
      "ehliyet": null,
      "boy_min": null,
-     "ozel_kontenjan": null,
+     "ozel_kontenjan": "eski hükümlü/TMY",
      "diger": [],
      "iller": null,
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-fe8d5a091d",
@@ -3626,7 +3821,8 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-099815b14f",
@@ -3673,7 +3869,8 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-9290081066",
@@ -3723,7 +3920,8 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-6e0bbf246e",
@@ -3772,7 +3970,8 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-a21ea1efcf",
@@ -3820,7 +4019,8 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-caf58b3275",
@@ -3870,7 +4070,8 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-5062d7a167",
@@ -3919,7 +4120,8 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-63ef08d1aa",
@@ -4178,7 +4380,8 @@
      "kaynak": "tablo",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-580457e05c",
@@ -4731,7 +4934,8 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-cb049b8b82",
@@ -4788,7 +4992,8 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-e602b0ce89",
@@ -4837,7 +5042,8 @@
      "kaynak": "tablo",
      "sartlar_okundu": true
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-d1a26213a8",
@@ -4922,7 +5128,8 @@
      "kaynak": "tablo",
      "sartlar_okundu": true
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-3602e6d1d8",
@@ -4968,7 +5175,8 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-e4cc06c9eb",
@@ -5015,7 +5223,8 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-f5df5adec7",
@@ -5065,8 +5274,8 @@
       "B"
      ],
      "boy_min": {
-      "erkek": 167,
-      "kadin": 160
+      "kadin": 160,
+      "erkek": 167
      },
      "ozel_kontenjan": null,
      "diger": [],
@@ -5074,7 +5283,8 @@
      "kaynak": "tablo",
      "sartlar_okundu": true
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-1d3dc874ad",
@@ -5120,7 +5330,8 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-8e3b7393ed",
@@ -5170,7 +5381,8 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-8a72ec9815",
@@ -5217,7 +5429,8 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-ee3729d439",
@@ -5261,7 +5474,8 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-691c136fc0",
@@ -5294,19 +5508,19 @@
      "ogrenim": [
       "ortaogretim"
      ],
-     "bolumler": [
-      "herhangi birinden"
-     ],
-     "herhangi_bolum": false,
+     "bolumler": null,
+     "herhangi_bolum": true,
      "puan_turu": null,
      "taban_puan": null,
-     "yas_ust": 35,
+     "yas_ust": 34,
      "dogum_alt": null,
      "cinsiyet": null,
      "ehliyet": null,
      "boy_min": null,
-     "ozel_kontenjan": null,
-     "diger": [],
+     "ozel_kontenjan": "eski hükümlü/TMY",
+     "diger": [
+      "35 yaşından gün almamış: 35. yaş gününden sonra başvurulamaz"
+     ],
      "iller": null,
      "kaynak": "tablo",
      "sartlar_okundu": true
@@ -5323,13 +5537,15 @@
      "herhangi_bolum": false,
      "puan_turu": null,
      "taban_puan": null,
-     "yas_ust": 35,
+     "yas_ust": 34,
      "dogum_alt": null,
      "cinsiyet": null,
      "ehliyet": null,
      "boy_min": null,
-     "ozel_kontenjan": null,
-     "diger": [],
+     "ozel_kontenjan": "eski hükümlü/TMY",
+     "diger": [
+      "35 yaşından gün almamış: 35. yaş gününden sonra başvurulamaz"
+     ],
      "iller": null,
      "kaynak": "tablo",
      "sartlar_okundu": true
@@ -5346,13 +5562,15 @@
      "herhangi_bolum": false,
      "puan_turu": null,
      "taban_puan": null,
-     "yas_ust": 35,
+     "yas_ust": 34,
      "dogum_alt": null,
      "cinsiyet": null,
      "ehliyet": null,
      "boy_min": null,
-     "ozel_kontenjan": null,
-     "diger": [],
+     "ozel_kontenjan": "eski hükümlü/TMY",
+     "diger": [
+      "35 yaşından gün almamış: 35. yaş gününden sonra başvurulamaz"
+     ],
      "iller": null,
      "kaynak": "tablo",
      "sartlar_okundu": true
@@ -5369,13 +5587,15 @@
      "herhangi_bolum": false,
      "puan_turu": null,
      "taban_puan": null,
-     "yas_ust": 35,
+     "yas_ust": 34,
      "dogum_alt": null,
      "cinsiyet": null,
      "ehliyet": null,
      "boy_min": null,
-     "ozel_kontenjan": null,
-     "diger": [],
+     "ozel_kontenjan": "eski hükümlü/TMY",
+     "diger": [
+      "35 yaşından gün almamış: 35. yaş gününden sonra başvurulamaz"
+     ],
      "iller": null,
      "kaynak": "tablo",
      "sartlar_okundu": true
@@ -5386,19 +5606,19 @@
      "ogrenim": [
       "ortaogretim"
      ],
-     "bolumler": [
-      "herhangi birinden"
-     ],
-     "herhangi_bolum": false,
+     "bolumler": null,
+     "herhangi_bolum": true,
      "puan_turu": null,
      "taban_puan": null,
-     "yas_ust": 35,
+     "yas_ust": 34,
      "dogum_alt": null,
      "cinsiyet": null,
      "ehliyet": null,
      "boy_min": null,
-     "ozel_kontenjan": null,
-     "diger": [],
+     "ozel_kontenjan": "eski hükümlü/TMY",
+     "diger": [
+      "35 yaşından gün almamış: 35. yaş gününden sonra başvurulamaz"
+     ],
      "iller": null,
      "kaynak": "tablo",
      "sartlar_okundu": true
@@ -5409,19 +5629,19 @@
      "ogrenim": [
       "ortaogretim"
      ],
-     "bolumler": [
-      "herhangi birinden"
-     ],
-     "herhangi_bolum": false,
+     "bolumler": null,
+     "herhangi_bolum": true,
      "puan_turu": null,
      "taban_puan": null,
-     "yas_ust": 35,
+     "yas_ust": 34,
      "dogum_alt": null,
      "cinsiyet": null,
      "ehliyet": null,
      "boy_min": null,
-     "ozel_kontenjan": null,
-     "diger": [],
+     "ozel_kontenjan": "eski hükümlü/TMY",
+     "diger": [
+      "35 yaşından gün almamış: 35. yaş gününden sonra başvurulamaz"
+     ],
      "iller": null,
      "kaynak": "tablo",
      "sartlar_okundu": true
@@ -5432,339 +5652,25 @@
      "ogrenim": [
       "ortaogretim"
      ],
-     "bolumler": [
-      "herhangi birinden"
-     ],
-     "herhangi_bolum": false,
+     "bolumler": null,
+     "herhangi_bolum": true,
      "puan_turu": null,
      "taban_puan": null,
-     "yas_ust": 35,
+     "yas_ust": 34,
      "dogum_alt": null,
      "cinsiyet": null,
      "ehliyet": null,
      "boy_min": null,
-     "ozel_kontenjan": null,
-     "diger": [],
+     "ozel_kontenjan": "eski hükümlü/TMY",
+     "diger": [
+      "35 yaşından gün almamış: 35. yaş gününden sonra başvurulamaz"
+     ],
      "iller": null,
      "kaynak": "tablo",
      "sartlar_okundu": true
-    }
-   ]
-  },
-  {
-   "id": "rg-bd473892cb",
-   "kaynak": "Resmî Gazete",
-   "kurum": "Yüksek İhtisas Üniversitesi Rektörlüğünden",
-   "baslik": "Başvuru Tarihi : 06.11.2026",
-   "il": null,
-   "ilce": null,
-   "yayin_tarihi": "2026-11-06",
-   "son_basvuru": "2026-11-23",
-   "durum": "uygun_degil",
-   "nedenler": [],
-   "ozet": "Yüksek İhtisas Üniversitesi Rektörlüğünden: Başvuru Tarihi : 06.11.2026 Son Başvuru Tarihi : 23.11.2026 Üniversitemize 2547 sayılı Yükseköğretim Kanunu ile 7100 sayılı Bazı Kanun Hükmünde Kararnamelerde Değişiklik Yapılması Hakkındaki Kanun, Öğretim Üyeliğine Yükseltilme ve Atanma Yönergesi ile Vakıf Yükseköğretim Kurumları Yönetmeliği'nin ilgili maddeleri uyarınca aşağıda nitelikleri belirtilen kadrolara tam zamanlı ve Öğretim Üyesi Dışındaki Öğretim Elemanları Kadrolarına Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar hakkında Yönetmelik’in ilgili maddeler",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261106-4-16.pdf",
-   "iller": [],
-   "il_durumu": "yok",
-   "kapsam": "genel",
-   "kurum_turu": "universite",
-   "kadro_turu": null,
-   "basvuru_yolu": [
-    {
-     "tur": "sahsen"
-    },
-    {
-     "tur": "posta"
     }
    ],
-   "pozisyon_bazli": true,
-   "pozisyonlar": [
-    {
-     "ad": "Prof. Dr.",
-     "adet": 1,
-     "ogrenim": null,
-     "bolumler": null,
-     "herhangi_bolum": null,
-     "puan_turu": null,
-     "taban_puan": null,
-     "yas_ust": null,
-     "dogum_alt": null,
-     "cinsiyet": null,
-     "ehliyet": null,
-     "boy_min": null,
-     "ozel_kontenjan": null,
-     "diger": [],
-     "iller": null,
-     "kaynak": "tablo",
-     "sartlar_okundu": true
-    },
-    {
-     "ad": "Prof. Dr.",
-     "adet": 1,
-     "ogrenim": null,
-     "bolumler": null,
-     "herhangi_bolum": null,
-     "puan_turu": null,
-     "taban_puan": null,
-     "yas_ust": null,
-     "dogum_alt": null,
-     "cinsiyet": null,
-     "ehliyet": null,
-     "boy_min": null,
-     "ozel_kontenjan": null,
-     "diger": [],
-     "iller": null,
-     "kaynak": "tablo",
-     "sartlar_okundu": true
-    },
-    {
-     "ad": "Doç. Dr.",
-     "adet": 1,
-     "ogrenim": null,
-     "bolumler": null,
-     "herhangi_bolum": null,
-     "puan_turu": null,
-     "taban_puan": null,
-     "yas_ust": null,
-     "dogum_alt": null,
-     "cinsiyet": null,
-     "ehliyet": null,
-     "boy_min": null,
-     "ozel_kontenjan": null,
-     "diger": [],
-     "iller": null,
-     "kaynak": "tablo",
-     "sartlar_okundu": true
-    },
-    {
-     "ad": "Doç. Dr.",
-     "adet": 1,
-     "ogrenim": null,
-     "bolumler": null,
-     "herhangi_bolum": null,
-     "puan_turu": null,
-     "taban_puan": null,
-     "yas_ust": null,
-     "dogum_alt": null,
-     "cinsiyet": null,
-     "ehliyet": null,
-     "boy_min": null,
-     "ozel_kontenjan": null,
-     "diger": [],
-     "iller": null,
-     "kaynak": "tablo",
-     "sartlar_okundu": true
-    },
-    {
-     "ad": "Prof. Dr.",
-     "adet": 1,
-     "ogrenim": null,
-     "bolumler": null,
-     "herhangi_bolum": null,
-     "puan_turu": null,
-     "taban_puan": null,
-     "yas_ust": null,
-     "dogum_alt": null,
-     "cinsiyet": null,
-     "ehliyet": null,
-     "boy_min": null,
-     "ozel_kontenjan": null,
-     "diger": [],
-     "iller": null,
-     "kaynak": "tablo",
-     "sartlar_okundu": true
-    },
-    {
-     "ad": "Prof. Dr.",
-     "adet": 1,
-     "ogrenim": null,
-     "bolumler": null,
-     "herhangi_bolum": null,
-     "puan_turu": null,
-     "taban_puan": null,
-     "yas_ust": null,
-     "dogum_alt": null,
-     "cinsiyet": null,
-     "ehliyet": null,
-     "boy_min": null,
-     "ozel_kontenjan": null,
-     "diger": [],
-     "iller": null,
-     "kaynak": "tablo",
-     "sartlar_okundu": true
-    },
-    {
-     "ad": "Prof. Dr.",
-     "adet": 1,
-     "ogrenim": null,
-     "bolumler": null,
-     "herhangi_bolum": null,
-     "puan_turu": null,
-     "taban_puan": null,
-     "yas_ust": null,
-     "dogum_alt": null,
-     "cinsiyet": null,
-     "ehliyet": null,
-     "boy_min": null,
-     "ozel_kontenjan": null,
-     "diger": [],
-     "iller": null,
-     "kaynak": "tablo",
-     "sartlar_okundu": true
-    },
-    {
-     "ad": "Doç. Dr.",
-     "adet": 1,
-     "ogrenim": null,
-     "bolumler": null,
-     "herhangi_bolum": null,
-     "puan_turu": null,
-     "taban_puan": null,
-     "yas_ust": null,
-     "dogum_alt": null,
-     "cinsiyet": null,
-     "ehliyet": null,
-     "boy_min": null,
-     "ozel_kontenjan": null,
-     "diger": [],
-     "iller": null,
-     "kaynak": "tablo",
-     "sartlar_okundu": true
-    },
-    {
-     "ad": "Dr. Öğr. Üyesi",
-     "adet": 1,
-     "ogrenim": null,
-     "bolumler": null,
-     "herhangi_bolum": null,
-     "puan_turu": null,
-     "taban_puan": null,
-     "yas_ust": null,
-     "dogum_alt": null,
-     "cinsiyet": null,
-     "ehliyet": null,
-     "boy_min": null,
-     "ozel_kontenjan": null,
-     "diger": [],
-     "iller": null,
-     "kaynak": "tablo",
-     "sartlar_okundu": true
-    },
-    {
-     "ad": "Dr. Öğr. Üyesi",
-     "adet": 1,
-     "ogrenim": null,
-     "bolumler": null,
-     "herhangi_bolum": null,
-     "puan_turu": null,
-     "taban_puan": null,
-     "yas_ust": null,
-     "dogum_alt": null,
-     "cinsiyet": null,
-     "ehliyet": null,
-     "boy_min": null,
-     "ozel_kontenjan": null,
-     "diger": [],
-     "iller": null,
-     "kaynak": "tablo",
-     "sartlar_okundu": true
-    },
-    {
-     "ad": "Prof.Dr.",
-     "adet": 1,
-     "ogrenim": null,
-     "bolumler": null,
-     "herhangi_bolum": null,
-     "puan_turu": null,
-     "taban_puan": null,
-     "yas_ust": null,
-     "dogum_alt": null,
-     "cinsiyet": null,
-     "ehliyet": null,
-     "boy_min": null,
-     "ozel_kontenjan": null,
-     "diger": [],
-     "iller": null,
-     "kaynak": "tablo",
-     "sartlar_okundu": true
-    },
-    {
-     "ad": "Dr. Öğr. Üyesi",
-     "adet": 1,
-     "ogrenim": null,
-     "bolumler": null,
-     "herhangi_bolum": null,
-     "puan_turu": null,
-     "taban_puan": null,
-     "yas_ust": null,
-     "dogum_alt": null,
-     "cinsiyet": null,
-     "ehliyet": null,
-     "boy_min": null,
-     "ozel_kontenjan": null,
-     "diger": [],
-     "iller": null,
-     "kaynak": "tablo",
-     "sartlar_okundu": true
-    },
-    {
-     "ad": "Doç. Dr.",
-     "adet": 1,
-     "ogrenim": null,
-     "bolumler": null,
-     "herhangi_bolum": null,
-     "puan_turu": null,
-     "taban_puan": null,
-     "yas_ust": null,
-     "dogum_alt": null,
-     "cinsiyet": null,
-     "ehliyet": null,
-     "boy_min": null,
-     "ozel_kontenjan": null,
-     "diger": [],
-     "iller": null,
-     "kaynak": "tablo",
-     "sartlar_okundu": true
-    },
-    {
-     "ad": "Öğr. Gör.",
-     "adet": 1,
-     "ogrenim": null,
-     "bolumler": null,
-     "herhangi_bolum": null,
-     "puan_turu": null,
-     "taban_puan": null,
-     "yas_ust": null,
-     "dogum_alt": null,
-     "cinsiyet": null,
-     "ehliyet": null,
-     "boy_min": null,
-     "ozel_kontenjan": null,
-     "diger": [],
-     "iller": null,
-     "kaynak": "tablo",
-     "sartlar_okundu": true
-    },
-    {
-     "ad": "Arş. Gör.",
-     "adet": 1,
-     "ogrenim": null,
-     "bolumler": null,
-     "herhangi_bolum": null,
-     "puan_turu": null,
-     "taban_puan": null,
-     "yas_ust": null,
-     "dogum_alt": null,
-     "cinsiyet": null,
-     "ehliyet": null,
-     "boy_min": null,
-     "ozel_kontenjan": null,
-     "diger": [],
-     "iller": null,
-     "kaynak": "tablo",
-     "sartlar_okundu": true
-    }
-   ]
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-8c2d7861f0",
@@ -5818,7 +5724,8 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-666943dff3",
@@ -5865,7 +5772,8 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-05f9304594",
@@ -5906,18 +5814,21 @@
       "P3"
      ],
      "taban_puan": 70,
-     "yas_ust": 35,
+     "yas_ust": 34,
      "dogum_alt": null,
      "cinsiyet": "erkek",
      "ehliyet": null,
      "boy_min": null,
      "ozel_kontenjan": null,
-     "diger": [],
+     "diger": [
+      "35 yaşından gün almamış: 35. yaş gününden sonra başvurulamaz"
+     ],
      "iller": null,
      "kaynak": "tablo",
      "sartlar_okundu": true
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-6eac57786f",
@@ -5957,18 +5868,21 @@
       "P3"
      ],
      "taban_puan": 60,
-     "yas_ust": 35,
+     "yas_ust": 34,
      "dogum_alt": null,
      "cinsiyet": null,
      "ehliyet": null,
      "boy_min": null,
      "ozel_kontenjan": null,
-     "diger": [],
+     "diger": [
+      "35 yaşından gün almamış: 35. yaş gününden sonra başvurulamaz"
+     ],
      "iller": null,
      "kaynak": "tablo",
      "sartlar_okundu": true
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-e6662e8efe",
@@ -6010,7 +5924,7 @@
       "lisans"
      ],
      "bolumler": [
-      "Lisans düzeyinde eğitim veren kurumların maliye",
+      "maliye",
       "işletme",
       "iktisat",
       "muhasebe ve finans yönetimi",
@@ -6040,7 +5954,7 @@
       "lisans"
      ],
      "bolumler": [
-      "Lisans düzeyinde eğitim veren kurumların maliye",
+      "maliye",
       "işletme",
       "iktisat",
       "muhasebe ve finans yönetimi",
@@ -6063,7 +5977,8 @@
      "kaynak": "tablo",
      "sartlar_okundu": true
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-7b5d65f2b7",
@@ -6123,7 +6038,8 @@
      "kaynak": "tablo",
      "sartlar_okundu": true
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-64efebfda3",
@@ -6185,7 +6101,8 @@
      "kaynak": "tablo",
      "sartlar_okundu": true
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-21e9d76f00",
@@ -6234,7 +6151,8 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-af68770a58",
@@ -6269,18 +6187,21 @@
      "herhangi_bolum": null,
      "puan_turu": null,
      "taban_puan": null,
-     "yas_ust": 35,
+     "yas_ust": 34,
      "dogum_alt": null,
      "cinsiyet": null,
      "ehliyet": null,
      "boy_min": null,
      "ozel_kontenjan": null,
-     "diger": [],
+     "diger": [
+      "35 yaşından gün almamış: 35. yaş gününden sonra başvurulamaz"
+     ],
      "iller": null,
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-ba4e6cff9a",
@@ -6327,7 +6248,8 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-d59cf31376",
@@ -6375,7 +6297,8 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-6eba7939a4",
@@ -6435,7 +6358,8 @@
      "kaynak": "tablo",
      "sartlar_okundu": true
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-fa509ecf3f",
@@ -6470,7 +6394,7 @@
       "lisans"
      ],
      "bolumler": [
-      "Lisans düzeyinde eğitim veren kurumların çevre mühendisliği"
+      "çevre mühendisliği"
      ],
      "herhangi_bolum": false,
      "puan_turu": [
@@ -6490,7 +6414,8 @@
      "kaynak": "tablo",
      "sartlar_okundu": true
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-81e303a337",
@@ -6542,7 +6467,8 @@
      "kaynak": "tablo",
      "sartlar_okundu": true
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-c01567f7c2",
@@ -6589,7 +6515,8 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-c4a48bb0d4",
@@ -6638,7 +6565,8 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-fea72f0766",
@@ -6680,7 +6608,8 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-7e574eb20a-1",
@@ -6714,6 +6643,15 @@
     {
      "tur": "kariyer_kapisi",
      "url": "https://kariyerkapisi.gov.tr/isealim"
+    },
+    {
+     "tur": "kariyer_kapisi",
+     "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=d6665f54-0008-46c3-b9c5-a8eb809e7c42",
+     "not": "Kariyer Kapısı ilan sayfası"
+    },
+    {
+     "tur": "edevlet",
+     "url": "https://www.turkiye.gov.tr/gelir-idaresi-kariyer-kapisi-kamu-ise-alim"
     }
    ],
    "pozisyon_bazli": false,
@@ -6739,7 +6677,14 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null,
+   "kaynaklar": [
+    "Resmî Gazete",
+    "Kariyer Kapısı"
+   ],
+   "kk_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=d6665f54-0008-46c3-b9c5-a8eb809e7c42",
+   "son_basvuru_saat": "17:00"
   },
   {
    "id": "rg-7e574eb20a-2",
@@ -6778,6 +6723,15 @@
     {
      "tur": "kariyer_kapisi",
      "url": "https://kariyerkapisi.gov.tr/isealim"
+    },
+    {
+     "tur": "kariyer_kapisi",
+     "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=a72d5bb6-a2c6-4ba9-b937-0057ef8fc0ea",
+     "not": "Kariyer Kapısı ilan sayfası"
+    },
+    {
+     "tur": "edevlet",
+     "url": "https://www.turkiye.gov.tr/gelir-idaresi-kariyer-kapisi-kamu-ise-alim"
     }
    ],
    "pozisyon_bazli": false,
@@ -6809,7 +6763,14 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null,
+   "kaynaklar": [
+    "Resmî Gazete",
+    "Kariyer Kapısı"
+   ],
+   "kk_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=a72d5bb6-a2c6-4ba9-b937-0057ef8fc0ea",
+   "son_basvuru_saat": "17:00"
   },
   {
    "id": "rg-7e574eb20a-4",
@@ -6847,6 +6808,15 @@
     {
      "tur": "kariyer_kapisi",
      "url": "https://kariyerkapisi.gov.tr/isealim"
+    },
+    {
+     "tur": "kariyer_kapisi",
+     "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=01a31fb6-9c44-4e45-9d17-f47f7ed2e8bd",
+     "not": "Kariyer Kapısı ilan sayfası"
+    },
+    {
+     "tur": "edevlet",
+     "url": "https://www.turkiye.gov.tr/gelir-idaresi-kariyer-kapisi-kamu-ise-alim"
     }
    ],
    "pozisyon_bazli": false,
@@ -6874,7 +6844,14 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null,
+   "kaynaklar": [
+    "Resmî Gazete",
+    "Kariyer Kapısı"
+   ],
+   "kk_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=01a31fb6-9c44-4e45-9d17-f47f7ed2e8bd",
+   "son_basvuru_saat": "17:00"
   },
   {
    "id": "rg-7e574eb20a-5",
@@ -6912,6 +6889,15 @@
     {
      "tur": "kariyer_kapisi",
      "url": "https://kariyerkapisi.gov.tr/isealim"
+    },
+    {
+     "tur": "kariyer_kapisi",
+     "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=26bdd65d-ebb3-4070-b9d4-2b8e46fa4fa4",
+     "not": "Kariyer Kapısı ilan sayfası"
+    },
+    {
+     "tur": "edevlet",
+     "url": "https://www.turkiye.gov.tr/gelir-idaresi-kariyer-kapisi-kamu-ise-alim"
     }
    ],
    "pozisyon_bazli": false,
@@ -6939,7 +6925,14 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null,
+   "kaynaklar": [
+    "Resmî Gazete",
+    "Kariyer Kapısı"
+   ],
+   "kk_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=26bdd65d-ebb3-4070-b9d4-2b8e46fa4fa4",
+   "son_basvuru_saat": "17:00"
   },
   {
    "id": "rg-5521d16ad1",
@@ -7022,7 +7015,8 @@
      "kaynak": "tablo",
      "sartlar_okundu": true
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-5de4eff804",
@@ -7054,6 +7048,15 @@
     {
      "tur": "kariyer_kapisi",
      "url": "https://kariyerkapisi.gov.tr/isealim"
+    },
+    {
+     "tur": "kariyer_kapisi",
+     "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=6119f52b-afb3-478d-aeb0-23fda9009aa5",
+     "not": "Kariyer Kapısı ilan sayfası"
+    },
+    {
+     "tur": "edevlet",
+     "url": "https://www.turkiye.gov.tr/mersin-universitesi-kariyer-kapisi-kamu-ise-alim"
     }
    ],
    "pozisyon_bazli": false,
@@ -7068,18 +7071,27 @@
       "P3"
      ],
      "taban_puan": null,
-     "yas_ust": 45,
+     "yas_ust": 44,
      "dogum_alt": null,
      "cinsiyet": null,
      "ehliyet": null,
      "boy_min": null,
      "ozel_kontenjan": null,
-     "diger": [],
+     "diger": [
+      "45 yaşından gün almamış: 45. yaş gününden sonra başvurulamaz"
+     ],
      "iller": null,
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null,
+   "kaynaklar": [
+    "Resmî Gazete",
+    "Kariyer Kapısı"
+   ],
+   "kk_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=6119f52b-afb3-478d-aeb0-23fda9009aa5",
+   "son_basvuru_saat": "23:59"
   },
   {
    "id": "rg-4f5a0f5a3d",
@@ -7168,7 +7180,8 @@
      "kaynak": "tablo",
      "sartlar_okundu": true
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-b01b5b689f",
@@ -7222,7 +7235,8 @@
      "kaynak": "tablo",
      "sartlar_okundu": true
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-9855ddf65c",
@@ -7303,7 +7317,8 @@
      "kaynak": "tablo",
      "sartlar_okundu": true
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-d66bcbbb5c",
@@ -7345,7 +7360,7 @@
       "lisans"
      ],
      "bolumler": [
-      "Lisans düzeyinde eğitim veren kurumların makine mühendisliği"
+      "makine mühendisliği"
      ],
      "herhangi_bolum": false,
      "puan_turu": [
@@ -7365,7 +7380,8 @@
      "kaynak": "tablo",
      "sartlar_okundu": true
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-7f97ab4157",
@@ -7389,6 +7405,15 @@
     {
      "tur": "kariyer_kapisi",
      "url": "https://kariyerkapisi.gov.tr/isealim"
+    },
+    {
+     "tur": "kariyer_kapisi",
+     "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=8dbcb0dd-73ab-4367-9f0c-52780d781b6d",
+     "not": "Kariyer Kapısı ilan sayfası"
+    },
+    {
+     "tur": "edevlet",
+     "url": "https://www.turkiye.gov.tr/turkiye-bilimler-akademisi-kariyer-kapisi-kamu-ise-alim"
     }
    ],
    "pozisyon_bazli": true,
@@ -7526,7 +7551,14 @@
      "kaynak": "tablo",
      "sartlar_okundu": true
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null,
+   "kaynaklar": [
+    "Resmî Gazete",
+    "Kariyer Kapısı"
+   ],
+   "kk_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=8dbcb0dd-73ab-4367-9f0c-52780d781b6d",
+   "son_basvuru_saat": "23:59"
   },
   {
    "id": "rg-bd2b89ab72",
@@ -7556,6 +7588,15 @@
     },
     {
      "tur": "posta"
+    },
+    {
+     "tur": "kariyer_kapisi",
+     "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=7cc8cb95-4799-4879-a104-8362bf62ca4d",
+     "not": "Kariyer Kapısı ilan sayfası"
+    },
+    {
+     "tur": "edevlet",
+     "url": "https://www.turkiye.gov.tr/turk-alman-universitesi-kariyer-kapisi-kamu-ise-alim"
     }
    ],
    "pozisyon_bazli": true,
@@ -7644,7 +7685,14 @@
      "kaynak": "tablo",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null,
+   "kaynaklar": [
+    "Resmî Gazete",
+    "Kariyer Kapısı"
+   ],
+   "kk_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=7cc8cb95-4799-4879-a104-8362bf62ca4d",
+   "son_basvuru_saat": "23:59"
   },
   {
    "id": "rg-a5f0f6e483",
@@ -7670,6 +7718,15 @@
     {
      "tur": "kariyer_kapisi",
      "url": "https://kariyerkapisi.gov.tr/isealim"
+    },
+    {
+     "tur": "kariyer_kapisi",
+     "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=20b04c08-a1a3-4c86-93e3-f6876db3a74f",
+     "not": "Kariyer Kapısı ilan sayfası"
+    },
+    {
+     "tur": "edevlet",
+     "url": "https://www.turkiye.gov.tr/selcuk-universitesi-kariyer-kapisi-kamu-ise-alim"
     }
    ],
    "pozisyon_bazli": false,
@@ -7695,7 +7752,14 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null,
+   "kaynaklar": [
+    "Resmî Gazete",
+    "Kariyer Kapısı"
+   ],
+   "kk_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=20b04c08-a1a3-4c86-93e3-f6876db3a74f",
+   "son_basvuru_saat": "23:59"
   },
   {
    "id": "rg-204a7631a4",
@@ -7715,7 +7779,17 @@
    "kapsam": "genel",
    "kurum_turu": "ajans_kurul",
    "kadro_turu": null,
-   "basvuru_yolu": null,
+   "basvuru_yolu": [
+    {
+     "tur": "kariyer_kapisi",
+     "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=501d5938-7861-4c13-85d7-08c4109e5ed3",
+     "not": "Kariyer Kapısı ilan sayfası"
+    },
+    {
+     "tur": "edevlet",
+     "url": "https://www.turkiye.gov.tr/ykk-kariyer-kapisi-kamu-ise-alim"
+    }
+   ],
    "pozisyon_bazli": false,
    "pozisyonlar": [
     {
@@ -7737,7 +7811,14 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null,
+   "kaynaklar": [
+    "Resmî Gazete",
+    "Kariyer Kapısı"
+   ],
+   "kk_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=501d5938-7861-4c13-85d7-08c4109e5ed3",
+   "son_basvuru_saat": "23:59"
   },
   {
    "id": "rg-293cb262f3",
@@ -7761,6 +7842,15 @@
     {
      "tur": "kariyer_kapisi",
      "url": "https://kariyerkapisi.gov.tr/isealim"
+    },
+    {
+     "tur": "kariyer_kapisi",
+     "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=f9668f3d-e5d7-4287-a9af-9bb1df4ed5f6",
+     "not": "Kariyer Kapısı ilan sayfası"
+    },
+    {
+     "tur": "edevlet",
+     "url": "https://www.turkiye.gov.tr/boe-kariyer-kapisi-kamu-ise-alim"
     }
    ],
    "pozisyon_bazli": true,
@@ -7857,7 +7947,14 @@
      "kaynak": "tablo",
      "sartlar_okundu": true
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null,
+   "kaynaklar": [
+    "Resmî Gazete",
+    "Kariyer Kapısı"
+   ],
+   "kk_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=f9668f3d-e5d7-4287-a9af-9bb1df4ed5f6",
+   "son_basvuru_saat": "13:00"
   },
   {
    "id": "rg-5e7b0b14a4",
@@ -7920,6 +8017,15 @@
     {
      "tur": "kariyer_kapisi",
      "url": "https://kariyerkapisi.gov.tr/isealim"
+    },
+    {
+     "tur": "kariyer_kapisi",
+     "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=8b27a0d4-9c23-4999-92f2-90964dfa52f2",
+     "not": "Kariyer Kapısı ilan sayfası"
+    },
+    {
+     "tur": "edevlet",
+     "url": "https://www.turkiye.gov.tr/karayollari-kariyer-kapisi-kamu-ise-alim"
     }
    ],
    "pozisyon_bazli": true,
@@ -8107,7 +8213,14 @@
      "kaynak": "tablo",
      "sartlar_okundu": true
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null,
+   "kaynaklar": [
+    "Resmî Gazete",
+    "Kariyer Kapısı"
+   ],
+   "kk_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=8b27a0d4-9c23-4999-92f2-90964dfa52f2",
+   "son_basvuru_saat": "23:59"
   },
   {
    "id": "rg-fe378fec0e",
@@ -8131,6 +8244,15 @@
     {
      "tur": "kariyer_kapisi",
      "url": "https://kariyerkapisi.gov.tr/isealim"
+    },
+    {
+     "tur": "kariyer_kapisi",
+     "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=4799e236-0689-457d-bc93-4f3117dd773f",
+     "not": "Kariyer Kapısı ilan sayfası"
+    },
+    {
+     "tur": "edevlet",
+     "url": "https://www.turkiye.gov.tr/karayollari-kariyer-kapisi-kamu-ise-alim"
     }
    ],
    "pozisyon_bazli": false,
@@ -8154,7 +8276,14 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null,
+   "kaynaklar": [
+    "Resmî Gazete",
+    "Kariyer Kapısı"
+   ],
+   "kk_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=4799e236-0689-457d-bc93-4f3117dd773f",
+   "son_basvuru_saat": "23:59"
   },
   {
    "id": "rg-1d6676d28d",
@@ -8174,7 +8303,17 @@
    "kapsam": "genel",
    "kurum_turu": "ajans_kurul",
    "kadro_turu": null,
-   "basvuru_yolu": null,
+   "basvuru_yolu": [
+    {
+     "tur": "kariyer_kapisi",
+     "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=6a34cb10-0ac0-41e0-a094-3ec83e29a644",
+     "not": "Kariyer Kapısı ilan sayfası"
+    },
+    {
+     "tur": "edevlet",
+     "url": "https://www.turkiye.gov.tr/sosyal-guvenlik-kariyer-kapisi-kamu-ise-alim"
+    }
+   ],
    "pozisyon_bazli": false,
    "pozisyonlar": [
     {
@@ -8206,9 +8345,17 @@
      "diger": [],
      "iller": null,
      "kaynak": "metin",
-     "sartlar_okundu": false
+     "sartlar_okundu": false,
+     "bolumler_tam": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null,
+   "kaynaklar": [
+    "Resmî Gazete",
+    "Kariyer Kapısı"
+   ],
+   "kk_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=6a34cb10-0ac0-41e0-a094-3ec83e29a644",
+   "son_basvuru_saat": "23:59"
   },
   {
    "id": "rg-500175a3cd",
@@ -8232,6 +8379,19 @@
     {
      "tur": "kariyer_kapisi",
      "url": "https://kariyerkapisi.gov.tr"
+    },
+    {
+     "tur": "kariyer_kapisi",
+     "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=a3e4111c-40ee-4316-a6a6-21435e3ac024",
+     "not": "Kariyer Kapısı ilan sayfası"
+    },
+    {
+     "tur": "kariyer_kapisi",
+     "url": "https://kariyerkapisi.gov.tr/Ups/Evraklar/dikatablo12026.pdf"
+    },
+    {
+     "tur": "edevlet",
+     "url": "https://www.turkiye.gov.tr/dicle-kalkinma-ajansi-kariyer-kapisi-kamu-ise-alim"
     }
    ],
    "pozisyon_bazli": false,
@@ -8255,6 +8415,70 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
+   ],
+   "ozel_kontenjan_ipucu": null,
+   "kaynaklar": [
+    "Resmî Gazete",
+    "Kariyer Kapısı"
+   ],
+   "kk_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=a3e4111c-40ee-4316-a6a6-21435e3ac024",
+   "son_basvuru_saat": "23:59"
+  },
+  {
+   "id": "kk-9e1c1ab00c95",
+   "kaynak": "Kariyer Kapısı",
+   "kurum": "EMNİYET GENEL MÜDÜRLÜĞÜ",
+   "birim": "PERSONEL BAŞKANLIĞI",
+   "baslik": "EMNİYET GENEL MÜDÜRLÜĞÜ - SÖZLEŞMELİ PİLOT (UÇAK) ALIM İLANI",
+   "il": null,
+   "ilce": null,
+   "yayin_tarihi": "2026-12-14",
+   "son_basvuru": "2026-12-18",
+   "son_basvuru_saat": "23:59",
+   "durum": "uygun_degil",
+   "nedenler": [],
+   "ozet": "Emniyet Hizmetleri Sınıfı Dışında Görevli Kadrolu ve Sözleşmeli Personel Yönetmeliği ve Sözleşmeli Personel Çalıştırılmasına İlişkin Esaslar çerçevesinde, 657 sayılı Devlet Memurları Kanununun 4/B kapsamında görevlendirilmek üzere merkez teşkilatına Sözleşmeli Uçak Pilotu (1) personel alımı yapılacaktır. 1. BAŞVURU 1.1 Genel Şartlar a. 657 sayılı Devlet Memurları Kanununun 48’inci maddesinin (A) bendinde belirtilen şartları taşımak. b. Yapılacak tüm uçuşlarda görevlendirmeyi kabul etmek. c. Emniyet Genel Müdürlüğünce yapılacak sözlü ve/veya uygulamalı sınavda başarılı olmak. d. Sınav komisyo",
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=9e1c1ab0-0c95-417a-989a-6a18168c1f8a",
+   "iller": [],
+   "il_durumu": "yok",
+   "kapsam": "genel",
+   "kurum_turu": "diger",
+   "kadro_turu": "4/B sözleşmeli",
+   "basvuru_yolu": [
+    {
+     "tur": "kariyer_kapisi",
+     "url": "https://kariyerkapisi.gov.tr/isealim"
+    },
+    {
+     "tur": "edevlet",
+     "url": "https://www.turkiye.gov.tr/emniyet-kariyer-kapisi-kamu-ise-alim"
+    }
+   ],
+   "pozisyon_bazli": false,
+   "pozisyonlar": [
+    {
+     "ad": null,
+     "adet": null,
+     "ogrenim": null,
+     "bolumler": null,
+     "herhangi_bolum": null,
+     "puan_turu": null,
+     "taban_puan": null,
+     "yas_ust": null,
+     "dogum_alt": null,
+     "cinsiyet": null,
+     "ehliyet": null,
+     "boy_min": null,
+     "ozel_kontenjan": null,
+     "diger": [],
+     "iller": null,
+     "kaynak": "metin",
+     "sartlar_okundu": false
+    }
+   ],
+   "ozel_kontenjan_ipucu": null,
+   "kaynaklar": [
+    "Kariyer Kapısı"
    ]
   },
   {
@@ -8279,6 +8503,15 @@
     {
      "tur": "kariyer_kapisi",
      "url": "https://kariyerkapisi.gov.tr/isealim"
+    },
+    {
+     "tur": "kariyer_kapisi",
+     "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=5fb0c697-781e-4ea8-befb-3f041d6b9385",
+     "not": "Kariyer Kapısı ilan sayfası"
+    },
+    {
+     "tur": "edevlet",
+     "url": "https://www.turkiye.gov.tr/rekabet-kariyer-kapisi-kamu-ise-alim"
     }
    ],
    "pozisyon_bazli": false,
@@ -8302,7 +8535,14 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null,
+   "kaynaklar": [
+    "Resmî Gazete",
+    "Kariyer Kapısı"
+   ],
+   "kk_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=5fb0c697-781e-4ea8-befb-3f041d6b9385",
+   "son_basvuru_saat": "23:59"
   },
   {
    "id": "rg-c4c7a3e62d",
@@ -8327,6 +8567,19 @@
    "basvuru_yolu": [
     {
      "tur": "kariyer_kapisi"
+    },
+    {
+     "tur": "kariyer_kapisi",
+     "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=41353f9d-7dda-4b65-b2ba-de6bf8e72f54",
+     "not": "Kariyer Kapısı ilan sayfası"
+    },
+    {
+     "tur": "kariyer_kapisi",
+     "url": "https://kariyerkapisi.gov.tr/isealim"
+    },
+    {
+     "tur": "edevlet",
+     "url": "https://www.turkiye.gov.tr/savunma-sanayii-kariyer-kapisi-kamu-ise-alim"
     }
    ],
    "pozisyon_bazli": false,
@@ -8350,7 +8603,14 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null,
+   "kaynaklar": [
+    "Resmî Gazete",
+    "Kariyer Kapısı"
+   ],
+   "kk_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=41353f9d-7dda-4b65-b2ba-de6bf8e72f54",
+   "son_basvuru_saat": "23:59"
   },
   {
    "id": "rg-013933ae12",
@@ -8376,6 +8636,19 @@
     {
      "tur": "kariyer_kapisi",
      "url": "https://kariyerkapisi.gov.tı/isealim"
+    },
+    {
+     "tur": "kariyer_kapisi",
+     "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=7ea1c008-810a-4f76-bd26-a673d1d7ed4c",
+     "not": "Kariyer Kapısı ilan sayfası"
+    },
+    {
+     "tur": "kariyer_kapisi",
+     "url": "https://kariyerkapisi.gov.tr/isealim"
+    },
+    {
+     "tur": "edevlet",
+     "url": "https://www.turkiye.gov.tr/sbvt-kariyer-kapisi-kamu-ise-alim"
     }
    ],
    "pozisyon_bazli": false,
@@ -8401,7 +8674,14 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null,
+   "kaynaklar": [
+    "Resmî Gazete",
+    "Kariyer Kapısı"
+   ],
+   "kk_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=7ea1c008-810a-4f76-bd26-a673d1d7ed4c",
+   "son_basvuru_saat": "13:00"
   },
   {
    "id": "rg-263fdc396d",
@@ -8421,7 +8701,17 @@
    "kapsam": "genel",
    "kurum_turu": "bakanlik",
    "kadro_turu": null,
-   "basvuru_yolu": null,
+   "basvuru_yolu": [
+    {
+     "tur": "kariyer_kapisi",
+     "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=6d916fc5-05d8-4480-b0ba-fde8bce2c571",
+     "not": "Kariyer Kapısı ilan sayfası"
+    },
+    {
+     "tur": "edevlet",
+     "url": "https://www.turkiye.gov.tr/kultur-ve-turizm-kariyer-kapisi-is-alim"
+    }
+   ],
    "pozisyon_bazli": false,
    "pozisyonlar": [
     {
@@ -8443,7 +8733,14 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null,
+   "kaynaklar": [
+    "Resmî Gazete",
+    "Kariyer Kapısı"
+   ],
+   "kk_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=6d916fc5-05d8-4480-b0ba-fde8bce2c571",
+   "son_basvuru_saat": "23:59"
   },
   {
    "id": "rg-b60cb6a87e",
@@ -8477,7 +8774,7 @@
       "lisans"
      ],
      "bolumler": [
-      "Lisans düzeyinde eğitim veren kurumların Egzersiz ve Spor Bilimleri",
+      "Egzersiz ve Spor Bilimleri",
       "Spor Yöneticiliği",
       "Antrenörlük Eğitimi"
      ],
@@ -8493,8 +8790,8 @@
       "C"
      ],
      "boy_min": {
-      "erkek": 167,
-      "kadin": 160
+      "kadin": 160,
+      "erkek": 167
      },
      "ozel_kontenjan": null,
      "diger": [],
@@ -8502,7 +8799,8 @@
      "kaynak": "tablo",
      "sartlar_okundu": true
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-ef582d33e3",
@@ -8536,6 +8834,15 @@
     },
     {
      "tur": "posta"
+    },
+    {
+     "tur": "kariyer_kapisi",
+     "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=69b5a525-b69a-4bc9-ae9e-a92c05fc3e9c",
+     "not": "Kariyer Kapısı ilan sayfası"
+    },
+    {
+     "tur": "edevlet",
+     "url": "https://www.turkiye.gov.tr/ytvat-kariyer-kapisi-kamu-ise-alim"
     }
    ],
    "pozisyon_bazli": true,
@@ -8559,7 +8866,14 @@
      "kaynak": "tablo",
      "sartlar_okundu": true
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null,
+   "kaynaklar": [
+    "Resmî Gazete",
+    "Kariyer Kapısı"
+   ],
+   "kk_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=69b5a525-b69a-4bc9-ae9e-a92c05fc3e9c",
+   "son_basvuru_saat": "18:00"
   },
   {
    "id": "rg-47f86659e6",
@@ -8623,7 +8937,8 @@
      "kaynak": "tablo",
      "sartlar_okundu": true
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-62685fed9b",
@@ -8687,6 +9002,66 @@
      "kaynak": "tablo",
      "sartlar_okundu": true
     }
+   ],
+   "ozel_kontenjan_ipucu": null
+  },
+  {
+   "id": "kk-0e649e12a1b8",
+   "kaynak": "Kariyer Kapısı",
+   "kurum": "TÜRKİYE SU ENSTİTÜSÜ BAŞKANLIĞI",
+   "birim": "İDARİ VE MALİ İŞLER KOORDİNATÖRLÜĞÜ",
+   "baslik": "TÜRKİYE SU ENSTİTÜSÜ BAŞKANLIĞI - SÖZLEŞMELİ PERSONEL ALIM İLANI - BİLGİSAYAR MÜHENDİSİ (İSTANBUL)",
+   "il": "İstanbul",
+   "ilce": null,
+   "yayin_tarihi": "2026-11-26",
+   "son_basvuru": "2026-12-25",
+   "son_basvuru_saat": "23:59",
+   "durum": "uygun_degil",
+   "nedenler": [],
+   "ozet": "T.C. TARIM VE ORMAN BAKANLIĞI TÜRKİYE SU ENSTİTÜSÜ (İSTANBUL) SÖZLEŞMELİ PERSONEL ALIM İLANI 15/7/2018 tarihli ve 30479 sayılı Resmî Gazete’de yayımlanan 4 sayılı Cumhurbaşkanlığı Kararnamesi’nin 33’üncü Bölümü ile 375 sayılı Kanun Hükmünde Kararname’nin Ek 27’nci maddesi kapsamında, idari hizmet sözleşmesiyle Türkiye Su Enstitüsü’nde istihdam edilmek üzere; Türkiye Su Enstitüsü Sözleşmeli Personel Yönetmeliği hükümleri uyarınca, unvan ve nitelikleri aşağıda belirtilen 1 (bir) Mühendis (Bilgisayar Mühendisi) pozisyonuna sözleşmeli personel alımı yapılacaktır. I. BAŞVURU GENEL ŞARTLARI 1. 657 s",
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=0e649e12-a1b8-4d2f-a855-540f983ac98e",
+   "iller": [],
+   "il_durumu": "yok",
+   "kapsam": "genel",
+   "kurum_turu": "diger",
+   "kadro_turu": "4/B sözleşmeli",
+   "basvuru_yolu": [
+    {
+     "tur": "kariyer_kapisi",
+     "url": "https://kariyerkapisi.gov.tr/isealim"
+    },
+    {
+     "tur": "edevlet",
+     "url": "https://www.turkiye.gov.tr/turkiye-su-enstitusu-baskanligi-kariyer-kapisi-kamu-ise-alim"
+    }
+   ],
+   "pozisyon_bazli": false,
+   "pozisyonlar": [
+    {
+     "ad": null,
+     "adet": null,
+     "ogrenim": null,
+     "bolumler": null,
+     "herhangi_bolum": null,
+     "puan_turu": [
+      "P3"
+     ],
+     "taban_puan": 70,
+     "yas_ust": null,
+     "dogum_alt": null,
+     "cinsiyet": null,
+     "ehliyet": null,
+     "boy_min": null,
+     "ozel_kontenjan": null,
+     "diger": [],
+     "iller": null,
+     "kaynak": "metin",
+     "sartlar_okundu": false
+    }
+   ],
+   "ozel_kontenjan_ipucu": null,
+   "kaynaklar": [
+    "Kariyer Kapısı"
    ]
   },
   {
@@ -8729,7 +9104,8 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-da6377c956",
@@ -8753,6 +9129,19 @@
     {
      "tur": "kariyer_kapisi",
      "url": "https://isealimkariyerkapisi.cbiko.gov.tr"
+    },
+    {
+     "tur": "kariyer_kapisi",
+     "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=0c36199b-a675-4ed5-b418-7df9decea6fa",
+     "not": "Kariyer Kapısı ilan sayfası"
+    },
+    {
+     "tur": "kariyer_kapisi",
+     "url": "https://kariyerkapisi.gov.tr/isealim"
+    },
+    {
+     "tur": "edevlet",
+     "url": "https://www.turkiye.gov.tr/tarim-ve-orman-kariyer-kapisi-kamu-ise-alim"
     }
    ],
    "pozisyon_bazli": false,
@@ -8776,7 +9165,14 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null,
+   "kaynaklar": [
+    "Resmî Gazete",
+    "Kariyer Kapısı"
+   ],
+   "kk_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=0c36199b-a675-4ed5-b418-7df9decea6fa",
+   "son_basvuru_saat": "17:00"
   },
   {
    "id": "rg-d69f5dcb90",
@@ -8808,6 +9204,15 @@
     {
      "tur": "kariyer_kapisi",
      "url": "https://kariyerkapisi.gov.tr/isealim"
+    },
+    {
+     "tur": "kariyer_kapisi",
+     "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=6e7b7a06-3751-4f66-9b99-23fc9c452aa6",
+     "not": "Kariyer Kapısı ilan sayfası"
+    },
+    {
+     "tur": "edevlet",
+     "url": "https://www.turkiye.gov.tr/saglik-kariyer-kapisi-kamu-ise-alim"
     }
    ],
    "pozisyon_bazli": false,
@@ -8831,7 +9236,14 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null,
+   "kaynaklar": [
+    "Resmî Gazete",
+    "Kariyer Kapısı"
+   ],
+   "kk_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=6e7b7a06-3751-4f66-9b99-23fc9c452aa6",
+   "son_basvuru_saat": "23:59"
   },
   {
    "id": "rg-e90ff441f7",
@@ -8982,7 +9394,8 @@
      "kaynak": "tablo",
      "sartlar_okundu": true
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-c6b86f2756",
@@ -9026,7 +9439,8 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-05565953bb",
@@ -9061,8 +9475,7 @@
      ],
      "bolumler": [
       "Halkla İlişkiler",
-      "Halkla İlişkiler ve Organizasyon Hizmetleri",
-      "Kimya Teknolojisi alanlarının herhangi birinden"
+      "Halkla İlişkiler ve Organizasyon Hizmetleri"
      ],
      "herhangi_bolum": false,
      "puan_turu": [
@@ -9076,16 +9489,18 @@
       "B"
      ],
      "boy_min": {
-      "erkek": 167,
-      "kadin": 160
+      "kadin": 160,
+      "erkek": 167
      },
      "ozel_kontenjan": null,
      "diger": [],
      "iller": null,
      "kaynak": "tablo",
-     "sartlar_okundu": true
+     "sartlar_okundu": true,
+     "bolumler_tam": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-7e8cbc0daf",
@@ -9144,7 +9559,8 @@
      "kaynak": "tablo",
      "sartlar_okundu": true
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-70ad0daca5",
@@ -9168,6 +9584,19 @@
     {
      "tur": "kariyer_kapisi",
      "url": "https://kariyerkapisi.gov.tr"
+    },
+    {
+     "tur": "kariyer_kapisi",
+     "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=7022fcd3-a485-44ee-ab68-bb56896925a1",
+     "not": "Kariyer Kapısı ilan sayfası"
+    },
+    {
+     "tur": "kariyer_kapisi",
+     "url": "https://kariyerkapisi.gov.tr/Ups/Evraklar/ankaraka-tablo4-031226.pdf"
+    },
+    {
+     "tur": "edevlet",
+     "url": "https://www.turkiye.gov.tr/ankara-kalkinma-ajansi-kariyer-kapisi-kamu-ise-alim"
     }
    ],
    "pozisyon_bazli": false,
@@ -9193,7 +9622,14 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null,
+   "kaynaklar": [
+    "Resmî Gazete",
+    "Kariyer Kapısı"
+   ],
+   "kk_url": "https://kariyerkapisi.gov.tr/IlanDetay?i=7022fcd3-a485-44ee-ab68-bb56896925a1",
+   "son_basvuru_saat": "23:59"
   },
   {
    "id": "rg-b3c7aadec1",
@@ -9235,7 +9671,6 @@
       "lisans"
      ],
      "bolumler": [
-      "Lisans düzeyinde eğitim veren fakültelerin",
       "İşletme",
       "İstatistik",
       "İktisat"
@@ -9256,9 +9691,11 @@
      "diger": [],
      "iller": null,
      "kaynak": "tablo",
-     "sartlar_okundu": true
+     "sartlar_okundu": true,
+     "bolumler_tam": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-03cd2cca1f",
@@ -9304,7 +9741,8 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-354f74186e",
@@ -9346,7 +9784,8 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-8cbec16a1f",
@@ -9395,7 +9834,8 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-21bf2a24b3",
@@ -9437,7 +9877,8 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-0ecaae3c7c",
@@ -9489,53 +9930,8 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
-  },
-  {
-   "id": "rg-d3f23532f4-1",
-   "kaynak": "Resmî Gazete",
-   "kurum": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı Yapı İşleri Genel Müdürlüğünden",
-   "baslik": "İstanbul ilinde faaliyet gösteren 708 no.lu laboratuvar izin belgesine sahip Momentum",
-   "il": null,
-   "ilce": null,
-   "yayin_tarihi": "2026-11-20",
-   "son_basvuru": null,
-   "durum": "uygun_degil",
-   "nedenler": [],
-   "ozet": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı Yapı İşleri Genel Müdürlüğünden: İstanbul ilinde faaliyet gösteren 708 no.lu laboratuvar izin belgesine sahip Momentum Laboratuvar Hiz. Tic. Ltd. Şti.’nin laboratuvar izin belgesinin 4708 sayılı Yapı Denetimi Hakkında Kanunun 8’inci maddesinin onuncu fıkrasının (e) bendinin (2) no.lu alt bendi uyarınca iptal edilerek faaliyetine son verilmesi, sözleşmesinin feshedilmesi ve Yapı Malzemeleri ve Zemin Laboratuvarları Uygulama Yönetmeliğinin 15’inci maddesinin birinci fıkrasındaki esaslar da göz önünde bulundurularak teminatının irat kaydedilmesi, 4",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261120-4-11.pdf",
-   "sayfa": [
-    1,
-    1
    ],
-   "iller": [],
-   "il_durumu": "yok",
-   "kapsam": "genel",
-   "kurum_turu": "bakanlik",
-   "kadro_turu": null,
-   "basvuru_yolu": null,
-   "pozisyon_bazli": false,
-   "pozisyonlar": [
-    {
-     "ad": null,
-     "adet": null,
-     "ogrenim": null,
-     "bolumler": null,
-     "herhangi_bolum": null,
-     "puan_turu": null,
-     "taban_puan": null,
-     "yas_ust": null,
-     "dogum_alt": null,
-     "cinsiyet": null,
-     "ehliyet": null,
-     "boy_min": null,
-     "ozel_kontenjan": null,
-     "diger": [],
-     "iller": null,
-     "kaynak": "metin",
-     "sartlar_okundu": false
-    }
-   ]
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-3dc6c7e6c2",
@@ -9577,7 +9973,8 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-359719ee5a-1",
@@ -9633,7 +10030,8 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   },
   {
    "id": "rg-359719ee5a-2",
@@ -9689,7 +10087,8 @@
      "kaynak": "metin",
      "sartlar_okundu": false
     }
-   ]
+   ],
+   "ozel_kontenjan_ipucu": null
   }
  ]
 }

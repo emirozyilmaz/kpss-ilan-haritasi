@@ -52,7 +52,7 @@ esit("turNorm string",E.turNorm("KPSSP3"),"P3");
 esit("ehliyet profil yok + poz ehliyet var -> uymaz",kont(poz({ehliyet:["B"]}),prof({ehliyet:"yok"}),"ehliyet"),"uymaz");
 esit("ehliyet profil yok + şart yok(okundu) -> uyar",kont(poz({ehliyet:null}),prof({ehliyet:"yok"}),"ehliyet"),"uyar");
 esit("ehliyet B uyar",kont(poz({ehliyet:["B"]}),prof({ehliyet:"B"}),"ehliyet"),"uyar");
-esit("ehliyet C ≠ B",kont(poz({ehliyet:["B"]}),prof({ehliyet:"C"}),"ehliyet"),"uymaz");
+esit("ehliyet C, ilan B -> bilinmiyor (sınıf denkliği kodlanmaz)",kont(poz({ehliyet:["B"]}),prof({ehliyet:"C"}),"ehliyet"),"bilinmiyor");
 // 5) özel kontenjan
 esit("özel: profil boş -> uymaz",kont(poz({ozel_kontenjan:"engelli"}),prof({ogrenim:"onlisans"}),"ozel"),"uymaz");
 esit("özel: profil yok -> uymaz",kont(poz({ozel_kontenjan:"engelli"}),prof({ozel:"yok"}),"ozel"),"uymaz");
@@ -99,7 +99,34 @@ var snippet=/if\(profilBosMu\(profil\)\)\{i\._s=null;i\._bp=0;\}/.test(html);
 esit("sonuclariHesapla boş profilde eşleştirmez",snippet,true);
 // boş profil sartKontrol'ü yine de çağrılırsa: ozel yüzünden uymaz çıkmasın diye UI atlıyor; yine de profil alanları boşken
 // yalnız kısıt alanları (boy/ozel) üretir, öğrenim/bölüm/puan/yaş/cinsiyet/ehliyet üretmez:
-esit("boş profil anahtarları",Object.keys(E.sartKontrol(poz({}),E.PROFIL0,BUGUN)).sort(),["ozel"]);
+esit("boş profil anahtarları (özel dahil hiçbiri)",Object.keys(E.sartKontrol(poz({}),E.PROFIL0,BUGUN)).sort(),[]);
+esit("boş profil + ozel_kontenjan dolu poz -> uymaz yok",E.sartKontrol(poz({ozel_kontenjan:"engelli"}),E.PROFIL0,BUGUN).ozel,undefined);
+esit("boş profil + ipucu -> özel yok",E.sartKontrol(poz({}),E.PROFIL0,BUGUN,{ozel_kontenjan_ipucu:"eski hükümlü/TMY"}).ozel,undefined);
+esit("boş profil pozSonuc uygun",E.pozSonuc(poz({ozel_kontenjan:"engelli"}),E.PROFIL0,BUGUN),"uygun");
+esit("profil dolu ama özel boş + özel kontenjanlı poz -> uymaz (kalır)",kont(poz({ozel_kontenjan:"engelli"}),prof({ogrenim:"onlisans"}),"ozel"),"uymaz");
+// ehliyet
+esit("ehliyet yok profil, poz ister -> uymaz",kont(poz({ehliyet:["B"]}),prof({ehliyet:"yok"}),"ehliyet"),"uymaz");
+esit("ehliyet sınıfı listede -> uyar",kont(poz({ehliyet:["B","C"]}),prof({ehliyet:"B"}),"ehliyet"),"uyar");
+esit("ehliyet D, ilan B -> bilinmiyor",kont(poz({ehliyet:["B"]}),prof({ehliyet:"D"}),"ehliyet"),"bilinmiyor");
+esit("ehliyet poz null okundu -> uyar",kont(poz({}),prof({ehliyet:"D"}),"ehliyet"),"uyar");
+esit("ehliyet poz null okunmadı -> bilinmiyor",kont(poz({sartlar_okundu:false}),prof({ehliyet:"B"}),"ehliyet"),"bilinmiyor");
+// bölüm alt dize
+esit("bölüm eşit (aksan/büyük harf)",kont(poz({bolumler:["BİLGİSAYAR PROGRAMCILIĞI"]}),prof({bolum:"Bilgisayar Programcılığı"}),"bolum"),"uyar");
+esit("bölüm poz genel, profil özel -> uyar",kont(poz({bolumler:["Bilgisayar"]}),prof({bolum:"Bilgisayar Programcılığı"}),"bolum"),"uyar");
+esit("bölüm profil genel -> bilinmiyor",kont(poz({bolumler:["Bilgisayar Mühendisliği"]}),prof({bolum:"Bilgisayar"}),"bolum"),"bilinmiyor");
+esit("bölüm profil genel + başka tam eşleşme -> uyar",kont(poz({bolumler:["Bilgisayar Mühendisliği","Bilgisayar"]}),prof({bolum:"Bilgisayar"}),"bolum"),"uyar");
+esit("bölüm hiç eşleşme okundu -> uymaz",kont(poz({bolumler:["Bilgisayar Mühendisliği"]}),prof({bolum:"Elektrik"}),"bolum"),"uymaz");
+// özel kontenjan ipucu
+var IP={ozel_kontenjan_ipucu:"eski hükümlü/TMY"};
+esit("ipucu + özel null okundu -> bilinmiyor",E.sartKontrol(poz({}),prof({ozel:"hukumlu"}),BUGUN,IP).ozel,"bilinmiyor");
+esit("ipucu + profil özel yok -> bilinmiyor",E.sartKontrol(poz({}),prof({ogrenim:"onlisans"}),BUGUN,IP).ozel,"bilinmiyor");
+esit("ipucu null -> uyar",E.sartKontrol(poz({}),prof({ogrenim:"onlisans"}),BUGUN,{ozel_kontenjan_ipucu:null}).ozel,"uyar");
+esit("ipucu ilan verilmedi -> uyar (geri uyum)",kont(poz({}),prof({ogrenim:"onlisans"}),"ozel"),"uyar");
+esit("pozisyonda ozel_kontenjan varsa ipucu ezmez",E.sartKontrol(poz({ozel_kontenjan:"engelli"}),prof({ozel:"engelli"}),BUGUN,IP).ozel,"uyar");
+esit("ilanSonuc ipucu -> bil",E.ilanSonuc({ozel_kontenjan_ipucu:"engelli",pozisyonlar:[poz({ogrenim:["onlisans"]})]},prof({ogrenim:"onlisans"}),BUGUN).s,"bil");
+esit("pozSonuc ipucu -> bil",E.pozSonuc(poz({}),prof({ogrenim:"onlisans"}),BUGUN,IP),"bil");
+var ndi=E.sonucNedenleri(poz({ogrenim:["onlisans"]}),prof({ogrenim:"onlisans"}),BUGUN,IP);
+esit("neden metni ipucu",ndi.bil,["özel kontenjan (ilanda belirli gruba ayrılmış kadro var)"]);
 // HAZIR_BP anahtar sırası
 esit("HAZIR_BP anahtar sırası = PROFIL0",Object.keys(E.HAZIR_BP),Object.keys(E.PROFIL0));
 esit("PROFIL0 anahtarları",Object.keys(E.PROFIL0),["ogrenim","bolum","puanTuru","puan","dogum","cinsiyet","ehliyet","boy","ozel"]);

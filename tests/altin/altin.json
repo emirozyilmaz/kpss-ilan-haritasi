@@ -1813,7 +1813,7 @@
       "P93"
      ],
      "taban_puan": null,
-     "yas_ust": 36,
+     "yas_ust": 35,
      "dogum_alt": null,
      "cinsiyet": "hepsi",
      "ehliyet": null,
@@ -1846,7 +1846,7 @@
       "EKPSS"
      ],
      "taban_puan": null,
-     "yas_ust": 36,
+     "yas_ust": 35,
      "dogum_alt": null,
      "cinsiyet": "hepsi",
      "ehliyet": null,
@@ -1891,6 +1891,6 @@
     }
    ]
   },
-  "kanit": "s.1: '9 KİŞİLİK DAİMİ İŞÇİ', 'Başvurular Türkiye İş Kurumu Üzerinden', 'Büro Personeli (Memur) (Eski Hükümlü/TMY) 1 Ön Lisans Herhangi bir ön lisans programından mezun olmak. KPSSP93', '36 yaşından gün almamış olmak' (yas_ust=35 olarak yazıldı); s.3: 'Büro Personeli (Memur) (Engelli) 5 Ön Lisans ... EKPSS', 'en az yüzde 40 engelli'; s.4: 'Deniz Trafik Operatörü (Mersin) 3 Lisans ... KPSSP3'; s.2/s.6 (metin katmanı): 'İSTANBUL ilindeki işyerimizde', 'MERSİN ilinde istihdam'; s.7: 'Türkiye İş Kurumu web sayfasından ya da ... Hizmet Merkezlerine şahsen'. Taban puan yok; DTO için yaş şartı yok (s.5-6 yalnız metin katmanından okundu)."
+  "kanit": "s.1: '9 KİŞİLİK DAİMİ İŞÇİ', 'Başvurular Türkiye İş Kurumu Üzerinden', 'Büro Personeli (Memur) (Eski Hükümlü/TMY) 1 Ön Lisans Herhangi bir ön lisans programından mezun olmak. KPSSP93', '36 yaşından gün almamış olmak' (yas_ust=35 olarak yazıldı); s.3: 'Büro Personeli (Memur) (Engelli) 5 Ön Lisans ... EKPSS', 'en az yüzde 40 engelli'; s.4: 'Deniz Trafik Operatörü (Mersin) 3 Lisans ... KPSSP3'; s.2/s.6 (metin katmanı): 'İSTANBUL ilindeki işyerimizde', 'MERSİN ilinde istihdam'; s.7: 'Türkiye İş Kurumu web sayfasından ya da ... Hizmet Merkezlerine şahsen'. Düzeltme (D2 denetimi): '36 yaşından gün almamış' kalıbı sıkı okunur, yas_ust=35 (36. yaş gününden sonra başvurulamaz); önceki 36 değeri kanıt notuyla çelişiyordu. Taban puan yok; DTO için yaş şartı yok (s.5-6 yalnız metin katmanından okundu)."
  }
 ]

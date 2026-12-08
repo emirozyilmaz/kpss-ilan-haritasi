@@ -146,6 +146,21 @@ def _yollari_birlestir(metinden: list[dict] | None, detay: dict, tip: int, guid:
     return yollar or None
 
 
+# KK metni şart tablosunu çoğu zaman içermez; bir eke/listeye/tabloya atıf varsa "uygun değil" kanıtsızdır.
+_EK_ATIF = re.compile(
+    r"\bek\s*[-–]?\s*\d+(?:/\w)?\s*(?:[’']\s*\w+\s+)?(?:liste|tablo|çizelge|cetvel)"   # "Ek-1 listede"
+    r"|(?:liste|tablo|çizelge|cetvel)\w*\s*\(\s*ek\b"                                  # "Tablosu (Ek-1/a)"
+    r"|\bekli\s+(?:liste|tablo|çizelge|cetvel)"
+    r"|\bekte(?:ki)?\s+(?:yer\s+alan\s+)?(?:liste|tablo|çizelge|cetvel|belge)"
+    r"|\bekte\s+yer\s+alan|\bilan(?:ın)?\s+ekinde|\bekinde(?:ki)?\s+(?:liste|tablo|çizelge|cetvel)",
+    re.I)
+EK_NEDENI = "Şartlar ilanın ekindeki tabloda; Kariyer Kapısı metninde yok — ilana bakın"
+
+
+def sartlar_ekte(metin: str) -> bool:
+    return bool(_EK_ATIF.search(metin or ""))
+
+
 _BOS_POZ = {
     "ad": None, "adet": None, "ogrenim": None, "bolumler": None, "herhangi_bolum": None,
     "puan_turu": None, "taban_puan": None, "yas_ust": None, "dogum_alt": None, "cinsiyet": None,
@@ -168,6 +183,9 @@ def kayit_olustur(ogeler: dict, detay: dict) -> tuple[dict | None, str | None]:
     if not s.get("personel"):
         return None, "personel ilanı değil / akademik / iptal (siniflandir)"
     nedenler = list(s["nedenler"])
+    durum = s["durum"]
+    if durum == "uygun_degil" and sartlar_ekte(metin):
+        durum, nedenler = "incelenmeli", [EK_NEDENI]
     if s.get("taranmis"):
         nedenler = ["İlan metni çok kısa ya da boş; ayrıntılar ekteki belgede olabilir, ilan sayfasından kontrol edin"]
     son, saat = _tarih_saat(detay.get("bitTarih") or ogeler.get("bitTarih"))
@@ -185,7 +203,7 @@ def kayit_olustur(ogeler: dict, detay: dict) -> tuple[dict | None, str | None]:
         "yayin_tarihi": yayin,
         "son_basvuru": son,
         "son_basvuru_saat": saat,
-        "durum": s["durum"],
+        "durum": durum,
         "nedenler": nedenler,
         "ozet": resmigazete.ozet(metin),
         "url": ilan_url(guid),

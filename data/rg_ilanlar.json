@@ -261,7 +261,8 @@
     "kaynak": "tablo",
     "sartlar_okundu": true
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-756fe2fd68",
@@ -310,7 +311,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-c6b86f2756",
@@ -354,7 +356,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-013933ae12",
@@ -405,7 +408,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-fe378fec0e",
@@ -452,7 +456,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-da6377c956",
@@ -499,7 +504,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-354f74186e",
@@ -541,7 +547,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-70ad0daca5",
@@ -590,7 +597,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-05565953bb",
@@ -625,8 +633,7 @@
     ],
     "bolumler": [
      "Halkla İlişkiler",
-     "Halkla İlişkiler ve Organizasyon Hizmetleri",
-     "Kimya Teknolojisi alanlarının herhangi birinden"
+     "Halkla İlişkiler ve Organizasyon Hizmetleri"
     ],
     "herhangi_bolum": false,
     "puan_turu": [
@@ -640,16 +647,18 @@
      "B"
     ],
     "boy_min": {
-     "erkek": 167,
-     "kadin": 160
+     "kadin": 160,
+     "erkek": 167
     },
     "ozel_kontenjan": null,
     "diger": [],
     "iller": null,
     "kaynak": "tablo",
-    "sartlar_okundu": true
+    "sartlar_okundu": true,
+    "bolumler_tam": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-1adfeffefb",
@@ -703,7 +712,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-ba338d000b",
@@ -862,7 +872,8 @@
     "diger": [],
     "iller": null,
     "kaynak": "metin",
-    "sartlar_okundu": false
+    "sartlar_okundu": false,
+    "bolumler_tam": false
    },
    {
     "ad": "Teknisyen (Tesisat Teknolojisi ve İklimlendirme)",
@@ -887,7 +898,8 @@
     "diger": [],
     "iller": null,
     "kaynak": "metin",
-    "sartlar_okundu": false
+    "sartlar_okundu": false,
+    "bolumler_tam": false
    },
    {
     "ad": "Teknisyen (Elektrik-Elektronik)",
@@ -959,7 +971,8 @@
     "diger": [],
     "iller": null,
     "kaynak": "metin",
-    "sartlar_okundu": false
+    "sartlar_okundu": false,
+    "bolumler_tam": false
    },
    {
     "ad": "Destek Personeli (Temizlik)",
@@ -1061,7 +1074,8 @@
     "diger": [],
     "iller": null,
     "kaynak": "metin",
-    "sartlar_okundu": false
+    "sartlar_okundu": false,
+    "bolumler_tam": false
    },
    {
     "ad": "Mühendis (Harita)",
@@ -1086,7 +1100,8 @@
     "diger": [],
     "iller": null,
     "kaynak": "metin",
-    "sartlar_okundu": false
+    "sartlar_okundu": false,
+    "bolumler_tam": false
    },
    {
     "ad": "endis (İnşaat)",
@@ -1163,7 +1178,8 @@
     "diger": [],
     "iller": null,
     "kaynak": "metin",
-    "sartlar_okundu": false
+    "sartlar_okundu": false,
+    "bolumler_tam": false
    },
    {
     "ad": "Mühendis (Su Ürünleri)",
@@ -1289,7 +1305,8 @@
     "diger": [],
     "iller": null,
     "kaynak": "metin",
-    "sartlar_okundu": false
+    "sartlar_okundu": false,
+    "bolumler_tam": false
    },
    {
     "ad": "Tekniker (Harita)",
@@ -1317,7 +1334,8 @@
     "diger": [],
     "iller": null,
     "kaynak": "metin",
-    "sartlar_okundu": false
+    "sartlar_okundu": false,
+    "bolumler_tam": false
    },
    {
     "ad": "Veteriner Hekim",
@@ -1344,7 +1362,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-8cbec16a1f",
@@ -1393,7 +1412,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-8a5ce8c32b",
@@ -1443,7 +1463,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-5e7b0b14a4",
@@ -1693,7 +1714,8 @@
     "kaynak": "tablo",
     "sartlar_okundu": true
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-21bf2a24b3",
@@ -1735,7 +1757,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-b3c7aadec1",
@@ -1777,7 +1800,6 @@
      "lisans"
     ],
     "bolumler": [
-     "Lisans düzeyinde eğitim veren fakültelerin",
      "İşletme",
      "İstatistik",
      "İktisat"
@@ -1798,9 +1820,11 @@
     "diger": [],
     "iller": null,
     "kaynak": "tablo",
-    "sartlar_okundu": true
+    "sartlar_okundu": true,
+    "bolumler_tam": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-ef582d33e3",
@@ -1857,7 +1881,8 @@
     "kaynak": "tablo",
     "sartlar_okundu": true
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-03cd2cca1f",
@@ -1903,7 +1928,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-7f97ab4157",
@@ -2064,7 +2090,8 @@
     "kaynak": "tablo",
     "sartlar_okundu": true
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-bd2b89ab72",
@@ -2182,7 +2209,8 @@
     "kaynak": "tablo",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-293cb262f3",
@@ -2302,7 +2330,8 @@
     "kaynak": "tablo",
     "sartlar_okundu": true
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-7c491c7f1f",
@@ -2343,18 +2372,21 @@
     "herhangi_bolum": null,
     "puan_turu": null,
     "taban_puan": null,
-    "yas_ust": 36,
+    "yas_ust": 35,
     "dogum_alt": null,
     "cinsiyet": null,
     "ehliyet": null,
     "boy_min": null,
     "ozel_kontenjan": null,
-    "diger": [],
+    "diger": [
+     "36 yaşından gün almamış: 36. yaş gününden sonra başvurulamaz"
+    ],
     "iller": null,
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-7e574eb20a-1",
@@ -2413,7 +2445,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-7e574eb20a-2",
@@ -2483,7 +2516,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-7e574eb20a-3",
@@ -2687,7 +2721,8 @@
     "diger": [],
     "iller": null,
     "kaynak": "metin",
-    "sartlar_okundu": false
+    "sartlar_okundu": false,
+    "bolumler_tam": false
    },
    {
     "ad": "Tekniker (İnşaat)",
@@ -2713,7 +2748,8 @@
     "diger": [],
     "iller": null,
     "kaynak": "metin",
-    "sartlar_okundu": false
+    "sartlar_okundu": false,
+    "bolumler_tam": false
    },
    {
     "ad": "Tekniker (İklimlendirme)",
@@ -2740,7 +2776,8 @@
     "diger": [],
     "iller": null,
     "kaynak": "metin",
-    "sartlar_okundu": false
+    "sartlar_okundu": false,
+    "bolumler_tam": false
    },
    {
     "ad": "Tekniker (Tesisat)",
@@ -2770,7 +2807,8 @@
     "diger": [],
     "iller": null,
     "kaynak": "metin",
-    "sartlar_okundu": false
+    "sartlar_okundu": false,
+    "bolumler_tam": false
    },
    {
     "ad": "Tekniker (Bilgisayar)",
@@ -2795,9 +2833,11 @@
     "diger": [],
     "iller": null,
     "kaynak": "metin",
-    "sartlar_okundu": false
+    "sartlar_okundu": false,
+    "bolumler_tam": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-7e574eb20a-4",
@@ -2862,7 +2902,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-7e574eb20a-5",
@@ -2927,7 +2968,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-4f979a165f",
@@ -2969,7 +3011,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-e6da6b1707",
@@ -3160,7 +3203,8 @@
     "kaynak": "tablo",
     "sartlar_okundu": true
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-7e8cbc0daf",
@@ -3219,7 +3263,8 @@
     "kaynak": "tablo",
     "sartlar_okundu": true
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-724b73ca58",
@@ -3266,7 +3311,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-d69f5dcb90",
@@ -3321,7 +3367,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-cfb47805d5",
@@ -3374,7 +3421,8 @@
     "kaynak": "tablo",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-a5f0f6e483",
@@ -3425,7 +3473,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-0ecaae3c7c",
@@ -3477,7 +3526,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-af68770a58",
@@ -3512,18 +3562,21 @@
     "herhangi_bolum": null,
     "puan_turu": null,
     "taban_puan": null,
-    "yas_ust": 35,
+    "yas_ust": 34,
     "dogum_alt": null,
     "cinsiyet": null,
     "ehliyet": null,
     "boy_min": null,
     "ozel_kontenjan": null,
-    "diger": [],
+    "diger": [
+     "35 yaşından gün almamış: 35. yaş gününden sonra başvurulamaz"
+    ],
     "iller": null,
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-5de4eff804",
@@ -3569,18 +3622,21 @@
      "P3"
     ],
     "taban_puan": null,
-    "yas_ust": 45,
+    "yas_ust": 44,
     "dogum_alt": null,
     "cinsiyet": null,
     "ehliyet": null,
     "boy_min": null,
     "ozel_kontenjan": null,
-    "diger": [],
+    "diger": [
+     "45 yaşından gün almamış: 45. yaş gününden sonra başvurulamaz"
+    ],
     "iller": null,
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-263fdc396d",
@@ -3622,7 +3678,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-3de14decab",
@@ -3696,7 +3753,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-64dd381e4c",
@@ -3745,7 +3803,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-c4a48bb0d4",
@@ -3794,7 +3853,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-2872a95751",
@@ -3841,7 +3901,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-691c136fc0",
@@ -3874,19 +3935,19 @@
     "ogrenim": [
      "ortaogretim"
     ],
-    "bolumler": [
-     "herhangi birinden"
-    ],
-    "herhangi_bolum": false,
+    "bolumler": null,
+    "herhangi_bolum": true,
     "puan_turu": null,
     "taban_puan": null,
-    "yas_ust": 35,
+    "yas_ust": 34,
     "dogum_alt": null,
     "cinsiyet": null,
     "ehliyet": null,
     "boy_min": null,
-    "ozel_kontenjan": null,
-    "diger": [],
+    "ozel_kontenjan": "eski hükümlü/TMY",
+    "diger": [
+     "35 yaşından gün almamış: 35. yaş gününden sonra başvurulamaz"
+    ],
     "iller": null,
     "kaynak": "tablo",
     "sartlar_okundu": true
@@ -3903,13 +3964,15 @@
     "herhangi_bolum": false,
     "puan_turu": null,
     "taban_puan": null,
-    "yas_ust": 35,
+    "yas_ust": 34,
     "dogum_alt": null,
     "cinsiyet": null,
     "ehliyet": null,
     "boy_min": null,
-    "ozel_kontenjan": null,
-    "diger": [],
+    "ozel_kontenjan": "eski hükümlü/TMY",
+    "diger": [
+     "35 yaşından gün almamış: 35. yaş gününden sonra başvurulamaz"
+    ],
     "iller": null,
     "kaynak": "tablo",
     "sartlar_okundu": true
@@ -3926,13 +3989,15 @@
     "herhangi_bolum": false,
     "puan_turu": null,
     "taban_puan": null,
-    "yas_ust": 35,
+    "yas_ust": 34,
     "dogum_alt": null,
     "cinsiyet": null,
     "ehliyet": null,
     "boy_min": null,
-    "ozel_kontenjan": null,
-    "diger": [],
+    "ozel_kontenjan": "eski hükümlü/TMY",
+    "diger": [
+     "35 yaşından gün almamış: 35. yaş gününden sonra başvurulamaz"
+    ],
     "iller": null,
     "kaynak": "tablo",
     "sartlar_okundu": true
@@ -3949,13 +4014,15 @@
     "herhangi_bolum": false,
     "puan_turu": null,
     "taban_puan": null,
-    "yas_ust": 35,
+    "yas_ust": 34,
     "dogum_alt": null,
     "cinsiyet": null,
     "ehliyet": null,
     "boy_min": null,
-    "ozel_kontenjan": null,
-    "diger": [],
+    "ozel_kontenjan": "eski hükümlü/TMY",
+    "diger": [
+     "35 yaşından gün almamış: 35. yaş gününden sonra başvurulamaz"
+    ],
     "iller": null,
     "kaynak": "tablo",
     "sartlar_okundu": true
@@ -3966,19 +4033,19 @@
     "ogrenim": [
      "ortaogretim"
     ],
-    "bolumler": [
-     "herhangi birinden"
-    ],
-    "herhangi_bolum": false,
+    "bolumler": null,
+    "herhangi_bolum": true,
     "puan_turu": null,
     "taban_puan": null,
-    "yas_ust": 35,
+    "yas_ust": 34,
     "dogum_alt": null,
     "cinsiyet": null,
     "ehliyet": null,
     "boy_min": null,
-    "ozel_kontenjan": null,
-    "diger": [],
+    "ozel_kontenjan": "eski hükümlü/TMY",
+    "diger": [
+     "35 yaşından gün almamış: 35. yaş gününden sonra başvurulamaz"
+    ],
     "iller": null,
     "kaynak": "tablo",
     "sartlar_okundu": true
@@ -3989,19 +4056,19 @@
     "ogrenim": [
      "ortaogretim"
     ],
-    "bolumler": [
-     "herhangi birinden"
-    ],
-    "herhangi_bolum": false,
+    "bolumler": null,
+    "herhangi_bolum": true,
     "puan_turu": null,
     "taban_puan": null,
-    "yas_ust": 35,
+    "yas_ust": 34,
     "dogum_alt": null,
     "cinsiyet": null,
     "ehliyet": null,
     "boy_min": null,
-    "ozel_kontenjan": null,
-    "diger": [],
+    "ozel_kontenjan": "eski hükümlü/TMY",
+    "diger": [
+     "35 yaşından gün almamış: 35. yaş gününden sonra başvurulamaz"
+    ],
     "iller": null,
     "kaynak": "tablo",
     "sartlar_okundu": true
@@ -4012,70 +4079,25 @@
     "ogrenim": [
      "ortaogretim"
     ],
-    "bolumler": [
-     "herhangi birinden"
-    ],
-    "herhangi_bolum": false,
+    "bolumler": null,
+    "herhangi_bolum": true,
     "puan_turu": null,
     "taban_puan": null,
-    "yas_ust": 35,
+    "yas_ust": 34,
     "dogum_alt": null,
     "cinsiyet": null,
     "ehliyet": null,
     "boy_min": null,
-    "ozel_kontenjan": null,
-    "diger": [],
+    "ozel_kontenjan": "eski hükümlü/TMY",
+    "diger": [
+     "35 yaşından gün almamış: 35. yaş gününden sonra başvurulamaz"
+    ],
     "iller": null,
     "kaynak": "tablo",
     "sartlar_okundu": true
    }
-  ]
- },
- {
-  "id": "rg-d3f23532f4-1",
-  "kaynak": "Resmî Gazete",
-  "kurum": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı Yapı İşleri Genel Müdürlüğünden",
-  "baslik": "İstanbul ilinde faaliyet gösteren 708 no.lu laboratuvar izin belgesine sahip Momentum",
-  "il": null,
-  "ilce": null,
-  "yayin_tarihi": "2026-11-20",
-  "son_basvuru": null,
-  "durum": "uygun_degil",
-  "nedenler": [],
-  "ozet": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı Yapı İşleri Genel Müdürlüğünden: İstanbul ilinde faaliyet gösteren 708 no.lu laboratuvar izin belgesine sahip Momentum Laboratuvar Hiz. Tic. Ltd. Şti.’nin laboratuvar izin belgesinin 4708 sayılı Yapı Denetimi Hakkında Kanunun 8’inci maddesinin onuncu fıkrasının (e) bendinin (2) no.lu alt bendi uyarınca iptal edilerek faaliyetine son verilmesi, sözleşmesinin feshedilmesi ve Yapı Malzemeleri ve Zemin Laboratuvarları Uygulama Yönetmeliğinin 15’inci maddesinin birinci fıkrasındaki esaslar da göz önünde bulundurularak teminatının irat kaydedilmesi, 4",
-  "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261120-4-11.pdf",
-  "sayfa": [
-   1,
-   1
   ],
-  "iller": [],
-  "il_durumu": "yok",
-  "kapsam": "genel",
-  "kurum_turu": "bakanlik",
-  "kadro_turu": null,
-  "basvuru_yolu": null,
-  "pozisyon_bazli": false,
-  "pozisyonlar": [
-   {
-    "ad": null,
-    "adet": null,
-    "ogrenim": null,
-    "bolumler": null,
-    "herhangi_bolum": null,
-    "puan_turu": null,
-    "taban_puan": null,
-    "yas_ust": null,
-    "dogum_alt": null,
-    "cinsiyet": null,
-    "ehliyet": null,
-    "boy_min": null,
-    "ozel_kontenjan": null,
-    "diger": [],
-    "iller": null,
-    "kaynak": "metin",
-    "sartlar_okundu": false
-   }
-  ]
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-0fe3ecc48c",
@@ -4141,7 +4163,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-93cab17640-1",
@@ -4200,7 +4223,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-fea72f0766",
@@ -4242,7 +4266,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-1d6676d28d",
@@ -4294,9 +4319,11 @@
     "diger": [],
     "iller": null,
     "kaynak": "metin",
-    "sartlar_okundu": false
+    "sartlar_okundu": false,
+    "bolumler_tam": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-47f86659e6",
@@ -4360,7 +4387,8 @@
     "kaynak": "tablo",
     "sartlar_okundu": true
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-3dc6c7e6c2",
@@ -4402,7 +4430,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-359719ee5a-1",
@@ -4458,7 +4487,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-359719ee5a-2",
@@ -4514,7 +4544,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-6eac57786f",
@@ -4554,18 +4585,21 @@
      "P3"
     ],
     "taban_puan": 60,
-    "yas_ust": 35,
+    "yas_ust": 34,
     "dogum_alt": null,
     "cinsiyet": null,
     "ehliyet": null,
     "boy_min": null,
     "ozel_kontenjan": null,
-    "diger": [],
+    "diger": [
+     "35 yaşından gün almamış: 35. yaş gününden sonra başvurulamaz"
+    ],
     "iller": null,
     "kaynak": "tablo",
     "sartlar_okundu": true
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-3602e6d1d8",
@@ -4611,7 +4645,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-500175a3cd",
@@ -4658,7 +4693,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-27c626954e",
@@ -4697,18 +4733,21 @@
      "P93"
     ],
     "taban_puan": null,
-    "yas_ust": 36,
+    "yas_ust": 35,
     "dogum_alt": null,
     "cinsiyet": null,
     "ehliyet": null,
     "boy_min": null,
     "ozel_kontenjan": null,
-    "diger": [],
+    "diger": [
+     "36 yaşından gün almamış: 36. yaş gününden sonra başvurulamaz"
+    ],
     "iller": null,
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-05f9304594",
@@ -4749,18 +4788,21 @@
      "P3"
     ],
     "taban_puan": 70,
-    "yas_ust": 35,
+    "yas_ust": 34,
     "dogum_alt": null,
     "cinsiyet": "erkek",
     "ehliyet": null,
     "boy_min": null,
     "ozel_kontenjan": null,
-    "diger": [],
+    "diger": [
+     "35 yaşından gün almamış: 35. yaş gününden sonra başvurulamaz"
+    ],
     "iller": null,
     "kaynak": "tablo",
     "sartlar_okundu": true
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-ba4e6cff9a",
@@ -4807,7 +4849,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-204a7631a4",
@@ -4849,7 +4892,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-c4c7a3e62d",
@@ -4897,7 +4941,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-9c05c93ff9",
@@ -4949,7 +4994,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-1d3dc874ad",
@@ -4995,7 +5041,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-62685fed9b",
@@ -5059,7 +5106,8 @@
     "kaynak": "tablo",
     "sartlar_okundu": true
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-b60cb6a87e",
@@ -5093,7 +5141,7 @@
      "lisans"
     ],
     "bolumler": [
-     "Lisans düzeyinde eğitim veren kurumların Egzersiz ve Spor Bilimleri",
+     "Egzersiz ve Spor Bilimleri",
      "Spor Yöneticiliği",
      "Antrenörlük Eğitimi"
     ],
@@ -5109,8 +5157,8 @@
      "C"
     ],
     "boy_min": {
-     "erkek": 167,
-     "kadin": 160
+     "kadin": 160,
+     "erkek": 167
     },
     "ozel_kontenjan": null,
     "diger": [],
@@ -5118,7 +5166,8 @@
     "kaynak": "tablo",
     "sartlar_okundu": true
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-75f1189153",
@@ -5181,7 +5230,8 @@
     "kaynak": "tablo",
     "sartlar_okundu": true
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-e7bb5e4686",
@@ -5233,7 +5283,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-e90ff441f7",
@@ -5384,7 +5435,8 @@
     "kaynak": "tablo",
     "sartlar_okundu": true
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-c86b86d31a",
@@ -5433,8 +5485,8 @@
      "B"
     ],
     "boy_min": {
-     "erkek": 167,
-     "kadin": 160
+     "kadin": 160,
+     "erkek": 167
     },
     "ozel_kontenjan": null,
     "diger": [],
@@ -5442,7 +5494,8 @@
     "kaynak": "tablo",
     "sartlar_okundu": true
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-c18ea086e8",
@@ -5500,7 +5553,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-24afca4ea2",
@@ -5640,7 +5694,8 @@
     "kaynak": "tablo",
     "sartlar_okundu": true
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-8e3b7393ed",
@@ -5690,322 +5745,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
- },
- {
-  "id": "rg-bd473892cb",
-  "kaynak": "Resmî Gazete",
-  "kurum": "Yüksek İhtisas Üniversitesi Rektörlüğünden",
-  "baslik": "Başvuru Tarihi : 06.11.2026",
-  "il": null,
-  "ilce": null,
-  "yayin_tarihi": "2026-11-06",
-  "son_basvuru": "2026-11-23",
-  "durum": "uygun_degil",
-  "nedenler": [],
-  "ozet": "Yüksek İhtisas Üniversitesi Rektörlüğünden: Başvuru Tarihi : 06.11.2026 Son Başvuru Tarihi : 23.11.2026 Üniversitemize 2547 sayılı Yükseköğretim Kanunu ile 7100 sayılı Bazı Kanun Hükmünde Kararnamelerde Değişiklik Yapılması Hakkındaki Kanun, Öğretim Üyeliğine Yükseltilme ve Atanma Yönergesi ile Vakıf Yükseköğretim Kurumları Yönetmeliği'nin ilgili maddeleri uyarınca aşağıda nitelikleri belirtilen kadrolara tam zamanlı ve Öğretim Üyesi Dışındaki Öğretim Elemanları Kadrolarına Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar hakkında Yönetmelik’in ilgili maddeler",
-  "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261106-4-16.pdf",
-  "iller": [],
-  "il_durumu": "yok",
-  "kapsam": "genel",
-  "kurum_turu": "universite",
-  "kadro_turu": null,
-  "basvuru_yolu": [
-   {
-    "tur": "sahsen"
-   },
-   {
-    "tur": "posta"
-   }
   ],
-  "pozisyon_bazli": true,
-  "pozisyonlar": [
-   {
-    "ad": "Prof. Dr.",
-    "adet": 1,
-    "ogrenim": null,
-    "bolumler": null,
-    "herhangi_bolum": null,
-    "puan_turu": null,
-    "taban_puan": null,
-    "yas_ust": null,
-    "dogum_alt": null,
-    "cinsiyet": null,
-    "ehliyet": null,
-    "boy_min": null,
-    "ozel_kontenjan": null,
-    "diger": [],
-    "iller": null,
-    "kaynak": "tablo",
-    "sartlar_okundu": true
-   },
-   {
-    "ad": "Prof. Dr.",
-    "adet": 1,
-    "ogrenim": null,
-    "bolumler": null,
-    "herhangi_bolum": null,
-    "puan_turu": null,
-    "taban_puan": null,
-    "yas_ust": null,
-    "dogum_alt": null,
-    "cinsiyet": null,
-    "ehliyet": null,
-    "boy_min": null,
-    "ozel_kontenjan": null,
-    "diger": [],
-    "iller": null,
-    "kaynak": "tablo",
-    "sartlar_okundu": true
-   },
-   {
-    "ad": "Doç. Dr.",
-    "adet": 1,
-    "ogrenim": null,
-    "bolumler": null,
-    "herhangi_bolum": null,
-    "puan_turu": null,
-    "taban_puan": null,
-    "yas_ust": null,
-    "dogum_alt": null,
-    "cinsiyet": null,
-    "ehliyet": null,
-    "boy_min": null,
-    "ozel_kontenjan": null,
-    "diger": [],
-    "iller": null,
-    "kaynak": "tablo",
-    "sartlar_okundu": true
-   },
-   {
-    "ad": "Doç. Dr.",
-    "adet": 1,
-    "ogrenim": null,
-    "bolumler": null,
-    "herhangi_bolum": null,
-    "puan_turu": null,
-    "taban_puan": null,
-    "yas_ust": null,
-    "dogum_alt": null,
-    "cinsiyet": null,
-    "ehliyet": null,
-    "boy_min": null,
-    "ozel_kontenjan": null,
-    "diger": [],
-    "iller": null,
-    "kaynak": "tablo",
-    "sartlar_okundu": true
-   },
-   {
-    "ad": "Prof. Dr.",
-    "adet": 1,
-    "ogrenim": null,
-    "bolumler": null,
-    "herhangi_bolum": null,
-    "puan_turu": null,
-    "taban_puan": null,
-    "yas_ust": null,
-    "dogum_alt": null,
-    "cinsiyet": null,
-    "ehliyet": null,
-    "boy_min": null,
-    "ozel_kontenjan": null,
-    "diger": [],
-    "iller": null,
-    "kaynak": "tablo",
-    "sartlar_okundu": true
-   },
-   {
-    "ad": "Prof. Dr.",
-    "adet": 1,
-    "ogrenim": null,
-    "bolumler": null,
-    "herhangi_bolum": null,
-    "puan_turu": null,
-    "taban_puan": null,
-    "yas_ust": null,
-    "dogum_alt": null,
-    "cinsiyet": null,
-    "ehliyet": null,
-    "boy_min": null,
-    "ozel_kontenjan": null,
-    "diger": [],
-    "iller": null,
-    "kaynak": "tablo",
-    "sartlar_okundu": true
-   },
-   {
-    "ad": "Prof. Dr.",
-    "adet": 1,
-    "ogrenim": null,
-    "bolumler": null,
-    "herhangi_bolum": null,
-    "puan_turu": null,
-    "taban_puan": null,
-    "yas_ust": null,
-    "dogum_alt": null,
-    "cinsiyet": null,
-    "ehliyet": null,
-    "boy_min": null,
-    "ozel_kontenjan": null,
-    "diger": [],
-    "iller": null,
-    "kaynak": "tablo",
-    "sartlar_okundu": true
-   },
-   {
-    "ad": "Doç. Dr.",
-    "adet": 1,
-    "ogrenim": null,
-    "bolumler": null,
-    "herhangi_bolum": null,
-    "puan_turu": null,
-    "taban_puan": null,
-    "yas_ust": null,
-    "dogum_alt": null,
-    "cinsiyet": null,
-    "ehliyet": null,
-    "boy_min": null,
-    "ozel_kontenjan": null,
-    "diger": [],
-    "iller": null,
-    "kaynak": "tablo",
-    "sartlar_okundu": true
-   },
-   {
-    "ad": "Dr. Öğr. Üyesi",
-    "adet": 1,
-    "ogrenim": null,
-    "bolumler": null,
-    "herhangi_bolum": null,
-    "puan_turu": null,
-    "taban_puan": null,
-    "yas_ust": null,
-    "dogum_alt": null,
-    "cinsiyet": null,
-    "ehliyet": null,
-    "boy_min": null,
-    "ozel_kontenjan": null,
-    "diger": [],
-    "iller": null,
-    "kaynak": "tablo",
-    "sartlar_okundu": true
-   },
-   {
-    "ad": "Dr. Öğr. Üyesi",
-    "adet": 1,
-    "ogrenim": null,
-    "bolumler": null,
-    "herhangi_bolum": null,
-    "puan_turu": null,
-    "taban_puan": null,
-    "yas_ust": null,
-    "dogum_alt": null,
-    "cinsiyet": null,
-    "ehliyet": null,
-    "boy_min": null,
-    "ozel_kontenjan": null,
-    "diger": [],
-    "iller": null,
-    "kaynak": "tablo",
-    "sartlar_okundu": true
-   },
-   {
-    "ad": "Prof.Dr.",
-    "adet": 1,
-    "ogrenim": null,
-    "bolumler": null,
-    "herhangi_bolum": null,
-    "puan_turu": null,
-    "taban_puan": null,
-    "yas_ust": null,
-    "dogum_alt": null,
-    "cinsiyet": null,
-    "ehliyet": null,
-    "boy_min": null,
-    "ozel_kontenjan": null,
-    "diger": [],
-    "iller": null,
-    "kaynak": "tablo",
-    "sartlar_okundu": true
-   },
-   {
-    "ad": "Dr. Öğr. Üyesi",
-    "adet": 1,
-    "ogrenim": null,
-    "bolumler": null,
-    "herhangi_bolum": null,
-    "puan_turu": null,
-    "taban_puan": null,
-    "yas_ust": null,
-    "dogum_alt": null,
-    "cinsiyet": null,
-    "ehliyet": null,
-    "boy_min": null,
-    "ozel_kontenjan": null,
-    "diger": [],
-    "iller": null,
-    "kaynak": "tablo",
-    "sartlar_okundu": true
-   },
-   {
-    "ad": "Doç. Dr.",
-    "adet": 1,
-    "ogrenim": null,
-    "bolumler": null,
-    "herhangi_bolum": null,
-    "puan_turu": null,
-    "taban_puan": null,
-    "yas_ust": null,
-    "dogum_alt": null,
-    "cinsiyet": null,
-    "ehliyet": null,
-    "boy_min": null,
-    "ozel_kontenjan": null,
-    "diger": [],
-    "iller": null,
-    "kaynak": "tablo",
-    "sartlar_okundu": true
-   },
-   {
-    "ad": "Öğr. Gör.",
-    "adet": 1,
-    "ogrenim": null,
-    "bolumler": null,
-    "herhangi_bolum": null,
-    "puan_turu": null,
-    "taban_puan": null,
-    "yas_ust": null,
-    "dogum_alt": null,
-    "cinsiyet": null,
-    "ehliyet": null,
-    "boy_min": null,
-    "ozel_kontenjan": null,
-    "diger": [],
-    "iller": null,
-    "kaynak": "tablo",
-    "sartlar_okundu": true
-   },
-   {
-    "ad": "Arş. Gör.",
-    "adet": 1,
-    "ogrenim": null,
-    "bolumler": null,
-    "herhangi_bolum": null,
-    "puan_turu": null,
-    "taban_puan": null,
-    "yas_ust": null,
-    "dogum_alt": null,
-    "cinsiyet": null,
-    "ehliyet": null,
-    "boy_min": null,
-    "ozel_kontenjan": null,
-    "diger": [],
-    "iller": null,
-    "kaynak": "tablo",
-    "sartlar_okundu": true
-   }
-  ]
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-1a26a23a89",
@@ -6053,7 +5794,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-b01b5b689f",
@@ -6107,7 +5849,8 @@
     "kaynak": "tablo",
     "sartlar_okundu": true
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-f524ad27ba",
@@ -6156,7 +5899,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-e602b0ce89",
@@ -6205,7 +5949,8 @@
     "kaynak": "tablo",
     "sartlar_okundu": true
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-d59cf31376",
@@ -6253,7 +5998,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-5062d7a167",
@@ -6302,7 +6048,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-63ef08d1aa",
@@ -6561,7 +6308,8 @@
     "kaynak": "tablo",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-d6381ee592",
@@ -6601,13 +6349,14 @@
     "cinsiyet": null,
     "ehliyet": null,
     "boy_min": null,
-    "ozel_kontenjan": null,
+    "ozel_kontenjan": "eski hükümlü/TMY",
     "diger": [],
     "iller": null,
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-c01567f7c2",
@@ -6654,7 +6403,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-c555b024c4",
@@ -6702,7 +6452,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-12c71bc152",
@@ -6775,7 +6526,8 @@
     "kaynak": "tablo",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-d1ac5a7e2e",
@@ -6812,7 +6564,7 @@
      "lisans"
     ],
     "bolumler": [
-     "Lisans düzeyinde eğitim veren kurumların kamu yönetimi",
+     "kamu yönetimi",
      "yerel yönetimler",
      "işletme",
      "siyaset bilimi ve kamu yönetimi",
@@ -6831,8 +6583,8 @@
      "B"
     ],
     "boy_min": {
-     "erkek": 167,
-     "kadin": 160
+     "kadin": 160,
+     "erkek": 167
     },
     "ozel_kontenjan": null,
     "diger": [],
@@ -6847,7 +6599,7 @@
      "lisans"
     ],
     "bolumler": [
-     "Lisans düzeyinde eğitim veren kurumların inşaat mühendisliği",
+     "inşaat mühendisliği",
      "çevre mühendisliği",
      "veteriner",
      "gıda mühendisliği"
@@ -6864,8 +6616,8 @@
      "B"
     ],
     "boy_min": {
-     "erkek": 167,
-     "kadin": 160
+     "kadin": 160,
+     "erkek": 167
     },
     "ozel_kontenjan": null,
     "diger": [],
@@ -6900,8 +6652,8 @@
      "B"
     ],
     "boy_min": {
-     "erkek": 167,
-     "kadin": 160
+     "kadin": 160,
+     "erkek": 167
     },
     "ozel_kontenjan": null,
     "diger": [],
@@ -6909,7 +6661,8 @@
     "kaynak": "tablo",
     "sartlar_okundu": true
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-4f5a0f5a3d",
@@ -6998,7 +6751,8 @@
     "kaynak": "tablo",
     "sartlar_okundu": true
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-e6662e8efe",
@@ -7040,7 +6794,7 @@
      "lisans"
     ],
     "bolumler": [
-     "Lisans düzeyinde eğitim veren kurumların maliye",
+     "maliye",
      "işletme",
      "iktisat",
      "muhasebe ve finans yönetimi",
@@ -7070,7 +6824,7 @@
      "lisans"
     ],
     "bolumler": [
-     "Lisans düzeyinde eğitim veren kurumların maliye",
+     "maliye",
      "işletme",
      "iktisat",
      "muhasebe ve finans yönetimi",
@@ -7093,7 +6847,8 @@
     "kaynak": "tablo",
     "sartlar_okundu": true
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-e4a5a239d3",
@@ -7149,8 +6904,8 @@
      "B"
     ],
     "boy_min": {
-     "erkek": 167,
-     "kadin": 160
+     "kadin": 160,
+     "erkek": 167
     },
     "ozel_kontenjan": null,
     "diger": [],
@@ -7158,7 +6913,8 @@
     "kaynak": "tablo",
     "sartlar_okundu": true
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-666943dff3",
@@ -7205,7 +6961,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-e4cc06c9eb",
@@ -7252,7 +7009,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-8c2d7861f0",
@@ -7306,7 +7064,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-64efebfda3",
@@ -7368,7 +7127,8 @@
     "kaynak": "tablo",
     "sartlar_okundu": true
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-099815b14f",
@@ -7415,7 +7175,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-a21ea1efcf",
@@ -7463,7 +7224,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-5521d16ad1",
@@ -7546,7 +7308,8 @@
     "kaynak": "tablo",
     "sartlar_okundu": true
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-9855ddf65c",
@@ -7627,7 +7390,8 @@
     "kaynak": "tablo",
     "sartlar_okundu": true
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-9290081066",
@@ -7677,7 +7441,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-d1266389d2",
@@ -7714,7 +7479,7 @@
      "lisans"
     ],
     "bolumler": [
-     "Lisans düzeyinde eğitim veren kurumların antrenörlük eğitimi",
+     "antrenörlük eğitimi",
      "beden eğitimi ve spor öğretmenliği",
      "spor yöneticiliği",
      "egzersiz ve spor bilimleri",
@@ -7747,7 +7512,7 @@
      "lisans"
     ],
     "bolumler": [
-     "Lisans düzeyinde eğitim veren kurumların antrenörlük eğitimi",
+     "antrenörlük eğitimi",
      "beden eğitimi ve spor öğretmenliği",
      "spor yöneticiliği",
      "egzersiz ve spor bilimleri",
@@ -7780,7 +7545,7 @@
      "lisans"
     ],
     "bolumler": [
-     "Lisans düzeyinde eğitim veren kurumların yerel yönetimler",
+     "yerel yönetimler",
      "kamu yönetimi",
      "siyaset bilimi ve kamu yönetimi"
     ],
@@ -7809,7 +7574,7 @@
      "lisans"
     ],
     "bolumler": [
-     "Lisans düzeyinde eğitim veren kurumların Yerel Yönetimler",
+     "Yerel Yönetimler",
      "Kamu Yönetimi",
      "Siyaset Bilimi ve Kamu Yönetimi"
     ],
@@ -7838,7 +7603,7 @@
      "onlisans"
     ],
     "bolumler": [
-     "Ön lisans düzeyinden eğitim veren kurumların adalet",
+     "adalet",
      "yerel yönetimler",
      "özel güvenlik ve koruma"
     ],
@@ -7867,7 +7632,7 @@
      "onlisans"
     ],
     "bolumler": [
-     "Ön lisans düzeyinden eğitim veren kurumların adalet",
+     "adalet",
      "yerel yönetimler",
      "özel güvenlik ve koruma"
     ],
@@ -7889,7 +7654,8 @@
     "kaynak": "tablo",
     "sartlar_okundu": true
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-7b5d65f2b7",
@@ -7949,7 +7715,8 @@
     "kaynak": "tablo",
     "sartlar_okundu": true
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-580457e05c",
@@ -8502,7 +8269,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-d66bcbbb5c",
@@ -8544,7 +8312,7 @@
      "lisans"
     ],
     "bolumler": [
-     "Lisans düzeyinde eğitim veren kurumların makine mühendisliği"
+     "makine mühendisliği"
     ],
     "herhangi_bolum": false,
     "puan_turu": [
@@ -8564,7 +8332,8 @@
     "kaynak": "tablo",
     "sartlar_okundu": true
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-fe8d5a091d",
@@ -8614,7 +8383,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-6e0bbf246e",
@@ -8663,7 +8433,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-b73beff112",
@@ -8709,7 +8480,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-92c60aef7e",
@@ -8758,7 +8530,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-62abbf0d22",
@@ -8806,7 +8579,8 @@
     "kaynak": "tablo",
     "sartlar_okundu": true
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-6eba7939a4",
@@ -8866,7 +8640,8 @@
     "kaynak": "tablo",
     "sartlar_okundu": true
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-cb049b8b82",
@@ -8923,7 +8698,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-2baa62bb96",
@@ -8970,7 +8746,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-21e9d76f00",
@@ -9019,7 +8796,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-6abaee5868",
@@ -9073,18 +8851,21 @@
     "herhangi_bolum": null,
     "puan_turu": null,
     "taban_puan": null,
-    "yas_ust": 36,
+    "yas_ust": 35,
     "dogum_alt": null,
     "cinsiyet": null,
     "ehliyet": null,
     "boy_min": null,
     "ozel_kontenjan": null,
-    "diger": [],
+    "diger": [
+     "36 yaşından gün almamış: 36. yaş gününden sonra başvurulamaz"
+    ],
     "iller": null,
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": "eski hükümlü/TMY, engelli"
  },
  {
   "id": "rg-fa509ecf3f",
@@ -9119,7 +8900,7 @@
      "lisans"
     ],
     "bolumler": [
-     "Lisans düzeyinde eğitim veren kurumların çevre mühendisliği"
+     "çevre mühendisliği"
     ],
     "herhangi_bolum": false,
     "puan_turu": [
@@ -9139,7 +8920,8 @@
     "kaynak": "tablo",
     "sartlar_okundu": true
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-b2b3520a50",
@@ -9190,7 +8972,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-a36a729595",
@@ -9241,7 +9024,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-6f6e8688ae",
@@ -9294,7 +9078,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-af4db2b7a9-1",
@@ -9344,7 +9129,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-af4db2b7a9-2",
@@ -9400,7 +9186,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-81e303a337",
@@ -9452,7 +9239,8 @@
     "kaynak": "tablo",
     "sartlar_okundu": true
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-398868a6ed",
@@ -9506,7 +9294,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-d1a26213a8",
@@ -9591,7 +9380,8 @@
     "kaynak": "tablo",
     "sartlar_okundu": true
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-ad7f576e38",
@@ -9641,7 +9431,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-f5df5adec7",
@@ -9691,8 +9482,8 @@
      "B"
     ],
     "boy_min": {
-     "erkek": 167,
-     "kadin": 160
+     "kadin": 160,
+     "erkek": 167
     },
     "ozel_kontenjan": null,
     "diger": [],
@@ -9700,7 +9491,8 @@
     "kaynak": "tablo",
     "sartlar_okundu": true
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-caf58b3275",
@@ -9750,7 +9542,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-8a72ec9815",
@@ -9797,7 +9590,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-167177f8d4",
@@ -9847,7 +9641,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-d6605560c2",
@@ -9895,7 +9690,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": "şehit yakını/gazi"
  },
  {
   "id": "rg-614e9b4022",
@@ -9944,7 +9740,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-ad69ec7ab3",
@@ -9991,7 +9788,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-ee3729d439",
@@ -10035,7 +9833,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "rg-f8a639061a",
@@ -10077,6 +9876,7 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  }
 ]

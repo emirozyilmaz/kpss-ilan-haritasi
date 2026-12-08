@@ -54,7 +54,9 @@ jobs:
           restore-keys: raw-
 
       - name: Testler
-        run: python -m pytest tests -q -p no:cacheprovider
+        run: |
+          python -m pytest tests -q -p no:cacheprovider
+          node tests/eslestir_test.js
 
       - name: Resmî Gazete ilanlarını topla (son 60 gün)
         run: |
@@ -62,6 +64,17 @@ jobs:
           # 75 günden eski gün klasörlerini önbellekten at (klasör adı YYYYMMDD; mtime geri yüklemede bozulur)
           sinir=$(date -d '75 days ago' +%Y%m%d)
           for d in data/raw/rg/*/; do n=$(basename "$d"); [[ "$n" =~ ^[0-9]{8}$ && "$n" < "$sinir" ]] && rm -rf "$d"; done || true
+
+      # Kariyer Kapısı: başarısız olursa (403/WAF/ağ) RG yayını engellenmez. Betik yarım veri yazmaz;
+      # Başarısızsa bu çalıştırmada KK verisi tamamen atlanır (depodaki eski data/kk_ilanlar.json bayat olabilir: silinir).
+      # Ayrıntı önbelleği data/raw/kk (aşağıdaki cache'e dahil).
+      - name: Kariyer Kapısı ilanlarını topla (başarısız olabilir)
+        continue-on-error: true
+        run: |
+          if ! python -I -X utf8 toplayici/kariyerkapisi.py; then
+            echo "::warning::Kariyer Kapısı atlandı; yalnız Resmî Gazete yayımlanıyor"
+            rm -f data/kk_ilanlar.json
+          fi
 
       - name: PDF önbelleğini kaydet (günün ilk çalıştırması)
         if: steps.onbellek.outputs.cache-hit != 'true'

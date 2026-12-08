@@ -136,13 +136,13 @@ def taban_puanlari(metin: str) -> list[int]:
 
 
 def _yas_degerleri(metin: str) -> tuple[set[int], bool]:
-    """(değerler, okunamayan yaş kısıtı var mı). 'N yaşını doldurmamış' -> N-1, 'N yaşından gün almamış' -> N (yas_ust = en büyük tamamlanmış yaş, dahil; docs/sema-v2.md)."""
+    """(değerler, okunamayan yaş kısıtı var mı). 'N yaşını doldurmamış' -> N-1, 'N yaşından gün almamış' -> N-1 (sıkı okuma: N. yaş gününden sonra başvurulamaz; yas_ust = en büyük tamamlanmış yaş, dahil; docs/sema-v2.md)."""
     n = normalize(metin or "")
     deg: set[int] = set()
     for m in re.finditer(r"(\d{2})\s*(?:\([^)]{0,25}\)\s*)?yaşını\s+doldurmamış", n):
         deg.add(int(m.group(1)) - 1)
     for m in re.finditer(r"(\d{2})\s*(?:\([^)]{0,25}\)\s*)?yaşından\s+gün\s+almamış", n):
-        deg.add(int(m.group(1)))  # doğum gününde hâlâ N yaşında: en büyük tamamlanmış yaş N
+        deg.add(int(m.group(1)) - 1)  # sıkı okuma: yanlış 'uyar' vermemek için N-1
     for m in re.finditer(r"(\d{2})\s*(?:\([^)]{0,25}\)\s*)?yaşından\s+büyük\s+olma", n):
         deg.add(int(m.group(1)))
     for m in re.finditer(r"(\d{2})\s*(?:\([^)]{0,25}\)\s*)?yaşını\s+geçmemiş", n):
@@ -153,6 +153,19 @@ def _yas_degerleri(metin: str) -> tuple[set[int], bool]:
         belirsiz = bool(re.search(r"\d{2}\s*(?:\([^)]{0,25}\)\s*)?yaş(?!ını doldurmuş|ını bitirmiş|ını tamamlamış|ında)", n)) \
             or bool(re.search(r"azami yaş|yaş sınır|yaş şart", n))
     return deg, belirsiz
+
+
+_GUN_ALMAMIS = r"(\d{2})\s*(?:\([^)]{0,25}\)\s*)?yaşından\s+gün\s+almamış"
+
+
+def _yas_notu(metin: str, yas: int | None) -> str | None:
+    """'N yaşından gün almamış' kalıbından gelen yaş için pozisyon `diger` notu (≤60 karakter)."""
+    if yas is None:
+        return None
+    for m in re.finditer(_GUN_ALMAMIS, normalize(metin or "")):
+        if int(m.group(1)) - 1 == yas:
+            return f"{m.group(1)} yaşından gün almamış: {m.group(1)}. yaş gününden sonra başvurulamaz"[:60]
+    return None
 
 
 def _dogum_alt(metin: str) -> set[str]:
@@ -213,6 +226,59 @@ def _ozel_kontenjan(ad: str | None) -> str | None:
     return None
 
 
+# ilan düzeyi özel kontenjan (eski hükümlü/TMY, engelli, şehit yakını/gazi)
+# a) başlık/ilk paragraf ilanın tamamını bir gruba ayırıyorsa -> tüm pozisyonlara `ozel_kontenjan`
+_OZEL_BASLIK = (
+    ("eski hükümlü/TMY", re.compile(
+        r"eski\s+hükümlü[^.]{0,220}?(?:yaralananların\s+işçi\s+olarak\s+alınmasında|işçi\s+alım|personel\s+alım|alım\s+ilan)", re.I)),
+    ("engelli", re.compile(r"engelli\s+(?:işçi|personel|memur|kadro|sözleşmeli)[^.]{0,40}?(?:alım|alınacak)|engelli\s+kontenjan|\bekpss\b", re.I)),
+    ("şehit yakını/gazi", re.compile(r"(?:şehit|gazi)\s+(?:yakın|eş|çocuk|ve\s+gazi)\w*[^.]{0,60}?(?:alım|alınacak|kontenjan)", re.I)),
+)
+# b) metinde gruba ayrılmış kontenjan/şart var ama pozisyona bağlanamıyor -> `ozel_kontenjan_ipucu`
+_OZEL_IPUCU = (
+    ("eski hükümlü/TMY", re.compile(
+        r"eski\s+hükümlü\s+belge|hükümlü\s*/\s*tmy|terör\s+olaylarının\s+sebep\s+ve\s+tesiri\s+sonucu\s+malul\s+sayılmayacak"
+        r"|eski\s+hükümlü[^.]{0,200}?yaralananların\s+işçi\s+olarak\s+alınmasında[^.]{0,200}?(?:kapsamında|alınacak)", re.I)),
+    ("engelli", re.compile(
+        r"(?:yüzde|%)\s*\d{2}\s*(?:ve\s+(?:üzeri|üstü)\s+)?engelli\s+(?:sağlık\s+kurulu\s+)?raporu"
+        r"|engelli\s+(?:kadro|kontenjan|işçi\s+alım|personel\s+alım)\w*(?![^.]{0,40}(?:bulunmamakta|yoktur))|\(engelli\)|\bekpss\b", re.I)),
+    ("şehit yakını/gazi", re.compile(
+        r"şehit\s+(?:ve|veya)\s+(?:vazife|gazi)|(?:şehit|gazi)\s+(?:yakın|eş|çocuk)\w*\s+(?:kontenjan|kadro)|(?:şehit|gazi)\s+(?:yakın|eş|çocuk)\w*\s+için", re.I)),
+)
+
+
+def ilan_ozel_grup(metin: str) -> str | None:
+    """Başlık/ilk paragraf (ilk ~800 karakter) ilanı tek bir gruba ayırıyorsa o grup, yoksa None."""
+    n = normalize(_bosluk(metin or ""))[:800]
+    # tablo başlığı başladıktan sonraki (satır içi) ifadeler ilanı bölmez: yalnız ondan önceki başlık/giriş bölümüne bak
+    kes = re.search(r"talep\s+edilen|öğrenim|mezun|kpss\s+puan|ünvan\s|unvan\s|nitelikler", n)
+    if kes:
+        n = n[: kes.start()]
+    bulunan = [ad for ad, d in _OZEL_BASLIK if d.search(n)]
+    return bulunan[0] if len(bulunan) == 1 else None
+
+
+def ozel_kontenjan_ipucu(metin: str) -> str | None:
+    """Metinde gruba ayrılmış kontenjan ifadesi var mı: 'eski hükümlü/TMY', 'engelli', ... (virgülle). Standart
+    cümleler ('engelli adaylar sınav salonu', 'engelli bulunmamak', 657/48) tetiklemez."""
+    n = normalize(_bosluk(metin or ""))
+    bulunan = [ad for ad, d in _OZEL_IPUCU if d.search(n)]
+    return ", ".join(bulunan) or None
+
+
+def _ozel_uygula(pozlar: list[dict], metin: str) -> str | None:
+    """a) ilan tek gruba ayrılmışsa adı olmayan pozisyonlara yaz; b) hâlâ grupsuz pozisyon varsa ipucu döndür."""
+    grup = ilan_ozel_grup(metin)
+    if grup:
+        for p in pozlar:
+            if not p.get("ozel_kontenjan"):
+                p["ozel_kontenjan"] = grup
+        return None
+    if all(p.get("ozel_kontenjan") for p in pozlar):
+        return None
+    return ozel_kontenjan_ipucu(metin)
+
+
 # ------------------------------------------------------------------ bölüm
 _ASIRI = re.compile(r"kpss|puan|başvuru|sürücü|tarih|\d{3,}")
 _BAS_TEMIZ = re.compile(
@@ -220,36 +286,57 @@ _BAS_TEMIZ = re.compile(
     r"yükseköğretim kurumlarının|yükseköğretim kurumlarında|kurumlarının)\s+)", re.I)
 
 
+_KIRPIK = re.compile(r"\bvb\b|\bvs\b|v\.s|gibi|…|\.\.\.|\bve\s+benzeri|\bbenzeri", re.I)
+_COP = re.compile(r"herhangi|mezun|eğitim\s+ver|\bolmak\b|sahip|\bkpss\b|başvur|\bkurum", re.I)
+_HERHANGI_KURUM = re.compile(
+    r"^(?:[a-zçğıöşüâîû\-]+\s+){0,3}(?:kurumlarının|programlarının|okullarının)\s+herhangi\s+birinden\s+mezun")
+_EGITIM_VEREN = re.compile(r"^.{0,60}?eğitim\s+veren\s+(?:kurumların(?:ın)?|okulların(?:ın)?)\s+", re.I)
+
+
 def bolum_coz(maddeler: list[str]) -> tuple[list[str] | None, bool | None]:
     """(bolumler, herhangi_bolum). 'mezun' geçen ilk maddeden. Emin değilse (None, None)."""
+    b, h, _ = bolum_coz_tam(maddeler)
+    return b, h
+
+
+def bolum_coz_tam(maddeler: list[str]) -> tuple[list[str] | None, bool | None, bool]:
+    """(bolumler, herhangi_bolum, liste_tam). liste_tam=False: öğe atıldı ya da liste kırpık ('vb.', 'gibi', '…')."""
     for md in maddeler:
         md = _madde_bas_temizle(md)
         n = normalize(md)
         if "mezun" not in n or "öğrenci" in n:
             continue
-        if re.search(r"herhangi\s+bir\s+(?:ön\s?lisans\s+|önlisans\s+|lisans\s+|yüksek\s?lisans\s+)?(?:program|bölüm|alan|fakülte)", n):
-            return None, True
+        if re.search(r"herhangi\s+bir\s+(?:ön\s?lisans\s+|önlisans\s+|lisans\s+|yüksek\s?lisans\s+)?(?:program|bölüm|alan|fakülte)", n) \
+                or _HERHANGI_KURUM.search(n):
+            return None, True, True
         m = re.search(r"\b(?:ön\s?lisans|önlisans|yüksek\s?lisans|lisans)\s+program|\bprogram(?:ı|ları|larının|lardan|ından|ın)\b", n)
         if m:
             seg = md[: m.start()].strip()
         else:
             m2 = re.search(r"kurumlarının\s+(.+?)\s+(?:alanından|mezun)", n)
             if not m2:
-                return None, None
+                return None, None, True
             seg = md[m2.start(1): m2.end(1)]
         seg = _BAS_TEMIZ.sub("", seg) if _BAS_TEMIZ.match(seg) else seg
         if not seg or len(seg) > 600 or _ASIRI.search(normalize(seg)):
-            return None, None
+            return None, None, True
+        tam = not _KIRPIK.search(seg)
         ogeler = []
         for o in _ayir(seg):
             o = re.sub(r"\s+(?:ön\s?lisans|önlisans|lisans)$", "", o, flags=re.I).strip(" ,.;")
             o = re.sub(r"(Dalları)ndan$", r"\1", o)
-            if o and 1 <= len(o.split()) <= 9 and o not in ogeler:
+            o = _EGITIM_VEREN.sub("", o).strip(" ,.;")  # 'Lisans düzeyinde eğitim veren kurumların kamu yönetimi' -> 'kamu yönetimi'
+            if not o:
+                continue
+            if _KIRPIK.search(o) or _COP.search(o) or not 1 <= len(o.split()) <= 9 or len(o) > 90:
+                tam = False  # cümle parçası/çöp/kırpık: listeye alma, liste eksik sayılır
+                continue
+            if o not in ogeler:
                 ogeler.append(o)
         if ogeler:
-            return ogeler, False
-        return None, None
-    return None, None
+            return ogeler, False, tam
+        return None, None, True
+    return None, None, True
 
 
 # ------------------------------------------------------------------ genel metin bağlamı
@@ -288,13 +375,17 @@ class _Genel:
 
 
 # ------------------------------------------------------------------ pozisyon kurma
-def _poz(ad, adet, ogrenim, bolumler, herhangi, puan, taban, yas, dogum, cins, ehliyet, boy, ozel, okundu, kaynak):
-    return {
+def _poz(ad, adet, ogrenim, bolumler, herhangi, puan, taban, yas, dogum, cins, ehliyet, boy, ozel, okundu, kaynak,
+         bolumler_tam=True):
+    poz = {
         "ad": ad, "adet": adet, "ogrenim": ogrenim, "bolumler": bolumler, "herhangi_bolum": herhangi,
         "puan_turu": puan, "taban_puan": taban, "yas_ust": yas, "dogum_alt": dogum, "cinsiyet": cins,
         "ehliyet": ehliyet, "boy_min": boy, "ozel_kontenjan": ozel, "diger": [], "iller": None,
         "kaynak": kaynak, "sartlar_okundu": okundu,
     }
+    if bolumler and bolumler_tam is False:
+        poz["bolumler_tam"] = False  # arayüz: bölüm 'listede yok' ise uymaz değil bilinmiyor
+    return poz
 
 
 def _boy_dict(boy: set[tuple[str, int]], cins: str | None) -> dict | None:
@@ -313,7 +404,7 @@ def _poz_kur(ad, adet, nitelik_maddeler, ogrenim_hucre, puan_hucre, taban_hucre,
     nitelik = " ".join(nitelik_maddeler)
     tum = nitelik + " " + ek_nitelik
     ogrenim = ogrenim_coz(ogrenim_hucre) if ogrenim_hucre else None
-    bolumler, herhangi = bolum_coz(nitelik_maddeler)
+    bolumler, herhangi, bol_tam = bolum_coz_tam(nitelik_maddeler)
     if ogrenim is None:
         for md in nitelik_maddeler:
             if "mezun" in normalize(md) and "öğrenci" not in normalize(md):
@@ -356,7 +447,11 @@ def _poz_kur(ad, adet, nitelik_maddeler, ogrenim_hucre, puan_hucre, taban_hucre,
             okundu = False
         if boy is None and (len(genel.boy) > 1 or genel.boy_belirsiz):
             okundu = False
-    return _poz(ad, adet, ogrenim, bolumler, herhangi, puan or None, taban, yas, dogum, cins, eh, boy, ozel, okundu, kaynak)
+    poz = _poz(ad, adet, ogrenim, bolumler, herhangi, puan or None, taban, yas, dogum, cins, eh, boy, ozel, okundu, kaynak, bol_tam)
+    yas_not = _yas_notu(tum if y else genel.metin, yas)
+    if yas_not:
+        poz["diger"].append(yas_not)
+    return poz
 
 
 # ------------------------------------------------------------------ tablolar
@@ -539,6 +634,8 @@ def _ocr_bolum_suz(pozlar: list[dict], metin: str) -> None:
             kelimeler = re.findall(r"[a-zçğıöşüâîû]{4,}", normalize(b))
             if kelimeler and all(k in {"alanı", "dalları", "dallar", "alanı"} or len(re.findall(rf"(?<![a-zçğıöşü]){re.escape(k)}(?![a-zçğıöşü])", n)) >= 2 for k in kelimeler):
                 iyi.append(b)
+        if iyi and len(iyi) < len(p["bolumler"]):
+            p["bolumler_tam"] = False
         p["bolumler"] = iyi or None
         if not iyi:
             p["herhangi_bolum"] = None
@@ -636,14 +733,19 @@ def _ilan_geneli(metin: str, genel: _Genel, taranmis: bool) -> dict:
                 and re.search(r"mezun\s+olmak|mezun\s+olup", normalize(c))]
     farkli = {normalize(re.sub(r"\s+", " ", _madde_bas_temizle(c))) for c in maddeler}
     ogrenim = bolumler = herhangi = None
+    bol_tam = True
     # metin katmanı çok sütunlu tablolarda karışık sırada olabilir: ilanın tamamında TEK 'mezun' geçmeli
     if len(farkli) == 1 and len(re.findall(r"mezun", normalize(metin))) == 1:
         ogrenim = ogrenim_coz(maddeler[0])
-        bolumler, herhangi = bolum_coz([maddeler[0]])
+        bolumler, herhangi, bol_tam = bolum_coz_tam([maddeler[0]])
     cins = None
     boy = _boy_dict(genel.boy, None) if len(genel.boy) <= 2 and len({k for k, _ in genel.boy}) == len(genel.boy) else None
-    return _poz(None, None, ogrenim, bolumler, herhangi, genel.puan_icin(ogrenim) if (ogrenim or len(set(genel.puan)) == 1) else None,
-                genel.taban_tek(), genel.yas_ust(), genel.dogum_alt(), cins, None, boy, None, False, "metin")
+    poz = _poz(None, None, ogrenim, bolumler, herhangi, genel.puan_icin(ogrenim) if (ogrenim or len(set(genel.puan)) == 1) else None,
+               genel.taban_tek(), genel.yas_ust(), genel.dogum_alt(), cins, None, boy, None, False, "metin", bol_tam)
+    yas_not = _yas_notu(genel.metin, poz["yas_ust"])
+    if yas_not:
+        poz["diger"].append(yas_not)
+    return poz
 
 
 def _toplam_tutarli(pozlar: list[dict], metin: str) -> bool:
@@ -674,12 +776,14 @@ def cikar(pdf_yolu: Path, sayfa_idx: list[int], metin: str, ocr_sayfalari: dict[
     pozisyon_bazli = bool(pozlar)
     if not pozlar:
         pozlar = [_ilan_geneli(metin, genel, taranmis)]
+    ipucu = _ozel_uygula(pozlar, metin)
     return {
         "kurum_turu": _kurum_turu(kurum),
         "kadro_turu": _kadro_turu(metin),
         "basvuru_yolu": basvuru_yolu_coz(metin),
         "pozisyon_bazli": pozisyon_bazli,
         "pozisyonlar": pozlar,
+        "ozel_kontenjan_ipucu": ipucu,
     }
 
 
@@ -688,10 +792,13 @@ def cikar_metin(metin: str, kurum: str) -> dict:
     Sonuç biçimi `cikar` ile aynıdır; pozisyon_bazli her zaman False."""
     metin = metin or ""
     genel = _Genel(metin)
+    pozlar = [_ilan_geneli(metin, genel, False)]
+    ipucu = _ozel_uygula(pozlar, metin)
     return {
         "kurum_turu": _kurum_turu(kurum),
         "kadro_turu": _kadro_turu(metin),
         "basvuru_yolu": basvuru_yolu_coz(metin),
         "pozisyon_bazli": False,
-        "pozisyonlar": [_ilan_geneli(metin, genel, False)],
+        "pozisyonlar": pozlar,
+        "ozel_kontenjan_ipucu": ipucu,
     }

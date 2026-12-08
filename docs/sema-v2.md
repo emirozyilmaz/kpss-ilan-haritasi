@@ -32,7 +32,8 @@ Yeni alanlar eklenir; **`null` = ilandan okunamadı (bilinmiyor)**, boş liste =
 | `cinsiyet` | `"kadin" \| "erkek" \| "hepsi" \| null` | |
 | `ehliyet` | [str] \| null | ["B"], ["D","E"]… |
 | `boy_min` | `{"erkek": int?, "kadin": int?}` \| null | cm |
-| `ozel_kontenjan` | str \| null | "engelli", "eski hükümlü/TMY", "şehit yakını"… (yalnız bu gruba açık). |
+| `ozel_kontenjan` | str \| null | "engelli", "eski hükümlü/TMY", "şehit yakını/gazi"… (yalnız bu gruba açık). Pozisyon adından ya da ilan başlığı/ilk paragrafı ilanın tamamını gruba ayırıyorsa tüm pozisyonlara yazılır. |
+| `bolumler_tam` | bool, isteğe bağlı | Yalnız `false` yazılır: liste kırpık ("vb.", "gibi", "…") ya da cümle parçası/OCR çöpü öğeler atıldı; yoksa alan yok. |
 | `diger` | [str] | Kısa şart notları (askerlik, sertifika, deneyim…), en çok ~6, her biri ≤ 60 karakter. |
 | `iller` | [{il, adet}] \| null | Pozisyonun görev yerleri (tablodan); yoksa ilanın `iller`'i geçerli. |
 | `kaynak` | `"tablo" \| "metin" \| "elle"` | |
@@ -41,11 +42,12 @@ Yeni alanlar eklenir; **`null` = ilandan okunamadı (bilinmiyor)**, boş liste =
 - **`sartlar_okundu`** (pozisyon, bool): pozisyonun şart metni/satırı okunabildi (metinli PDF ya da güvenilir OCR).
   `true` iken **kısıt alanları** (`yas_ust`, `dogum_alt`, `ehliyet`, `boy_min`, `ozel_kontenjan`) `null` ise = "ilanda bu şart yok" (kısıt uygulanmaz).
   `false` iken `null` = okunamadı (bilinmiyor). **Gerekli alanlar** (`ogrenim`, `bolumler`/`herhangi_bolum`, `puan_turu`) için `null` her zaman bilinmiyor.
+- **`ozel_kontenjan_ipucu`** (ilan düzeyi, `str | null`; `cikar`/`cikar_metin` çıktısında, kayıtta da taşınır): metinde gruba ayrılmış kontenjan/şart ifadesi var ("eski hükümlü/TMY", "engelli", "şehit yakını/gazi"; birden çoksa virgülle) ama pozisyona bağlanamadı (örn. tablo okunamadı, ilan karışık). Arayüz: ipucu doluyken `ozel_kontenjan` boş pozisyon için özel kontenjan şartı *bilinmiyor* sayılır (profilde özel durum yoksa "uyar" denmez). Standart cümleler ("engelli adaylar sınav salonu", "engelli bulunmamak", 657/48) tetiklemez.
 - `bolumler_tam` (pozisyon, bool, isteğe bağlı): `false` = bölüm listesi kısaltılmış/eksik. Eşleştirmede bölüm listede yoksa yalnız `sartlar_okundu === true` ve `bolumler_tam !== false` iken *uymaz*; aksi halde *bilinmiyor* (eksik/OCR listesi yanlış "uymaz" üretmesin).
 - Boy: profilde boy girilmediyse kontrol yapılmaz (diğer profil alanları gibi). Özel kontenjan: profilde özel durum yoksa `ozel_kontenjan` dolu pozisyon *uymaz*.
 - `cinsiyet`: ilan susuyorsa `"hepsi"`.
 - `puan_turu`: **liste** (`["P94","P93"]`); değerler `P3, P93, P94, P10…, EKPSS`; KPSSP3 → P3.
-- `yas_ust` = başvurabilecek **en büyük tamamlanmış yaş (dahil)**: "N yaşını doldurmamış" → N-1; "N yaşından gün almamış" → N; "N yaşından büyük olmamak" / "N yaşını geçmemiş" → N.
+- `yas_ust` = başvurabilecek **en büyük tamamlanmış yaş (dahil)**: "N yaşını doldurmamış" → N-1; "N yaşından gün almamış" → **N-1** (sıkı okuma: N. yaş gününden sonra başvurulamaz; pozisyon `diger`'ine bu not düşülür); "N yaşından büyük olmamak" / "N yaşını geçmemiş" → N.
 - `iller` içinde "MERKEZ" satırı → `{"il": <kurumun merkez ili, genelde Ankara>, "merkez": true}`.
 - Birime göre değişen şart (ör. bazı illerde D+SRC) → `diger` notu; ana alan en geniş/ortak şartı tutar.
 - Pozisyon kimliği: `ad` tekrarlayabilir; sıra (tablodaki satır sırası) korunur.

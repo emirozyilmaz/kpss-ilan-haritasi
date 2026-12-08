@@ -178,6 +178,14 @@ def yakin(metin: str, a: re.Pattern, b: re.Pattern, mesafe: int = 400) -> bool:
     bler = [m.start() for m in b.finditer(metin)]
     return any(abs(m.start() - x) <= mesafe for m in a.finditer(metin) for x in bler)
 AKADEMIK = re.compile(r"[öÖ]ĞRET[İI]M\s+(?:[üÜ]YES[İI]|ELEMANI|G[öÖ]REVL[İI]S[İI])|ARA[ŞS]TIRMA\s+G[öÖ]REVL|öğretim\s+(?:üyesi|elemanı)", re.I)
+# Akademik unvan pozisyon adı ('Prof. Dr.', 'Doç. Dr.', 'Dr. Öğr. Üyesi', 'Öğretim Görevlisi', 'Araştırma Görevlisi')
+AKADEMIK_UNVAN = re.compile(
+    r"^\s*(?:prof(?:es[öo]r)?\b|do[çc](?:ent|\.)|dr\.?\s*[öo][ğg]r|doktor\s+[öo][ğg]retim|[öo][ğg]r(?:etim|\.)\s*(?:g[öo]rev|[üu]ye|eleman)|ara[şs]t[ıi]rma\s+g[öo]rev)", re.I)
+# Alım değil, belge/izin iptali duyurusu: 'izin/yetki belgesi ... iptal' ve alım/istihdam/sınav ifadesi yok
+BELGE_IPTAL = re.compile(r"(?:izin|yetki|faaliyet|ruhsat)\s+belge\w*[\s\S]{0,400}?\b[İIi]ptal", re.I | re.S)
+ALIM_IFADE = re.compile(
+    r"al[ıi]m\s+ilan|personel\s+al[ıi]m|memur\s+al[ıi]m|i[şs]çi\s+al[ıi]m|al[ıi]nacak|istihdam\s+edil|s[ıi]nav|kpss|"
+    r"ba[şs]vuru|ilk\s+defa\s+atan|s[öo]zle[şs]meli\s+personel|kadro", re.I)
 P93 = re.compile(r"P\s*93|KPSSP\s*93", re.I)
 def _tarihler(parca: str) -> list[dt.date]:
     sonuc = []
@@ -242,6 +250,12 @@ def siniflandir(kurum: str, metin: str, goruntu_orani: float = 0.0) -> dict:
     nedenler = []
     # Akademik kadrolar (öğretim üyesi/elemanı, araştırma görevlisi) lisans üstü ister: ele
     if AKADEMIK.search(baslik(metin)) or AKADEMIK.search(metin[:400]):
+        return {"personel": False}
+    # Başlık/ilk satırlarda akademik kadro yoksa da ilk ~1500 karakterde birden çok kez geçiyorsa akademik ilan
+    if len(AKADEMIK.findall(metin[:1500])) >= 2:
+        return {"personel": False}
+    # Laboratuvar/yapı denetim izin belgesi iptali gibi alım olmayan duyurular ('Tekniker' unvanı geçse de)
+    if BELGE_IPTAL.search(metin) and not ALIM_IFADE.search(metin):
         return {"personel": False}
     # İptal ilanları alım değildir
     if IPTAL.search(baslik(metin)) or re.search(r"ilan[ıi]\s+iptal\s+edilmi", metin[:800], re.I):
@@ -408,10 +422,14 @@ def _kayit(k: dict, yol: Path, sayfalar: list[str], b0: int, b1: int, parca: int
     kayit["kapsam"] = "genel"
     try:
         kayit.update(sartlar.cikar(yol, sidx, metin, ocr_sayfa, k["kurum"]))
+        # Tüm pozisyon adları akademik unvansa (Prof./Doç./Dr. Öğr. Üyesi/Öğretim-Araştırma Görevlisi) akademik ilandır: ele
+        adlar = [p.get("ad") for p in kayit["pozisyonlar"] if p.get("ad")]
+        if adlar and all(AKADEMIK_UNVAN.search(a) for a in adlar):
+            return None
     except Exception as e:  # noqa: BLE001
         print(f"  ! şartlar çıkarılamadı ({yol.name}): {e}", file=sys.stderr)
         kayit.update({
-            "kurum_turu": None, "kadro_turu": None, "basvuru_yolu": None, "pozisyon_bazli": False,
+            "kurum_turu": None, "kadro_turu": None, "basvuru_yolu": None, "pozisyon_bazli": False, "ozel_kontenjan_ipucu": None,
             "pozisyonlar": [{
                 "ad": None, "adet": None, "ogrenim": None, "bolumler": None, "herhangi_bolum": None,
                 "puan_turu": None, "taban_puan": None, "yas_ust": None, "dogum_alt": None, "cinsiyet": None,

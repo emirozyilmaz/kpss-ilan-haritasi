@@ -337,7 +337,7 @@ function profilBosMu(p){
 }
 // Üç değerli: "uyar" | "uymaz" | "bilinmiyor" | null (profilde alan boş: kontrol yapılmaz)
 // Kısıt alanlarında (yas_ust, dogum_alt, ehliyet, boy_min, ozel_kontenjan) null: sartlar_okundu===true ise "şart yok", değilse bilinmiyor.
-function sartKontrol(poz,p,bugun){
+function sartKontrol(poz,p,bugun,ilan){
   var r={}, okundu=poz.sartlar_okundu===true;
   var yok=okundu?"uyar":"bilinmiyor";
   // öğrenim
@@ -350,9 +350,19 @@ function sartKontrol(poz,p,bugun){
     var pb=anahtar(p.bolum);
     if(poz.herhangi_bolum===true) r.bolum="uyar";
     else if(!Array.isArray(poz.bolumler)||!poz.bolumler.length) r.bolum="bilinmiyor";
-    else if(poz.bolumler.some(function(b){var k=anahtar(b);return k&&pb&&(k.indexOf(pb)>=0||pb.indexOf(k)>=0);})) r.bolum="uyar";
-    // Liste güvenilir okunmadıysa (OCR / sartlar_okundu değil) ya da eksik olduğu biliniyorsa: listede yok ≠ uymaz
-    else r.bolum=(okundu&&poz.bolumler_tam!==false)?"uymaz":"bilinmiyor";
+    else {
+      // Eşitlik ya da pozisyondaki ad profildekinin içinde (pozisyon daha genel) -> uyar.
+      // Yalnız profil pozisyondakinin içinde (profil daha genel, ör. "Bilgisayar" / "Bilgisayar Mühendisliği") -> bilinmiyor.
+      var tam=false, genel=false;
+      poz.bolumler.forEach(function(b){
+        var k=anahtar(b); if(!k||!pb) return;
+        if(k===pb||pb.indexOf(k)>=0) tam=true; else if(k.indexOf(pb)>=0) genel=true;
+      });
+      // Hiç eşleşme yok: liste güvenilir okunmadıysa (OCR / sartlar_okundu değil) ya da eksik olduğu biliniyorsa listede yok ≠ uymaz
+      if(tam) r.bolum="uyar";
+      else if(genel) r.bolum="bilinmiyor";
+      else r.bolum=(okundu&&poz.bolumler_tam!==false)?"uymaz":"bilinmiyor";
+    }
   }
   // puan türü + puan
   if(p.puanTuru){
@@ -380,7 +390,9 @@ function sartKontrol(poz,p,bugun){
   // ehliyet
   if(p.ehliyet){
     if(!Array.isArray(poz.ehliyet)||!poz.ehliyet.length) r.ehliyet=yok;
-    else r.ehliyet=(p.ehliyet!=="yok"&&poz.ehliyet.indexOf(p.ehliyet)>=0)?"uyar":"uymaz";
+    else if(p.ehliyet==="yok") r.ehliyet="uymaz";
+    else if(poz.ehliyet.indexOf(p.ehliyet)>=0) r.ehliyet="uyar";
+    else r.ehliyet="bilinmiyor"; // sınıf denkliği (ör. D ⊇ B) ilana göre değişebilir: kodlanmaz
   }
   // boy
   var bm=poz.boy_min, boy=(p.boy===""||p.boy==null)?NaN:Number(p.boy);
@@ -396,26 +408,32 @@ function sartKontrol(poz,p,bugun){
     }
   } else r.boy=yok;
   // özel kontenjan: profil boş/"yok" = hiçbir gruba dahil değil
-  if(poz.ozel_kontenjan){
+  // Boş profilde özel kural uygulanmaz (yanlış "uymaz" çıkmasın).
+  var ipucu=!!(ilan&&ilan.ozel_kontenjan_ipucu);
+  if(profilBosMu(p)){ /* kontrol yok */ }
+  else if(poz.ozel_kontenjan){
     if(!p.ozel||p.ozel==="yok") r.ozel="uymaz";
     else {
       var g=ozelGruplar(poz.ozel_kontenjan);
       r.ozel=!g.length?"bilinmiyor":(g.indexOf(p.ozel)>=0?"uyar":"uymaz");
     }
-  } else r.ozel=yok;
+  } else if(ipucu) r.ozel="bilinmiyor"; // ilanda gruba ayrılmış kadro var ama hangi pozisyon olduğu bilinmiyor
+  else r.ozel=yok;
   return r;
 }
 var SART_AD={ogrenim:"öğrenim düzeyi",bolum:"bölüm",puan:"puan türü/puan",yas:"yaş sınırı",cinsiyet:"cinsiyet",ehliyet:"ehliyet",boy:"boy şartı",ozel:"özel kontenjan (yalnız belirli gruba açık)"};
 // Kullanıcıya gösterilecek: hangi şart uymadı / okunamadı
-function sonucNedenleri(poz,p,bugun){
-  var r=sartKontrol(poz,p,bugun), uymaz=[], bil=[];
+function sonucNedenleri(poz,p,bugun,ilan){
+  var r=sartKontrol(poz,p,bugun,ilan), uymaz=[], bil=[];
+  var ozelIpucu=!!(ilan&&ilan.ozel_kontenjan_ipucu&&!poz.ozel_kontenjan);
   Object.keys(r).forEach(function(k){
-    if(r[k]==="uymaz") uymaz.push(SART_AD[k]||k); else if(r[k]==="bilinmiyor") bil.push(SART_AD[k]||k);
+    var ad=(k==="ozel"&&ozelIpucu)?"özel kontenjan (ilanda belirli gruba ayrılmış kadro var)":(SART_AD[k]||k);
+    if(r[k]==="uymaz") uymaz.push(ad); else if(r[k]==="bilinmiyor") bil.push(ad);
   });
   return {uymaz:uymaz,bil:bil};
 }
-function pozSonuc(poz,p,bugun){
-  var r=sartKontrol(poz,p,bugun), uymaz=false, bil=false;
+function pozSonuc(poz,p,bugun,ilan){
+  var r=sartKontrol(poz,p,bugun,ilan), uymaz=false, bil=false;
   Object.keys(r).forEach(function(k){if(r[k]==="uymaz")uymaz=true;else if(r[k]==="bilinmiyor")bil=true;});
   return uymaz?"uymaz":(bil?"bil":"uygun");
 }
@@ -424,7 +442,7 @@ var SIRA={uygun:0,bil:1,uymaz:2};
 function ilanSonuc(i,p,bugun){
   var P=i.pozisyonlar||[], en=null, bp=0;
   P.forEach(function(poz,ix){
-    var s=pozSonuc(poz,p,bugun);
+    var s=pozSonuc(poz,p,bugun,i);
     if(en===null||SIRA[s]<SIRA[en]){en=s;bp=ix;}
   });
   return {s:en||"bil",bp:bp};
@@ -662,7 +680,7 @@ function pozCipleri(p){
   if(turListe(p.puan_turu).length) ekle(turNorm(p.puan_turu)+(p.taban_puan!=null?" ≥ "+p.taban_puan:""));
   else bil.push("puan türü");
   if(p.dogum_alt) ekle((/-01-01$/.test(p.dogum_alt)?p.dogum_alt.slice(0,4)+" ve sonrası doğumlu":trTarih(p.dogum_alt)+" ve sonrası doğumlu"));
-  else if(p.yas_ust!=null) ekle("En çok "+p.yas_ust+" yaşında");
+  else if(p.yas_ust!=null) ekle("En çok "+p.yas_ust+" yaşında (yaş sınırının tam günü için ilana bakın)");
   if(p.cinsiyet==="kadin") ekle("Yalnız kadın",true);
   else if(p.cinsiyet==="erkek") ekle("Yalnız erkek",true);
   if(Array.isArray(p.ehliyet)&&p.ehliyet.length) ekle("Ehliyet "+p.ehliyet.join("/"));
@@ -684,7 +702,8 @@ function cipHtml(c){
 }
 function basvuruHtml(i,url){
   var h='<div class="islem">';
-  if(url) h+='<a class="btn birincil" href="'+esc(url)+'" target="_blank" rel="noopener">Resmî ilanı aç</a>';
+  var kkYalniz=i.kaynak==="Kariyer Kapısı"&&!(Array.isArray(i.kaynaklar)&&i.kaynaklar.indexOf("Resmî Gazete")>=0);
+  if(url) h+='<a class="btn birincil" href="'+esc(url)+'" target="_blank" rel="noopener">'+(kkYalniz?"Kariyer Kapısı ilanını aç":"Resmî ilanı aç")+'</a>';
   var b=i.basvuru_yolu, bilgi="";
   if(v2&&Array.isArray(b)&&b.length){
     b.forEach(function(x){
@@ -703,7 +722,7 @@ function basvuruHtml(i,url){
 function pozSatirHtml(p,i,ix,aktif){
   var h='<li><span class="pad">'+esc(p.ad||"Pozisyon")+'</span>'+(p.adet!=null?" · "+esc(p.adet)+" kişi":"");
   if(aktif){var s=pozSonuc(p,profil,istGun(new Date()));h+=' <span class="rozet sr-et-'+s+'">'+SR_ET[s]+'</span>';
-    if(s!=="uygun"){var nd=sonucNedenleri(p,profil,istGun(new Date()));
+    if(s!=="uygun"){var nd=sonucNedenleri(p,profil,istGun(new Date()),i);
       var nt=[];if(nd.uymaz.length) nt.push("Uymayan: "+nd.uymaz.join(", "));if(nd.bil.length) nt.push("Okunamadı: "+nd.bil.join(", "));
       if(nt.length) h+='<div class="oz">'+esc(nt.join(" · "))+'</div>';}}
   var pi=Array.isArray(p.iller)&&p.iller.length?'<div class="oz">Görev yeri: '+esc(p.iller.map(function(x){return x.il+(x.adet?" ("+x.adet+")":"");}).join(", "))+'</div>':"";
@@ -719,8 +738,9 @@ function kartHtml(i,aday){
   if(s) h+='<span class="rozet sr-et-'+s+'">'+(v2?SR_ET[s]:SR_ET_V1[s])+'</span>';
   h+='<span class="rozet kt-'+i._kt+'">'+esc(KT[i._kt])+'</span>';
   h+='<span class="rozet '+gs.c+'">'+esc(gs.t)+'</span>';
-  if(i.son_basvuru) h+='<span class="tarih">'+esc(trTarih(i.son_basvuru))+'</span>';
+  if(i.son_basvuru) h+='<span class="tarih">'+esc(trTarih(i.son_basvuru))+(i.son_basvuru_saat?" "+esc(i.son_basvuru_saat):"")+'</span>';
   h+='</div>';
+  if(Array.isArray(i.uyarilar)&&i.uyarilar.length) h+='<p class="genel-uyari" role="note">⚠ '+i.uyarilar.map(esc).join(" · ")+'</p>';
   var bas=i.baslik||"İlan";
   if(!v2){
     var iller=Array.isArray(i.iller)?i.iller:[];
@@ -744,7 +764,7 @@ function kartHtml(i,aday){
     }
   }
   if(v2&&s&&i.pozisyonlar&&i.pozisyonlar[i._bp||0]&&s!=="uygun"){
-    var nd=sonucNedenleri(i.pozisyonlar[i._bp||0],profil,istGun(new Date()));
+    var nd=sonucNedenleri(i.pozisyonlar[i._bp||0],profil,istGun(new Date()),i);
     var nl2=[];
     if(nd.uymaz.length) nl2.push("Uymayan şart: "+nd.uymaz.join(", "));
     if(nd.bil.length) nl2.push("Okunamadı / değerlendirilemedi: "+nd.bil.join(", "));

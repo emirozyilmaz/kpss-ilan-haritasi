@@ -3,24 +3,205 @@ from __future__ import annotations
 
 import datetime as dt
 import json
+import re
 from pathlib import Path
 
 KOK = Path(__file__).resolve().parent.parent
-KAYNAKLAR = [KOK / "data" / "rg_ilanlar.json", KOK / "data" / "osym_kadrolar.json"]
+KAYNAKLAR = [KOK / "data" / "rg_ilanlar.json", KOK / "data" / "osym_kadrolar.json", KOK / "data" / "kk_ilanlar.json"]
 HEDEF = KOK / "web" / "veri" / "ilanlar.json"
 
 
+# ------------------------------------------------------------------ Resmî Gazete <-> Kariyer Kapısı tekilleştirme
+KESIN = {"uygun", "olasi", "uygun_degil"}
+ESIK = 0.5      # başlık Jaccard alt sınırı
+FARK = 0.2      # en iyi ile ikinci aday arasındaki en az puan farkı
+_GENEL = set("""ve ile ilan ilani ilanı alim alimi alım alımı giris giriş sinavi sınavı sinav sınav sozlesmeli sözleşmeli
+personel personeli uzman uzmanı duyuru ocak şubat mart nisan mayıs haziran temmuz ağustos eylül ekim kasım aralık duyuru duyurusu adet tarihli ilk defa atanmak uzere üzere yili yılı b ünden unden den dan nden ndan""".split())
+_TR = str.maketrans({"I": "ı", "İ": "i", "Â": "a", "Î": "i", "Û": "u", "â": "a", "î": "i", "û": "u"})
+
+
+def _kucuk(s: str) -> str:
+    return (s or "").translate(_TR).lower().replace("i̇", "i")
+
+
+def _sozcukler(s: str) -> list[str]:
+    return re.findall(r"[a-zçğıöşü0-9]+", _kucuk(s))
+
+
+def _ayrilma(t: str) -> str:
+    """Son sözcükteki ayrılma eki: başkanlığından -> başkanlığı, kurulundan -> kurulu."""
+    return re.sub(r"(?:ndan|nden|dan|den|tan|ten)$", "", t) if len(t) > 6 else t
+
+
+def kurum_sozcukleri(kurum: str, rg: bool = False) -> list[str]:
+    s = re.sub(r"\([^)]*\)", " ", kurum or "")
+    t = _sozcukler(s)
+    if rg and t:
+        t[-1] = _ayrilma(t[-1])
+    if "belediye" in t and "ili" in t[:3]:       # "Bolu İli Mudurnu Belediye Başkanlığı" -> "mudurnu belediye başkanlığı"
+        t = t[t.index("ili") + 1:]
+    return t
+
+
+def _dizi_icinde(a: list[str], b: list[str]) -> int | None:
+    """a, b içinde ardışık alt dizi olarak geçiyorsa başlangıç indeksi."""
+    if not a or len(a) > len(b):
+        return None
+    for i in range(len(b) - len(a) + 1):
+        if b[i:i + len(a)] == a:
+            return i
+    return None
+
+
+def kurum_eslesir(kk: dict, rg: dict) -> bool:
+    a, b = kurum_sozcukleri(kk.get("kurum")), kurum_sozcukleri(rg.get("kurum"), rg=True)
+    i = _dizi_icinde(a, b)
+    if i is not None:
+        ek = b[i + len(a):] if i == 0 else []      # RG'de KK adından sonra alt birim varsa KK birimi onu taşımalı
+        ek = [x for x in ek if x not in ("ve", "ile")]
+        if ek:
+            birim = set(kurum_sozcukleri(kk.get("birim"))) | set(_sozcukler(kk.get("baslik")))
+            return sum(x in birim for x in ek) >= max(1, len(ek) * 0.6)
+        return True
+    return _dizi_icinde(b, a) is not None
+
+
+def baslik_sozcukleri(i: dict, rg: bool) -> set[str]:
+    b = i.get("baslik") or ""
+    if not rg and " - " in b:
+        b = b.split(" - ", 1)[1]
+    kurum = set(kurum_sozcukleri(i.get("kurum"), rg=rg)) | set(kurum_sozcukleri(i.get("birim")))
+    return {t for t in _sozcukler(b) if t not in _GENEL and t not in kurum and not t.isdigit() and len(t) > 1}
+
+
+def baslik_benzerlik(kk: dict, rg: dict) -> float:
+    x, y = baslik_sozcukleri(kk, False), baslik_sozcukleri(rg, True)
+    if not x and not y:
+        return 1.0      # ikisi de yalnız genel sözcük ("sözleşmeli personel alım ilanı"): ayrımı grup boyutu yapar
+    if not x or not y:
+        return 0.0
+    return len(x & y) / len(x | y)
+
+
+def _ogrenimler(i: dict) -> set | None:
+    s = set()
+    for p in i.get("pozisyonlar") or []:
+        s |= set(p.get("ogrenim") or [])
+    return s or None
+
+
+def _celiski(rg: dict, kk: dict) -> list[str]:
+    nedenler = []
+    if rg.get("durum") in KESIN and kk.get("durum") in KESIN and rg["durum"] != kk["durum"]:
+        nedenler.append(f"durum): Resmî Gazete {rg['durum']}, Kariyer Kapısı {kk['durum']}")
+    a, b = _ogrenimler(rg), _ogrenimler(kk)
+    if a and b and a != b:
+        nedenler.append(f"öğrenim): Resmî Gazete {', '.join(sorted(a))}, Kariyer Kapısı {', '.join(sorted(b))}")
+    return nedenler
+
+
+def _kayit_birlestir(rg: dict, kk: dict, log) -> dict:
+    s = dict(rg)
+    s["kaynaklar"] = ["Resmî Gazete", "Kariyer Kapısı"]
+    s["kk_url"] = kk.get("url")
+    if kk.get("son_basvuru_saat"):
+        s["son_basvuru_saat"] = kk["son_basvuru_saat"]
+    yollar = [dict(y) for y in (s.get("basvuru_yolu") or [])]
+    ekle = [{"tur": "kariyer_kapisi", "url": kk.get("url"), "not": "Kariyer Kapısı ilan sayfası"}]
+    ekle += [dict(y) for y in (kk.get("basvuru_yolu") or [])]
+    for y in ekle:
+        if not any(m.get("tur") == y.get("tur") and m.get("url") == y.get("url") for m in yollar):
+            yollar.append(y)
+    s["basvuru_yolu"] = yollar or None
+    s["uyarilar"] = list(s.get("uyarilar") or [])
+    for n in _celiski(rg, kk):
+        alan, _, ayrinti = n.partition("): ")
+        u = f"Kaynaklar çelişiyor ({alan.replace('durum', 'durum').strip()}): {ayrinti} — ilana bakın"
+        u = u.replace("Kaynaklar çelişiyor (durum", "Kaynaklar çelişiyor (durum").replace("(öğrenim", "(öğrenim")
+        s["uyarilar"].append(u)
+        log(f"ÇELİŞKİ: {rg['id']} ↔ {kk['id']} ({rg.get('kurum')}): {alan} — {ayrinti}")
+    if not s["uyarilar"]:
+        del s["uyarilar"]
+    return s
+
+
+def kk_birlestir(rg_liste: list[dict], kk_liste: list[dict], log=print) -> tuple[list[dict], list[tuple[str, str]]]:
+    """RG kayıtları esas; KK kayıtları eşleşirse RG kaydına eklenir, eşleşmezse tek başına yayımlanır.
+    Döner: (liste, eşleşen (rg_id, kk_id) çiftleri). Belirsizse birleştirilmez, günlüğe yazılır."""
+    adaylar: dict[str, list[dict]] = {}
+    for k in kk_liste:
+        adaylar[k["id"]] = [r for r in rg_liste if k.get("son_basvuru") and r.get("son_basvuru") == k["son_basvuru"]
+                            and kurum_eslesir(k, r)]
+    puan = {(k["id"], r["id"]): baslik_benzerlik(k, r) for k in kk_liste for r in adaylar[k["id"]]}
+    eslesen: dict[str, str] = {}      # kk_id -> rg_id
+    kk_by = {k["id"]: k for k in kk_liste}
+    for k in kk_liste:
+        ad = adaylar[k["id"]]
+        if not ad:
+            continue
+        sirali = sorted(ad, key=lambda r: -puan[(k["id"], r["id"])])
+        en = sirali[0]
+        p1 = puan[(k["id"], en["id"])]
+        p2 = puan[(k["id"], sirali[1]["id"])] if len(sirali) > 1 else -1.0
+        # karşı yönden de tek açık en iyi olmalı (aynı RG'ye iki KK yakın puanlı ise belirsiz)
+        rakip = sorted((puan[(k2["id"], en["id"])] for k2 in kk_liste if (k2["id"], en["id"]) in puan and k2["id"] != k["id"]),
+                       reverse=True)
+        r2 = rakip[0] if rakip else -1.0
+        if p1 >= ESIK and p1 - p2 >= FARK and p1 - r2 >= FARK:
+            eslesen[k["id"]] = en["id"]
+        else:
+            log(f"BELİRSİZ EŞLEŞME: KK {k['id']} '{k.get('baslik')}' ({k.get('son_basvuru')}) — "
+                f"aday RG: {[(r['id'], round(puan[(k['id'], r['id'])], 2)) for r in sirali]}; ayrı bırakıldı")
+    rg_kullanilan = list(eslesen.values())
+    if len(set(rg_kullanilan)) != len(rg_kullanilan):      # güvenlik: bir RG'ye iki KK -> hiçbiri birleşmesin
+        for rid in {x for x in rg_kullanilan if rg_kullanilan.count(x) > 1}:
+            for kid in [kk_ for kk_, r_ in eslesen.items() if r_ == rid]:
+                log(f"BELİRSİZ EŞLEŞME: {rid} birden çok KK kaydına eşleşti; {kid} ayrı bırakıldı")
+                del eslesen[kid]
+    # Eşleşmeyenler arasında aynı kurum + benzer (bilgi taşıyan) başlık + farklı tarih
+    bos_kk = [k for k in kk_liste if k["id"] not in eslesen]
+    bos_rg = [r for r in rg_liste if r["id"] not in eslesen.values()]
+    for k in bos_kk:
+        for r in bos_rg:
+            if k.get("son_basvuru") != r.get("son_basvuru") and kurum_eslesir(k, r):
+                x, y = baslik_sozcukleri(k, False), baslik_sozcukleri(r, True)
+                if x and y and len(x & y) / len(x | y) >= ESIK:
+                    log(f"TARİH ÇELİŞKİSİ: RG {r['id']} ({r.get('son_basvuru')}) ↔ KK {k['id']} ({k.get('son_basvuru')}) "
+                        f"— {k.get('kurum')}: ayrı bırakıldı")
+    kk_idler = {r: k for k, r in eslesen.items()}
+    cikti, ciftler = [], []
+    for r in rg_liste:
+        if r["id"] in kk_idler:
+            k = kk_by[kk_idler[r["id"]]]
+            cikti.append(_kayit_birlestir(r, k, log))
+            ciftler.append((r["id"], k["id"]))
+        else:
+            cikti.append(r)
+    for k in kk_liste:
+        if k["id"] not in eslesen:
+            k = dict(k)
+            k["kaynaklar"] = ["Kariyer Kapısı"]
+            cikti.append(k)
+    return cikti, ciftler
+
+
 def main():
-    ilanlar, gorulen = [], set()
+    ilanlar, gorulen, kk = [], set(), []
     for k in KAYNAKLAR:
         if not k.exists():
             continue
-        for i in json.loads(k.read_text(encoding="utf-8")):
+        try:
+            veri = json.loads(k.read_text(encoding="utf-8"))
+        except (OSError, ValueError) as e:  # bozuk/yarım KK dosyası RG yayınını engellemez
+            print(f"UYARI: {k.name} okunamadı, atlandı: {e}")
+            continue
+        for i in veri:
             if i["id"] not in gorulen:
                 gorulen.add(i["id"])
-                ilanlar.append(i)
+                (kk if k.name == "kk_ilanlar.json" else ilanlar).append(i)
     # Elle doğrulanmış kayıtlar (ör. OCR olmadan görüntüden okunan ilan) otomatik sonucu ezer
     elle = KOK / "data" / "elle_dogrulanan.json"
+    duzeltmeler = []
     if elle.exists():
         duzeltmeler = json.loads(elle.read_text(encoding="utf-8"))
         for d in duzeltmeler:  # eşleşmeyen düzeltme sessizce atlanmasın (sayfa aralığı kayarsa)
@@ -39,6 +220,15 @@ def main():
                 if "iller" in d:  # il: tek il varsa o, yoksa null
                     farkli = {x["il"] for x in d["iller"]}
                     i["il"] = next(iter(farkli)) if len(farkli) == 1 else None
+    # elle düzeltmeler uygulandıktan sonra (RG kaydı esas) KK ile tekilleştir
+    for i in kk:
+        for d in (duzeltmeler if elle.exists() else []):
+            if i.get("url") == d.get("url") and (d.get("sayfa") is None or i.get("sayfa") == d["sayfa"]):
+                i.update({k: v for k, v in d.items() if not k.startswith("_")})
+    ilanlar, ciftler = kk_birlestir(ilanlar, kk)
+    for r, k in ciftler:
+        print(f"BİRLEŞTİ: {r} ↔ {k}")
+    print(f"KK: {len(kk)} kayıt, {len(ciftler)} birleşti, {len(kk) - len(ciftler)} yalnız-KK")
     # "elendi" (eski ad) = BP profili için uygun değil; v2'de yayımlanır
     for i in ilanlar:
         if i.get("durum") == "elendi":

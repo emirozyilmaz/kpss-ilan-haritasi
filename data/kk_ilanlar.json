@@ -50,7 +50,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "kk-6e7b7a063751",
@@ -103,7 +104,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "kk-9e1c1ab00c95",
@@ -156,7 +158,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "kk-23e7a18ed4dc",
@@ -199,18 +202,21 @@
     "herhangi_bolum": null,
     "puan_turu": null,
     "taban_puan": null,
-    "yas_ust": 36,
+    "yas_ust": 35,
     "dogum_alt": null,
     "cinsiyet": null,
     "ehliyet": null,
     "boy_min": null,
     "ozel_kontenjan": null,
-    "diger": [],
+    "diger": [
+     "36 yaşından gün almamış: 36. yaş gününden sonra başvurulamaz"
+    ],
     "iller": null,
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "kk-0c36199ba675",
@@ -263,7 +269,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "kk-6d916fc505d8",
@@ -312,7 +319,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "kk-c77b691fb201",
@@ -368,7 +376,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "kk-7ea1c008810a",
@@ -423,7 +432,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "kk-6a34cb100ac0",
@@ -482,9 +492,11 @@
     "diger": [],
     "iller": null,
     "kaynak": "metin",
-    "sartlar_okundu": false
+    "sartlar_okundu": false,
+    "bolumler_tam": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "kk-5fb0c697781e",
@@ -537,7 +549,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "kk-4799e2360689",
@@ -590,7 +603,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "kk-30316ddfe3f1",
@@ -646,7 +660,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "kk-f175acc78a3a",
@@ -701,7 +716,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "kk-a3e4111c40ee",
@@ -754,7 +770,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "kk-8dbcb0dd73ab",
@@ -807,7 +824,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "kk-5f3773b04c3d",
@@ -859,7 +877,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "kk-8b27a0d49c23",
@@ -915,7 +934,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "kk-fbe6dbe7e178",
@@ -973,7 +993,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "kk-d6665f540008",
@@ -1028,7 +1049,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "kk-a72d5bb6a2c6",
@@ -1092,7 +1114,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "kk-69b5a525b69a",
@@ -1155,7 +1178,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "kk-26bdd65debb3",
@@ -1215,7 +1239,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "kk-01a31fb69c44",
@@ -1272,7 +1297,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "kk-501d59387861",
@@ -1321,7 +1347,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "kk-f9668f3de5d7",
@@ -1374,7 +1401,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "kk-7cc8cb954799",
@@ -1432,7 +1460,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "kk-add4bb83a310",
@@ -1445,8 +1474,10 @@
   "yayin_tarihi": "2026-11-27",
   "son_basvuru": "2026-12-14",
   "son_basvuru_saat": "23:59",
-  "durum": "uygun_degil",
-  "nedenler": [],
+  "durum": "incelenmeli",
+  "nedenler": [
+   "Şartlar ilanın ekindeki tabloda; Kariyer Kapısı metninde yok — ilana bakın"
+  ],
   "ozet": "1. GENEL BİLGİLER 657 sayılı Devlet Memurları Kanununun 4/B maddesi kapsamında, 06.06.1978 tarihli ve 7/15754 sayılı Bakanlar Kurulu Kararı ile yürürlüğe konulan Sözleşmeli Personel Çalıştırılmasına İlişkin Esaslar uyarınca Başkanlığımız bünyesinde çalıştırılmak üzere Ek-1 listede unvanı, sayısı ve özel şartları belirtilen toplam 5 adet sözleşmeli destek personeli (şoför) alımı yapılacaktır. 2. BAŞVURU ŞARTLARI a. 657 sayılı Devlet Memurları Kanununun 48/1-A maddesinde belirtilen genel şartları taşımak, b. 657 sayılı Devlet Memurları Kanununun 40 ıncı maddesindeki yaş şartlarını taşımak, c. H",
   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=add4bb83-a310-4b00-9f8b-6771300863f5",
   "iller": [],
@@ -1481,7 +1512,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "kk-20b04c08a1a3",
@@ -1536,7 +1568,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "kk-6119f52bafb3",
@@ -1580,18 +1613,21 @@
      "P3"
     ],
     "taban_puan": null,
-    "yas_ust": 45,
+    "yas_ust": 44,
     "dogum_alt": null,
     "cinsiyet": null,
     "ehliyet": null,
     "boy_min": null,
     "ozel_kontenjan": null,
-    "diger": [],
+    "diger": [
+     "45 yaşından gün almamış: 45. yaş gününden sonra başvurulamaz"
+    ],
     "iller": null,
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "kk-0e649e12a1b8",
@@ -1646,7 +1682,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "kk-6e7cd2e5b3d8",
@@ -1701,7 +1738,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "kk-667b7787181b",
@@ -1757,7 +1795,8 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  },
  {
   "id": "kk-41353f9d7dda",
@@ -1810,6 +1849,7 @@
     "kaynak": "metin",
     "sartlar_okundu": false
    }
-  ]
+  ],
+  "ozel_kontenjan_ipucu": null
  }
 ]
