@@ -748,7 +748,7 @@ function kartHtml(i,aday){
     var nl2=[];
     if(nd.uymaz.length) nl2.push("Uymayan şart: "+nd.uymaz.join(", "));
     if(nd.bil.length) nl2.push("Okunamadı / değerlendirilemedi: "+nd.bil.join(", "));
-    if(nl2.length) h+='<details class="neden"><summary>Hangi şart uymadı?</summary><ul>'+nl2.map(function(n){return '<li>'+esc(n)+'</li>';}).join("")+'</ul></details>';
+    if(nl2.length) h+='<details class="neden"><summary>'+(nd.uymaz.length?'Hangi şart uymadı?':'Hangi şart okunamadı?')+'</summary><ul>'+nl2.map(function(n){return '<li>'+esc(n)+'</li>';}).join("")+'</ul></details>';
   }
   if(i.nedenler&&i.nedenler.length) h+='<details class="neden"><summary>Neden bu sonuç?</summary><ul>'+i.nedenler.map(function(n){return '<li>'+esc(n)+'</li>';}).join("")+'</ul></details>';
   h+=basvuruHtml(i,url);

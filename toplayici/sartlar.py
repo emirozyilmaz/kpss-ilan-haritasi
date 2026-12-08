@@ -681,3 +681,17 @@ def cikar(pdf_yolu: Path, sayfa_idx: list[int], metin: str, ocr_sayfalari: dict[
         "pozisyon_bazli": pozisyon_bazli,
         "pozisyonlar": pozlar,
     }
+
+
+def cikar_metin(metin: str, kurum: str) -> dict:
+    """PDF'siz giriş (ör. Kariyer Kapısı): tablo adımı yok, yalnız ilan-geneli metin mantığı.
+    Sonuç biçimi `cikar` ile aynıdır; pozisyon_bazli her zaman False."""
+    metin = metin or ""
+    genel = _Genel(metin)
+    return {
+        "kurum_turu": _kurum_turu(kurum),
+        "kadro_turu": _kadro_turu(metin),
+        "basvuru_yolu": basvuru_yolu_coz(metin),
+        "pozisyon_bazli": False,
+        "pozisyonlar": [_ilan_geneli(metin, genel, False)],
+    }
