@@ -2,7 +2,7 @@ name: İlanları güncelle ve yayınla
 
 on:
   schedule:
-    - cron: "0 3 * * *"   # her gün 06:00 (Türkiye, UTC+3)
+    - cron: "17 * * * *"   # her saat (17. dakikada; saat başı yoğunluğundan kaçınmak için)
   workflow_dispatch:
   push:
     branches: [main]
@@ -15,7 +15,7 @@ permissions:
 
 concurrency:
   group: pages
-  cancel-in-progress: false
+  cancel-in-progress: false   # bir çalıştırma sürerken gelen saatlik tetik sıraya girer
 
 jobs:
   guncelle:
@@ -39,12 +39,18 @@ jobs:
           mkdir -p tessdata
           for l in tur eng osd; do curl -fsSL -o tessdata/$l.traineddata https://github.com/tesseract-ocr/tessdata_fast/raw/main/$l.traineddata; done
 
-      # İndirilen PDF'ler ve OCR/tablo önbelleği çalıştırmalar arasında korunur
-      - name: PDF önbelleği
-        uses: actions/cache@v4
+      # İndirilen PDF'ler ve OCR/tablo önbelleği çalıştırmalar arasında korunur.
+      # Günde bir kez kaydedilir (anahtar = gün): saatlik çalıştırma her seferinde yüzlerce MB yazmasın.
+      - name: Gün anahtarı
+        id: gun
+        run: echo "anahtar=raw-$(date +%Y%m%d)" >> "$GITHUB_OUTPUT"
+
+      - name: PDF önbelleğini geri yükle
+        id: onbellek
+        uses: actions/cache/restore@v4
         with:
           path: data/raw
-          key: raw-${{ github.run_id }}
+          key: ${{ steps.gun.outputs.anahtar }}
           restore-keys: raw-
 
       - name: Testler
@@ -53,8 +59,16 @@ jobs:
       - name: Resmî Gazete ilanlarını topla (son 60 gün)
         run: |
           python -I -X utf8 toplayici/resmigazete.py --gun 60
-          # 75 günden eski PDF klasörlerini önbellekten at
-          find data/raw/rg -mindepth 1 -maxdepth 1 -type d -mtime +75 -exec rm -rf {} + || true
+          # 75 günden eski gün klasörlerini önbellekten at (klasör adı YYYYMMDD; mtime geri yüklemede bozulur)
+          sinir=$(date -d '75 days ago' +%Y%m%d)
+          for d in data/raw/rg/*/; do n=$(basename "$d"); [[ "$n" =~ ^[0-9]{8}$ && "$n" < "$sinir" ]] && rm -rf "$d"; done || true
+
+      - name: PDF önbelleğini kaydet (günün ilk çalıştırması)
+        if: steps.onbellek.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: data/raw
+          key: ${{ steps.gun.outputs.anahtar }}
 
       - name: Birleştir ve denetle
         run: |

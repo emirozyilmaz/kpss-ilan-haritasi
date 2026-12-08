@@ -59,7 +59,11 @@ def getir(url: str, hedef: Path) -> Path | None:
 def gun_indeksi(gun: dt.date) -> list[dict]:
     ad = gun.strftime("%Y%m%d")
     url = f"{TABAN}/{gun:%Y/%m}/{ad}-4.htm"
-    yol = getir(url, HAM / ad / "indeks.htm")
+    onbellek = HAM / ad / "indeks.htm"
+    # Saatlik çalıştırma: bugünün ve dünün indeksi her seferinde yeniden çekilir (sonradan eklenen ilan kaçmasın)
+    if gun >= dt.date.today() - dt.timedelta(days=1) and onbellek.exists():
+        onbellek.unlink()
+    yol = getir(url, onbellek)
     if not yol:
         return []
     h = yol.read_bytes().decode("cp1254", errors="replace")

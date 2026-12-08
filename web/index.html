@@ -374,7 +374,8 @@ function kartHtml(i,aday){
   h+='</div>';
   h+='<div class="islem">';
   if(url) h+='<a class="btn birincil" href="'+esc(url)+'" target="_blank" rel="noopener">Resmî ilanı aç</a>';
-  h+='<a class="btn" href="'+KARIYER+'" target="_blank" rel="noopener">Kariyer Kapısı</a>';
+  // Geçici: yalnız ilan metninde Kariyer Kapısı geçiyorsa göster (başvuru yolu alanı gelene kadar)
+  if(/kariyer\s*kap/i.test((i.ozet||"")+" "+(i.nedenler||[]).join(" "))) h+='<a class="btn" href="'+KARIYER+'" target="_blank" rel="noopener">Kariyer Kapısı</a>';
   h+='<button type="button" class="btn takip" data-id="'+esc(i.id)+'" aria-pressed="'+t+'" aria-label="'+(t==="true"||t===true?"Takibi bırak":"Takibe al")+'" title="'+(t==="true"||t===true?"Takibi bırak":"Takibe al")+'"></button>';
   h+='</div></article>';
   return h;

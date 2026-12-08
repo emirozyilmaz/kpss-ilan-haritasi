@@ -21,7 +21,7 @@ yalnız yeni günleri indirir. İstekler arası 1,5 sn beklenir.
 
 ## Otomatik güncelleme (GitHub Pages)
 
-`.github/workflows/guncelle.yml` her gün 06:00'da (TR) çalışır: testler → son 60 günün RG ilanları
+`.github/workflows/guncelle.yml` her saat (xx:17) çalışır; bugünün ve dünün RG indeksi her seferinde yeniden çekilir, PDF önbelleği günde bir kez kaydedilir: testler → son 60 günün RG ilanları
 (PDF ve OCR önbelleği `actions/cache` ile korunur) → `birlestir.py` → `web/` klasörü Pages'e yayınlanır.
 Kayıt sayısı 0 ise ya da bir adım hata verirse yayın yapılmaz, önceki site kalır. Elle çalıştırmak için:
 Actions → "İlanları güncelle ve yayınla" → Run workflow.
