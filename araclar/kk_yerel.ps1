@@ -3,6 +3,7 @@
 # 6 saatten yeniyse kullanır. Görev Zamanlayıcı ile saatlik (xx:05) çalışır; ayrı klonda (kpss-kk) çalışır,
 # kullanıcının çalışma klasörüne dokunmaz. Yalnız data/kk_ilanlar.json ve data/kk_durum.json commit edilir.
 $ErrorActionPreference = "Stop"
+[Console]::OutputEncoding = [System.Text.Encoding]::UTF8   # Görev Zamanlayıcı altında python çıktısı bozuk görünmesin
 $Kok = Split-Path -Parent $PSScriptRoot
 $Gunluk = Join-Path $Kok "kk-log.txt"
 $Python = "C:\Users\emiro\AppData\Local\Python\pythoncore-3.14-64\python.exe"
@@ -22,7 +23,9 @@ try {
     # Veri değişmediyse durum dosyası yalnız 3 saatte bir yenilenir (gereksiz commit olmasın; CI sınırı 6 saat)
     $degisti = (git status --porcelain -- data/kk_ilanlar.json)
     $eskiZaman = $null
-    try { $eskiZaman = [datetime]::Parse((Get-Content data/kk_durum.json -Raw | ConvertFrom-Json).zaman).ToUniversalTime() } catch {}
+    # ConvertFrom-Json tarihi yerel DateTime'a çevirip 3 saat kaydırıyor; metni doğrudan oku
+    $m = [regex]::Match((Get-Content data/kk_durum.json -Raw -ErrorAction SilentlyContinue), '"zaman":\s*"([^"]+)"')
+    if ($m.Success) { try { $eskiZaman = [DateTimeOffset]::Parse($m.Groups[1].Value).UtcDateTime } catch {} }
     $durumEski = (-not $eskiZaman) -or (((Get-Date).ToUniversalTime() - $eskiZaman).TotalHours -ge 3)
     if (-not $degisti -and -not $durumEski) { Yaz "değişiklik yok"; exit 0 }
 
