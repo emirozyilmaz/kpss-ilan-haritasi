@@ -323,6 +323,63 @@
   "ozel_kontenjan_ipucu": null
  },
  {
+  "id": "kk-1ddda58fe0b0",
+  "kaynak": "Kariyer Kapısı",
+  "kurum": "MUNZUR ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+  "birim": "PERSONEL DAİRE BAŞKANLIĞI",
+  "baslik": "MUNZUR ÜNİVERSİTESİ REKTÖRLÜĞÜ - 4-B SÖZLEŞMELİ PERSONEL ALIM İLANI",
+  "il": null,
+  "ilce": null,
+  "yayin_tarihi": "2026-12-09",
+  "son_basvuru": "2026-12-23",
+  "son_basvuru_saat": "13:00",
+  "durum": "olasi",
+  "nedenler": [
+   "Önlisans kadrosu var; bölüm şartı kontrol edilmeli",
+   "KPSS P93 puanı isteniyor"
+  ],
+  "ozet": "tlerde görev yapma (gece dahil) şartını kabul etmek, vardiyalı çalışmasına engel durumu bulunmamak. 5- 2026 KPSS (B) Sınavına girmiş olmak. (Lisans mezunları için 2026 KPSS (B) grubu KPSS (P3) puanı, Önlisans mezunları için 2026 KPSS (B) grubu KPSS (P93) puanı, Ortaöğretim mezunları için 2026 KPSS (B) grubu KPSS (P94) puanı esas alınacaktır) 6- Tüm unvanlara başvuran adayların yükseköğretim kurumlarında (açık ve uzaktan öğretim dışında) herhangi bir kademede aktif öğrenci olmamak. 7- Adayların başvurularının kabul edilebilmesi için Kariyer Kapısı Platformu üzerinden başvuru tarihleri arasında",
+  "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=1ddda58f-e0b0-4fd3-b59c-9c988e0b7fe5",
+  "iller": [],
+  "il_durumu": "yok",
+  "kapsam": "genel",
+  "kurum_turu": "universite",
+  "kadro_turu": "4/B sözleşmeli",
+  "basvuru_yolu": [
+   {
+    "tur": "kariyer_kapisi",
+    "url": "https://kariyerkapisi.gov.tr"
+   },
+   {
+    "tur": "edevlet",
+    "url": "https://www.turkiye.gov.tr/munzur-universitesi-kariyer-kapisi-kamu-ise-alim"
+   }
+  ],
+  "pozisyon_bazli": false,
+  "pozisyonlar": [
+   {
+    "ad": null,
+    "adet": null,
+    "ogrenim": null,
+    "bolumler": null,
+    "herhangi_bolum": null,
+    "puan_turu": null,
+    "taban_puan": 60,
+    "yas_ust": null,
+    "dogum_alt": null,
+    "cinsiyet": null,
+    "ehliyet": null,
+    "boy_min": null,
+    "ozel_kontenjan": null,
+    "diger": [],
+    "iller": null,
+    "kaynak": "metin",
+    "sartlar_okundu": false
+   }
+  ],
+  "ozel_kontenjan_ipucu": null
+ },
+ {
   "id": "kk-c77b691fb201",
   "kaynak": "Kariyer Kapısı",
   "kurum": "ALANYA ALAADDİN KEYKUBAT ÜNİVERSİTESİ REKTÖRLÜĞÜ",
