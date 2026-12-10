@@ -273,6 +273,59 @@
   "ozel_kontenjan_ipucu": null
  },
  {
+  "id": "kk-821e19f768cb",
+  "kaynak": "Kariyer Kapısı",
+  "kurum": "BURSA TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+  "birim": "PERSONEL DAİRE BAŞKANLIĞI",
+  "baslik": "BURSA TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ - 2 SÖZLEŞMELİ DESTEK PERSONELİ ALIMI",
+  "il": "Bursa",
+  "ilce": null,
+  "yayin_tarihi": "2026-12-10",
+  "son_basvuru": "2026-12-28",
+  "son_basvuru_saat": "13:00",
+  "durum": "uygun_degil",
+  "nedenler": [],
+  "ozet": "657 sayılı Devlet Memurları Kanunu’nun 4 üncü maddesinin (B) fıkrası kapsamında sözleşmeli personel olarak istihdam edilmek üzere “Sözleşmeli Personel Çalıştırılmasına İlişkin Esaslar” ın ek 2 nci maddesinin (b) fıkrası uyarınca, genel ve özel şartları taşıyanlar arasından 2026 KPSS (B) grubu puan sıralaması esas alınmak suretiyle 2 (iki) adet sözleşmeli personel alınacaktır. BAŞVURU TAKVİMİ Başvuru başlangıç tarihi : 10.12.2026 Son başvuru tarihi : 28.12.2026 Başvuru sonuçlarını açıklama tarihi : 06.01.2027 Sonuçların ilan edileceği internet sitesi: www.btu.edu.tr İLAN NO : 2026/3-1 POZİSYO",
+  "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=821e19f7-68cb-4a86-ab43-808a1aa7ee69",
+  "iller": [],
+  "il_durumu": "yok",
+  "kapsam": "genel",
+  "kurum_turu": "universite",
+  "kadro_turu": "4/B sözleşmeli",
+  "basvuru_yolu": [
+   {
+    "tur": "kariyer_kapisi"
+   },
+   {
+    "tur": "edevlet",
+    "url": "https://www.turkiye.gov.tr/bursa-teknik-universitesi-kariyer-kapisi-kamu-ise-alim"
+   }
+  ],
+  "pozisyon_bazli": false,
+  "pozisyonlar": [
+   {
+    "ad": null,
+    "adet": null,
+    "ogrenim": null,
+    "bolumler": null,
+    "herhangi_bolum": null,
+    "puan_turu": null,
+    "taban_puan": null,
+    "yas_ust": null,
+    "dogum_alt": null,
+    "cinsiyet": null,
+    "ehliyet": null,
+    "boy_min": null,
+    "ozel_kontenjan": null,
+    "diger": [],
+    "iller": null,
+    "kaynak": "metin",
+    "sartlar_okundu": false
+   }
+  ],
+  "ozel_kontenjan_ipucu": null
+ },
+ {
   "id": "kk-6d916fc505d8",
   "kaynak": "Kariyer Kapısı",
   "kurum": "KÜLTÜR VE TURİZM BAKANLIĞI",
