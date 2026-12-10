@@ -326,6 +326,110 @@
   "ozel_kontenjan_ipucu": null
  },
  {
+  "id": "kk-fd2c023e494f",
+  "kaynak": "Kariyer Kapısı",
+  "kurum": "MİLLİ SAVUNMA BAKANLIĞI",
+  "birim": "PERSONEL TEMİN DAİRE BAŞKANLIĞI",
+  "baslik": "MİLLİ SAVUNMA BAKANLIĞI - KARA KUVVETLERİ KOMUTANLIĞI 2026 YILI (2026/5 DÖNEM) UZMAN ERBAŞ TEMİNİ",
+  "il": null,
+  "ilce": null,
+  "yayin_tarihi": "2026-12-09",
+  "son_basvuru": "2026-12-29",
+  "son_basvuru_saat": "23:30",
+  "durum": "incelenmeli",
+  "nedenler": [
+   "İlan metni çok kısa ya da boş; ayrıntılar ekteki belgede olabilir, ilan sayfasından kontrol edin"
+  ],
+  "ozet": "",
+  "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=fd2c023e-494f-4d6f-a5f5-d1248ec0f650",
+  "iller": [],
+  "il_durumu": "yok",
+  "kapsam": "genel",
+  "kurum_turu": "bakanlik",
+  "kadro_turu": null,
+  "basvuru_yolu": [
+   {
+    "tur": "kurum_sitesi",
+    "url": "https://personeltemin.msb.gov.tr/AnaSayfa/DuyuruDetay/?id=6793313b-94eb-4b92-beb7-690cc4137f61"
+   }
+  ],
+  "pozisyon_bazli": false,
+  "pozisyonlar": [
+   {
+    "ad": null,
+    "adet": null,
+    "ogrenim": null,
+    "bolumler": null,
+    "herhangi_bolum": null,
+    "puan_turu": null,
+    "taban_puan": null,
+    "yas_ust": null,
+    "dogum_alt": null,
+    "cinsiyet": null,
+    "ehliyet": null,
+    "boy_min": null,
+    "ozel_kontenjan": null,
+    "diger": [],
+    "iller": null,
+    "kaynak": "metin",
+    "sartlar_okundu": false
+   }
+  ],
+  "ozel_kontenjan_ipucu": null
+ },
+ {
+  "id": "kk-92135805df9f",
+  "kaynak": "Kariyer Kapısı",
+  "kurum": "MİLLİ SAVUNMA BAKANLIĞI",
+  "birim": "PERSONEL TEMİN DAİRE BAŞKANLIĞI",
+  "baslik": "MİLLİ SAVUNMA BAKANLIĞI - KARA KUVVETLERİ KOMUTANLIĞI 2026 YILI (2026/3 DÖNEM) SÖZLEŞMELİ ER TEMİNİ",
+  "il": null,
+  "ilce": null,
+  "yayin_tarihi": "2026-12-09",
+  "son_basvuru": "2026-12-29",
+  "son_basvuru_saat": "23:30",
+  "durum": "incelenmeli",
+  "nedenler": [
+   "İlan metni çok kısa ya da boş; ayrıntılar ekteki belgede olabilir, ilan sayfasından kontrol edin"
+  ],
+  "ozet": "",
+  "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=92135805-df9f-4c53-b2c8-4ef7f03e7595",
+  "iller": [],
+  "il_durumu": "yok",
+  "kapsam": "genel",
+  "kurum_turu": "bakanlik",
+  "kadro_turu": null,
+  "basvuru_yolu": [
+   {
+    "tur": "kurum_sitesi",
+    "url": "https://personeltemin.msb.gov.tr/AnaSayfa/DuyuruDetay/?id=1847e026-a92e-4416-b30b-ef1e8e20a6ba"
+   }
+  ],
+  "pozisyon_bazli": false,
+  "pozisyonlar": [
+   {
+    "ad": null,
+    "adet": null,
+    "ogrenim": null,
+    "bolumler": null,
+    "herhangi_bolum": null,
+    "puan_turu": null,
+    "taban_puan": null,
+    "yas_ust": null,
+    "dogum_alt": null,
+    "cinsiyet": null,
+    "ehliyet": null,
+    "boy_min": null,
+    "ozel_kontenjan": null,
+    "diger": [],
+    "iller": null,
+    "kaynak": "metin",
+    "sartlar_okundu": false
+   }
+  ],
+  "ozel_kontenjan_ipucu": null
+ },
+ {
   "id": "kk-6d916fc505d8",
   "kaynak": "Kariyer Kapısı",
   "kurum": "KÜLTÜR VE TURİZM BAKANLIĞI",
