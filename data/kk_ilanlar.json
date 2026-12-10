@@ -162,6 +162,66 @@
   "ozel_kontenjan_ipucu": null
  },
  {
+  "id": "kk-976153f54389",
+  "kaynak": "Kariyer Kapısı",
+  "kurum": "TÜRK İŞBİRLİĞİ VE KOORDİNASYON AJANSI BAŞKANLIĞI (TİKA)",
+  "birim": "PERSONEL VE DESTEK HİZMETLERİ DAİRESİ BAŞKANLIĞI",
+  "baslik": "TÜRK İŞBİRLİĞİ VE KOORDİNASYON AJANSI BAŞKANLIĞI (TİKA) - SÖZLEŞMELİ ALAN UZMANI ALIM İLANI",
+  "il": "Ankara",
+  "ilce": null,
+  "yayin_tarihi": "2026-12-14",
+  "son_basvuru": "2026-12-23",
+  "son_basvuru_saat": "23:59",
+  "durum": "uygun_degil",
+  "nedenler": [],
+  "ozet": "Türk İşbirliği ve Koordinasyon Ajansı Başkanlığında istihdam edilmek üzere, 657 sayılı Devlet Memurları Kanununun 4 üncü maddesinin (B) fıkrası ile 6/6/1978 tarihli ve 7/15754 sayılı Bakanlar Kurulu Kararıyla yürürlüğe konulan Sözleşmeli Personel Çalıştırılmasına İlişkin Esasların ek 2 nci maddesine 9938 sayılı Cumhurbaşkanı Kararıyla eklenen hüküm ve Esasların eki 4 sayılı Cetvel uyarınca yazılı ve sözlü sınavla 20 sözleşmeli alan uzmanı alınacaktır. Kamu Personel Seçme Sınavı (KPSS) puanı aranmayacaktır. A) BAŞVURU ŞARTLARI 1. Türkiye Cumhuriyeti vatandaşı olmak veya Mavi Kart sahiplerine t",
+  "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=976153f5-4389-4e48-bbc9-15e646572b48",
+  "iller": [],
+  "il_durumu": "yok",
+  "kapsam": "genel",
+  "kurum_turu": "ajans_kurul",
+  "kadro_turu": "4/B sözleşmeli",
+  "basvuru_yolu": [
+   {
+    "tur": "kariyer_kapisi",
+    "url": "https://kariyerkapisi.gov.tr/isealim"
+   },
+   {
+    "tur": "sahsen"
+   },
+   {
+    "tur": "posta"
+   },
+   {
+    "tur": "edevlet",
+    "url": "https://www.turkiye.gov.tr/tvka-kariyer-kapisi-kamu-ise-alim"
+   }
+  ],
+  "pozisyon_bazli": false,
+  "pozisyonlar": [
+   {
+    "ad": null,
+    "adet": null,
+    "ogrenim": null,
+    "bolumler": null,
+    "herhangi_bolum": null,
+    "puan_turu": null,
+    "taban_puan": null,
+    "yas_ust": null,
+    "dogum_alt": null,
+    "cinsiyet": null,
+    "ehliyet": null,
+    "boy_min": null,
+    "ozel_kontenjan": null,
+    "diger": [],
+    "iller": null,
+    "kaynak": "metin",
+    "sartlar_okundu": false
+   }
+  ],
+  "ozel_kontenjan_ipucu": null
+ },
+ {
   "id": "kk-23e7a18ed4dc",
   "kaynak": "Kariyer Kapısı",
   "kurum": "HAKİMLER VE SAVCILAR KURULU BAŞKANLIĞI",
@@ -1479,64 +1539,6 @@
     "boy_min": null,
     "ozel_kontenjan": null,
     "diger": [],
-    "iller": null,
-    "kaynak": "metin",
-    "sartlar_okundu": false
-   }
-  ],
-  "ozel_kontenjan_ipucu": null
- },
- {
-  "id": "kk-6119f52bafb3",
-  "kaynak": "Kariyer Kapısı",
-  "kurum": "MERSİN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-  "birim": "PERSONEL DAİRE BAŞKANLIĞI",
-  "baslik": "MERSİN ÜNİVERSİTESİ REKTÖRLÜĞÜ - 1 ADET SÖZLEŞMELİ BİLİŞİM PERSONEL ALIM İLANI",
-  "il": "Mersin",
-  "ilce": null,
-  "yayin_tarihi": "2026-11-26",
-  "son_basvuru": "2026-12-10",
-  "son_basvuru_saat": "23:59",
-  "durum": "uygun_degil",
-  "nedenler": [],
-  "ozet": "Mersin Üniversitesi Rektörlüğünden: SÖZLEŞMELİ BİLİŞİM PERSONELİ ALIM İLANI Üniversitemizde istihdam edilmek üzere; 375 sayılı Kanun Hükmünde Kararnamenin Ek 6 ncı maddesi ile 31/12/2008 tarih ve 27097 sayılı Resmi Gazetede yayımlanan “Kamu Kurum ve Kuruluşlarının Büyük Ölçekli Bilgi İşlem Birimlerinde Sözleşmeli Bilişim Personeli İstihdamına İlişkin Esas ve Usuller Hakkında Yönetmelik” in 8 inci maddesi uyarınca Sözleşmeli Bilişim Personeli pozisyonunda istihdam edilmek ve tam zamanlı çalıştırılmak üzere sözleşmeli bilişim personeli alınacaktır. Alımlar şartları aşağıda belirtilen yazılı ve",
-  "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=6119f52b-afb3-478d-aeb0-23fda9009aa5",
-  "iller": [],
-  "il_durumu": "yok",
-  "kapsam": "genel",
-  "kurum_turu": "universite",
-  "kadro_turu": null,
-  "basvuru_yolu": [
-   {
-    "tur": "kariyer_kapisi",
-    "url": "https://kariyerkapisi.gov.tr/isealim"
-   },
-   {
-    "tur": "edevlet",
-    "url": "https://www.turkiye.gov.tr/mersin-universitesi-kariyer-kapisi-kamu-ise-alim"
-   }
-  ],
-  "pozisyon_bazli": false,
-  "pozisyonlar": [
-   {
-    "ad": null,
-    "adet": null,
-    "ogrenim": null,
-    "bolumler": null,
-    "herhangi_bolum": null,
-    "puan_turu": [
-     "P3"
-    ],
-    "taban_puan": null,
-    "yas_ust": 44,
-    "dogum_alt": null,
-    "cinsiyet": null,
-    "ehliyet": null,
-    "boy_min": null,
-    "ozel_kontenjan": null,
-    "diger": [
-     "Yaş sınırı ilandaki referans tarihine göre; ilana bakın"
-    ],
     "iller": null,
     "kaynak": "metin",
     "sartlar_okundu": false
