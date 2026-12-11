@@ -333,6 +333,65 @@
   "ozel_kontenjan_ipucu": null
  },
  {
+  "id": "kk-a2f9194ed8e2",
+  "kaynak": "Kariyer Kapısı",
+  "kurum": "MARMARA ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+  "birim": "PERSONEL DAİRE BAŞKANLIĞI",
+  "baslik": "MARMARA ÜNİVERSİTESİ REKTÖRLÜĞÜ - Sözleşmeli Personel Alımı İlanı (11.12.2026)",
+  "il": null,
+  "ilce": null,
+  "yayin_tarihi": "2026-12-11",
+  "son_basvuru": "2026-12-25",
+  "son_basvuru_saat": "13:00",
+  "durum": "uygun_degil",
+  "nedenler": [],
+  "ozet": "T.C. MARMARA ÜNİVERSİTESİ REKTÖRLÜĞÜ 657 SAYILI DEVLET MEMURLARI KANUNUNUN DEĞİŞİK 4/B MADDESİNE GÖRE SÖZLEŞMELİ PERSONEL ALIMI İLANI Üniversitemiz bünyesinde 657 sayılı Kanunun 4/B maddesi uyarınca istihdam edilmek üzere, 06.06.1978 tarihli ve 7/15754 sayılı Bakanlar Kurulu Kararı ile yürürlüğe konulan Sözleşmeli Personel Çalıştırılmasına İlişkin Esaslar'ın Ek 2. maddesinin (b) fıkrası gereğince 2026 KPSS (B) grubu puan sıralaması esas alınarak, ilan edilen boş kadro sayısının en fazla üç katına kadar çağrılacak adaylar arasından sözlü sınav yapılmak suretiyle aşağıda belirtilen pozisyond",
+  "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=a2f9194e-d8e2-4525-97a9-452b8e2d2f18",
+  "iller": [],
+  "il_durumu": "yok",
+  "kapsam": "genel",
+  "kurum_turu": "universite",
+  "kadro_turu": "4/B sözleşmeli",
+  "basvuru_yolu": [
+   {
+    "tur": "kariyer_kapisi",
+    "url": "https://kariyerkapisi.gov.tr/isealim"
+   },
+   {
+    "tur": "sahsen"
+   },
+   {
+    "tur": "edevlet",
+    "url": "https://www.turkiye.gov.tr/marmara-universitesi-kariyer-kapisi-kamu-ise-alim"
+   }
+  ],
+  "pozisyon_bazli": false,
+  "pozisyonlar": [
+   {
+    "ad": null,
+    "adet": null,
+    "ogrenim": null,
+    "bolumler": null,
+    "herhangi_bolum": null,
+    "puan_turu": [
+     "P94"
+    ],
+    "taban_puan": null,
+    "yas_ust": null,
+    "dogum_alt": null,
+    "cinsiyet": null,
+    "ehliyet": null,
+    "boy_min": null,
+    "ozel_kontenjan": null,
+    "diger": [],
+    "iller": null,
+    "kaynak": "metin",
+    "sartlar_okundu": false
+   }
+  ],
+  "ozel_kontenjan_ipucu": null
+ },
+ {
   "id": "kk-821e19f768cb",
   "kaynak": "Kariyer Kapısı",
   "kurum": "BURSA TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
