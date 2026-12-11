@@ -1880,63 +1880,6 @@
   "ozel_kontenjan_ipucu": null
  },
  {
-  "id": "kk-667b7787181b",
-  "kaynak": "Kariyer Kapısı",
-  "kurum": "İÇİŞLERİ BAKANLIĞI",
-  "birim": "PERSONEL GENEL MÜDÜRLÜĞÜ",
-  "baslik": "İÇİŞLERİ BAKANLIĞI - 2026 YILI MERKEZ VE TAŞRA TEŞKİLATINDA ÇALIŞTIRILMAK ÜZERE 4/B SÖZLEŞMELİ PERSONEL ALIMINA İLİŞKİN SÖZLÜ SINAV DUYURUSU",
-  "il": null,
-  "ilce": null,
-  "yayin_tarihi": "2026-11-23",
-  "son_basvuru": "2026-12-11",
-  "son_basvuru_saat": "16:00",
-  "durum": "uygun",
-  "nedenler": [
-   "Önlisans + Bilgisayar Programcılığı aynı kadro şartında geçiyor",
-   "KPSS P93 puanı isteniyor"
-  ],
-  "ozet": "hendisliği, Elektronik Mühendisliği, Elektronik ve Haberleşme Mühendisliği, Bilişim Sistemleri Mühendisliği, Endüstri Mühendisliği ile fakültelerin Matematik, Fizik, İstatistik, Bilgisayar Bilimleri, Bilgisayar Teknolojisi, Bilgisayar Teknolojisi ve Bilişim Sistemleri, Bilişim Sistemleri ve Teknolojileri, Enformasyon Teknolojileri, Matematik-Bilgisayar, Bilgisayar ve Öğretim Teknolojileri Öğretmenliği bölümlerinden mezun olmak veya bunlara denkliği Yükseköğretim Kurulunca kabul edilen yurt içi veya yurt dışındaki öğrenim kurumlarından birisini bitirmiş olmak, b) Yabancı Dil Seviye Tespit Sınav",
-  "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=667b7787-181b-4063-af99-0f8f07ba1293",
-  "iller": [],
-  "il_durumu": "yok",
-  "kapsam": "genel",
-  "kurum_turu": "bakanlik",
-  "kadro_turu": "4/B sözleşmeli",
-  "basvuru_yolu": [
-   {
-    "tur": "edevlet",
-    "url": "https://www.turkiye.gov.tr/icisleri-kariyer-kapisi-kamu-ise-alim"
-   },
-   {
-    "tur": "kurum_sitesi",
-    "url": "https://www.turkiye.gov.tr/icisleri-bakanligi-personel-sinav-basvurusu"
-   }
-  ],
-  "pozisyon_bazli": false,
-  "pozisyonlar": [
-   {
-    "ad": null,
-    "adet": null,
-    "ogrenim": null,
-    "bolumler": null,
-    "herhangi_bolum": null,
-    "puan_turu": null,
-    "taban_puan": 60,
-    "yas_ust": 34,
-    "dogum_alt": null,
-    "cinsiyet": null,
-    "ehliyet": null,
-    "boy_min": null,
-    "ozel_kontenjan": null,
-    "diger": [],
-    "iller": null,
-    "kaynak": "metin",
-    "sartlar_okundu": false
-   }
-  ],
-  "ozel_kontenjan_ipucu": null
- },
- {
   "id": "kk-41353f9d7dda",
   "kaynak": "Kariyer Kapısı",
   "kurum": "SAVUNMA SANAYİİ BAŞKANLIĞI",
