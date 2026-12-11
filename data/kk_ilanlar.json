@@ -1,5 +1,58 @@
 [
  {
+  "id": "kk-28d3c0188533",
+  "kaynak": "Kariyer Kapısı",
+  "kurum": "HAZİNE VE MALİYE BAKANLIĞI",
+  "birim": "MUHASEBAT KONTROLÖRLERİ BAŞKANLIĞI",
+  "baslik": "HAZİNE VE MALİYE BAKANLIĞI - STAJYER MUHASEBAT KONTROLÖRLÜĞÜ GİRİŞ SINAVI",
+  "il": null,
+  "ilce": null,
+  "yayin_tarihi": "2026-12-28",
+  "son_basvuru": "2027-01-08",
+  "son_basvuru_saat": "23:59",
+  "durum": "uygun_degil",
+  "nedenler": [],
+  "ozet": "Hazine ve Maliye Bakanlığından: STAJYER MUHASEBAT KONTROLÖRLÜĞÜ GİRİŞ SINAVI İLANI 1-SINAVA İLİŞKİN BİLGİLER: Hazine ve Maliye Bakanlığı Muhasebat Genel Müdürlüğü Muhasebat Kontrolörleri Başkanlığında istihdam edilmek üzere 10 Stajyer Muhasebat Kontrolörü alımı amacıyla giriş sınavı yapılacaktır. 2-SINAV TARİHİ VE YERİ: Giriş sınavının yazılı aşaması 11/04/2027 tarihinde sabah ve öğleden sonra olmak üzere iki ayrı oturumda Ankara’da yapılacaktır. Sınav yeri ve adayların sınava giriş bilgileri, sınav tarihinden en az 15 gün önce Hazine ve Maliye Bakanlığının (www.hmb.gov.tr) ve Muhasebat Genel",
+  "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=28d3c018-8533-4786-914c-4566328ad160",
+  "iller": [],
+  "il_durumu": "yok",
+  "kapsam": "genel",
+  "kurum_turu": "bakanlik",
+  "kadro_turu": null,
+  "basvuru_yolu": [
+   {
+    "tur": "kariyer_kapisi"
+   },
+   {
+    "tur": "edevlet",
+    "url": "https://www.turkiye.gov.tr/hazine-ve-maliye-kariyer-kapisi-kamu-ise-alim"
+   }
+  ],
+  "pozisyon_bazli": false,
+  "pozisyonlar": [
+   {
+    "ad": null,
+    "adet": null,
+    "ogrenim": null,
+    "bolumler": null,
+    "herhangi_bolum": null,
+    "puan_turu": null,
+    "taban_puan": null,
+    "yas_ust": 34,
+    "dogum_alt": "1992-01-01",
+    "cinsiyet": null,
+    "ehliyet": null,
+    "boy_min": null,
+    "ozel_kontenjan": null,
+    "diger": [],
+    "iller": null,
+    "kaynak": "metin",
+    "sartlar_okundu": false
+   }
+  ],
+  "ozel_kontenjan_ipucu": null
+ },
+ {
   "id": "kk-7022fcd3a485",
   "kaynak": "Kariyer Kapısı",
   "kurum": "ANKARA KALKINMA AJANSI",
@@ -81,6 +134,60 @@
    {
     "tur": "edevlet",
     "url": "https://www.turkiye.gov.tr/saglik-kariyer-kapisi-kamu-ise-alim"
+   }
+  ],
+  "pozisyon_bazli": false,
+  "pozisyonlar": [
+   {
+    "ad": null,
+    "adet": null,
+    "ogrenim": null,
+    "bolumler": null,
+    "herhangi_bolum": null,
+    "puan_turu": null,
+    "taban_puan": null,
+    "yas_ust": null,
+    "dogum_alt": null,
+    "cinsiyet": null,
+    "ehliyet": null,
+    "boy_min": null,
+    "ozel_kontenjan": null,
+    "diger": [],
+    "iller": null,
+    "kaynak": "metin",
+    "sartlar_okundu": false
+   }
+  ],
+  "ozel_kontenjan_ipucu": null
+ },
+ {
+  "id": "kk-378b8c4b4957",
+  "kaynak": "Kariyer Kapısı",
+  "kurum": "NÜKLEER DÜZENLEME KURUMU BAŞKANLIĞI",
+  "birim": "İNSAN KAYNAKLARI GRUP BAŞKANLIĞI",
+  "baslik": "NÜKLEER DÜZENLEME KURUMU BAŞKANLIĞI - NÜKLEER DÜZENLEME KURUMU PERSONEL ALIMI GİRİŞ SINAVI İLANI",
+  "il": null,
+  "ilce": null,
+  "yayin_tarihi": "2026-12-21",
+  "son_basvuru": "2026-12-31",
+  "son_basvuru_saat": "23:59",
+  "durum": "uygun_degil",
+  "nedenler": [],
+  "ozet": "Nükleer Düzenleme Kurumundan: NÜKLEER DÜZENLEME KURUMU PERSONEL ALIMI GİRİŞ SINAVI İLANI GENEL AÇIKLAMALAR Kurumumuz Merkez teşkilatı kadrolarında görev yapmak üzere, 29.11.2023 tarihli ve 32384 sayılı Resmî Gazete’de yayımlanan Nükleer Düzenleme Kurumu İnsan Kaynakları Yönetmeliği hükümleri çerçevesinde giriş sınavı ile 7 (yedi) Veri Hazırlama ve Kontrol İşletmeni alınacaktır. ÖĞRENİM DALLARI VE DİĞER NİTELİKLERİ GÖRMEK İÇİN TIKLAYINIZ. (https://kariyerkapisi.gov.tr/Ups/Evraklar/ndk111226-ogrenimdallari-nitelikler.pdf) Nükleer Düzenleme Kurumu Personel Alımı Giriş Sınavı sözlü sınav şeklind",
+  "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=378b8c4b-4957-4880-98fb-008725c4f164",
+  "iller": [],
+  "il_durumu": "yok",
+  "kapsam": "genel",
+  "kurum_turu": "ajans_kurul",
+  "kadro_turu": null,
+  "basvuru_yolu": [
+   {
+    "tur": "kariyer_kapisi",
+    "url": "https://kariyerkapisi.gov.tr"
+   },
+   {
+    "tur": "edevlet",
+    "url": "https://www.turkiye.gov.tr/nukleer-duzenleme-kariyer-kapisi-kamu-ise-alim"
    }
   ],
   "pozisyon_bazli": false,
