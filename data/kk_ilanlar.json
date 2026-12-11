@@ -329,6 +329,63 @@
   "ozel_kontenjan_ipucu": null
  },
  {
+  "id": "kk-43ffacf3c573",
+  "kaynak": "Kariyer Kapısı",
+  "kurum": "TARIM VE ORMAN BAKANLIĞI",
+  "birim": "PERSONEL GENEL MÜDÜRLÜĞÜ",
+  "baslik": "TARIM VE ORMAN BAKANLIĞI - 128 SÖZLEŞMELİ PERSONEL ALIM İLANI",
+  "il": null,
+  "ilce": null,
+  "yayin_tarihi": "2026-12-14",
+  "son_basvuru": "2026-12-20",
+  "son_basvuru_saat": "23:59",
+  "durum": "olasi",
+  "nedenler": [
+   "Önlisans kadrosu var; bölüm şartı kontrol edilmeli",
+   "KPSS P93 puanı isteniyor"
+  ],
+  "ozet": "inci maddesi gereğince mavi kart sahibi olup mavi kartlılar kütüğüne kayıtlı adaylar ve yabancı uyruklu adaylar tercih yapamayacaktır. 5) Yerleştirme işlemlerinde, ortaöğretim mezunları için KPSSP94, ön lisans mezunları için KPSSP93 ve lisans mezunları için KPSSP3 puanı kullanılacaktır. 6) Sosyal Güvenlik Kurumundan emeklilik veya yaşlılık aylığı alanlar ve 65 yaşını doldurmuş olanlar yerleştirilmeleri yapılmış dahi olsa atamaları yapılmayacaktır. 7) Kanun Hükmünde Kararname (KHK) ile kamu görevinden çıkarılanlar yerleştirme için başvuru yapmamalıdır. Bu durumdaki adayların yerleştirilmeleri y",
+  "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=43ffacf3-c573-4469-8108-08b63a69ae6d",
+  "iller": [],
+  "il_durumu": "yok",
+  "kapsam": "genel",
+  "kurum_turu": "bakanlik",
+  "kadro_turu": "4/B sözleşmeli",
+  "basvuru_yolu": [
+   {
+    "tur": "kariyer_kapisi",
+    "url": "https://kariyerkapisi.gov.tr/isealim"
+   },
+   {
+    "tur": "edevlet",
+    "url": "https://www.turkiye.gov.tr/tarim-ve-orman-kariyer-kapisi-kamu-ise-alim"
+   }
+  ],
+  "pozisyon_bazli": false,
+  "pozisyonlar": [
+   {
+    "ad": null,
+    "adet": null,
+    "ogrenim": null,
+    "bolumler": null,
+    "herhangi_bolum": null,
+    "puan_turu": null,
+    "taban_puan": null,
+    "yas_ust": null,
+    "dogum_alt": null,
+    "cinsiyet": null,
+    "ehliyet": null,
+    "boy_min": null,
+    "ozel_kontenjan": null,
+    "diger": [],
+    "iller": null,
+    "kaynak": "metin",
+    "sartlar_okundu": false
+   }
+  ],
+  "ozel_kontenjan_ipucu": null
+ },
+ {
   "id": "kk-23e7a18ed4dc",
   "kaynak": "Kariyer Kapısı",
   "kurum": "HAKİMLER VE SAVCILAR KURULU BAŞKANLIĞI",
