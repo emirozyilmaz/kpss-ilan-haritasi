@@ -392,6 +392,61 @@
   "ozel_kontenjan_ipucu": null
  },
  {
+  "id": "kk-01f35120635f",
+  "kaynak": "Kariyer Kapısı",
+  "kurum": "ÇANAKKALE ONSEKİZ MART ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+  "birim": "PERSONEL DAİRE BAŞKANLIĞI",
+  "baslik": "ÇANAKKALE ONSEKİZ MART ÜNİVERSİTESİ REKTÖRLÜĞÜ - ÇANAKKALE ONSEKİZ MART ÜNİVERSİTESİ REKTÖRLÜĞÜ’NDEN SÖZLEŞMELİ PERSONEL (657 SAYILI KANUNUN 4/B MADDESİ) ALIM İLANI- PSİKOLOG (REKTÖRLÜK)",
+  "il": "Çanakkale",
+  "ilce": null,
+  "yayin_tarihi": "2026-12-11",
+  "son_basvuru": "2026-12-25",
+  "son_basvuru_saat": "13:00",
+  "durum": "uygun_degil",
+  "nedenler": [],
+  "ozet": "ÇANAKKALE ONSEKİZ MART ÜNİVERSİTESİ REKTÖRLÜĞÜ’NDEN SÖZLEŞMELİ PERSONEL (657 SAYILI KANUNUN 4/B MADDESİ) ALIM İLANI Üniversitemiz bünyesinde 657 sayılı Devlet Memurları Kanunu’nun 4 üncü maddesinin (B) fıkrasına göre istihdam edilmek üzere, 06.06.1978 tarihli ve 7/15754 sayılı Kararnameye ekli 28.06.2007 tarih ve 26566 sayılı Resmi Gazetede yayımlanan Sözleşmeli Personel Çalıştırılmasına İlişkin Esaslarda yer alan Ek 2 nci maddenin (B) fıkrasına göre; Lisans 2026 KPSS (B) grubu puan sırası esas alınmak suretiyle giderleri Özel Bütçeden karşılanmak üzere toplam 2 adet Psikolog (Sözleşmeli Pers",
+  "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=01f35120-635f-49f9-9d46-3dc18e983087",
+  "iller": [],
+  "il_durumu": "yok",
+  "kapsam": "genel",
+  "kurum_turu": "universite",
+  "kadro_turu": "4/B sözleşmeli",
+  "basvuru_yolu": [
+   {
+    "tur": "kariyer_kapisi"
+   },
+   {
+    "tur": "edevlet",
+    "url": "https://www.turkiye.gov.tr/om-kariyer-kapisi-kamu-ise-alim"
+   }
+  ],
+  "pozisyon_bazli": false,
+  "pozisyonlar": [
+   {
+    "ad": null,
+    "adet": null,
+    "ogrenim": null,
+    "bolumler": null,
+    "herhangi_bolum": null,
+    "puan_turu": [
+     "P3"
+    ],
+    "taban_puan": 60,
+    "yas_ust": null,
+    "dogum_alt": null,
+    "cinsiyet": null,
+    "ehliyet": null,
+    "boy_min": null,
+    "ozel_kontenjan": null,
+    "diger": [],
+    "iller": null,
+    "kaynak": "metin",
+    "sartlar_okundu": false
+   }
+  ],
+  "ozel_kontenjan_ipucu": null
+ },
+ {
   "id": "kk-821e19f768cb",
   "kaynak": "Kariyer Kapısı",
   "kurum": "BURSA TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
