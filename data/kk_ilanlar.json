@@ -1937,6 +1937,60 @@
   "ozel_kontenjan_ipucu": null
  },
  {
+  "id": "kk-667b7787181b",
+  "kaynak": "Kariyer Kapısı",
+  "kurum": "İÇİŞLERİ BAKANLIĞI",
+  "birim": "PERSONEL GENEL MÜDÜRLÜĞÜ",
+  "baslik": "İÇİŞLERİ BAKANLIĞI - 2026 YILI MERKEZ VE TAŞRA TEŞKİLATINDA ÇALIŞTIRILMAK ÜZERE 4/B SÖZLEŞMELİ PERSONEL ALIMINA İLİŞKİN SÖZLÜ SINAV DUYURUSU",
+  "il": null,
+  "ilce": null,
+  "yayin_tarihi": "2026-11-23",
+  "son_basvuru": "2026-12-18",
+  "son_basvuru_saat": "16:00",
+  "durum": "uygun_degil",
+  "nedenler": [],
+  "ozet": "",
+  "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=667b7787-181b-4063-af99-0f8f07ba1293",
+  "iller": [],
+  "il_durumu": "yok",
+  "kapsam": "genel",
+  "kurum_turu": "bakanlik",
+  "kadro_turu": null,
+  "basvuru_yolu": [
+   {
+    "tur": "edevlet",
+    "url": "https://www.turkiye.gov.tr/icisleri-kariyer-kapisi-kamu-ise-alim"
+   },
+   {
+    "tur": "kurum_sitesi",
+    "url": "https://www.turkiye.gov.tr/icisleri-bakanligi-personel-sinav-basvurusu"
+   }
+  ],
+  "pozisyon_bazli": false,
+  "pozisyonlar": [
+   {
+    "ad": null,
+    "adet": null,
+    "ogrenim": null,
+    "bolumler": null,
+    "herhangi_bolum": null,
+    "puan_turu": null,
+    "taban_puan": null,
+    "yas_ust": null,
+    "dogum_alt": null,
+    "cinsiyet": null,
+    "ehliyet": null,
+    "boy_min": null,
+    "ozel_kontenjan": null,
+    "diger": [],
+    "iller": null,
+    "kaynak": "metin",
+    "sartlar_okundu": false
+   }
+  ],
+  "ozel_kontenjan_ipucu": null
+ },
+ {
   "id": "kk-41353f9d7dda",
   "kaynak": "Kariyer Kapısı",
   "kurum": "SAVUNMA SANAYİİ BAŞKANLIĞI",
