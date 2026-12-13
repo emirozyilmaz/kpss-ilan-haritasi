@@ -329,6 +329,59 @@
   "ozel_kontenjan_ipucu": null
  },
  {
+  "id": "kk-54ca1398d1f3",
+  "kaynak": "Kariyer Kapısı",
+  "kurum": "SİBER GÜVENLİK BAŞKANLIĞI",
+  "birim": "YÖNETİM HİZMETLERİ GENEL MÜDÜRLÜĞÜ",
+  "baslik": "SİBER GÜVENLİK BAŞKANLIĞI - 2026 YILI SÖZLEŞMELİ PERSONEL ALIM İLANI",
+  "il": null,
+  "ilce": null,
+  "yayin_tarihi": "2026-12-14",
+  "son_basvuru": "2026-12-25",
+  "son_basvuru_saat": "00:00",
+  "durum": "olasi",
+  "nedenler": [
+   "Önlisans kadrosu var; bölüm şartı kontrol edilmeli",
+   "KPSS P93 puanı isteniyor"
+  ],
+  "ozet": "rulu tarafından kabul edilmiş bölümlerden mezun olmak. b) 2026 yılı KPSS P3 puanı türünden en az 70 (yetmiş) puan almış olmak. 7) Büro Personeli (İnsan Kaynakları) pozisyonu için: a) Üniversitelerin ön lisans düzeyinde eğitim veren İnsan Kaynakları, Personel Yönetimi veya İnsan Kaynakları Yönetimi bölümleri ile bu bölümlere denkliği Yükseköğretim Kurulu tarafından kabul edilmiş bölümlerden mezun olmak. b) 2026 yılı KPSS P93 puanı türünden en az 70 (yetmiş) puan almış olmak. 8) Büro Personeli (Büro) pozisyonu için: a) Üniversitelerin ön lisans düzeyinde eğitim veren Büro Yönetimi, Büro Yöneti",
+  "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=54ca1398-d1f3-4153-b224-432afdb2fbfc",
+  "iller": [],
+  "il_durumu": "yok",
+  "kapsam": "genel",
+  "kurum_turu": "diger",
+  "kadro_turu": "4/B sözleşmeli",
+  "basvuru_yolu": [
+   {
+    "tur": "kariyer_kapisi",
+    "url": "https://kariyerkapisi.gov.tr/isealim"
+   }
+  ],
+  "pozisyon_bazli": false,
+  "pozisyonlar": [
+   {
+    "ad": null,
+    "adet": null,
+    "ogrenim": null,
+    "bolumler": null,
+    "herhangi_bolum": null,
+    "puan_turu": null,
+    "taban_puan": null,
+    "yas_ust": 34,
+    "dogum_alt": null,
+    "cinsiyet": null,
+    "ehliyet": null,
+    "boy_min": null,
+    "ozel_kontenjan": null,
+    "diger": [],
+    "iller": null,
+    "kaynak": "metin",
+    "sartlar_okundu": false
+   }
+  ],
+  "ozel_kontenjan_ipucu": null
+ },
+ {
   "id": "kk-43ffacf3c573",
   "kaynak": "Kariyer Kapısı",
   "kurum": "TARIM VE ORMAN BAKANLIĞI",
@@ -1353,59 +1406,6 @@
    {
     "tur": "edevlet",
     "url": "https://www.turkiye.gov.tr/turkiye-bilimler-akademisi-kariyer-kapisi-kamu-ise-alim"
-   }
-  ],
-  "pozisyon_bazli": false,
-  "pozisyonlar": [
-   {
-    "ad": null,
-    "adet": null,
-    "ogrenim": null,
-    "bolumler": null,
-    "herhangi_bolum": null,
-    "puan_turu": null,
-    "taban_puan": null,
-    "yas_ust": null,
-    "dogum_alt": null,
-    "cinsiyet": null,
-    "ehliyet": null,
-    "boy_min": null,
-    "ozel_kontenjan": null,
-    "diger": [],
-    "iller": null,
-    "kaynak": "metin",
-    "sartlar_okundu": false
-   }
-  ],
-  "ozel_kontenjan_ipucu": null
- },
- {
-  "id": "kk-5f3773b04c3d",
-  "kaynak": "Kariyer Kapısı",
-  "kurum": "TARIM VE ORMAN BAKANLIĞI",
-  "birim": "DOĞA KORUMA VE MİLLİ PARKLAR GENEL MÜDÜRLÜĞÜ",
-  "baslik": "TARIM VE ORMAN BAKANLIĞI - DOĞA KORUMA VE MİLLİ PARKLAR GENEL MÜDÜRLÜĞÜ- SÖZLEŞMELİ PERSONEL ALIMI İLANI",
-  "il": null,
-  "ilce": null,
-  "yayin_tarihi": "2026-12-04",
-  "son_basvuru": "2026-12-13",
-  "son_basvuru_saat": "23:59",
-  "durum": "uygun",
-  "nedenler": [
-   "Önlisans + Bilgisayar Programcılığı aynı kadro şartında geçiyor",
-   "KPSS P93 puanı isteniyor"
-  ],
-  "ozet": "ık beyan formunu iletmesi yeterli olacaktır.) Tekniker (Bilgisayar) Pozisyonu İçin: a) Bilgisayar ve Enformasyon Sistemleri, Bilişim Sistemleri ve Teknolojileri, Bilgisayar Teknolojileri ve Yönetimi, Bilgisayar Teknolojisi, Bilgisayar Donanımı, Bilgisayar Teknolojileri ve Bilişim Sistemleri, Muhabere ve Elektronik Bilgi Sistemleri, Bulut Bilişim Operatörlüğü, Bilgisayar Programcılığı, Bilgisayar Programcılığı (İnternet), Bilgisayar Programlama, Bilgisayar Teknolojisi ve Programlama, Web Teknolojileri ve Programlama, Bilgisayar Bilimleri, Arka-Yüz Yazılım Geliştirme, Ön-Yüz Yazılım Geliştirme ö",
-  "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=5f3773b0-4c3d-403d-9194-f5878d185959",
-  "iller": [],
-  "il_durumu": "yok",
-  "kapsam": "genel",
-  "kurum_turu": "bakanlik",
-  "kadro_turu": "4/B sözleşmeli",
-  "basvuru_yolu": [
-   {
-    "tur": "edevlet",
-    "url": "https://www.turkiye.gov.tr/tarim-ve-orman-kariyer-kapisi-kamu-ise-alim"
    }
   ],
   "pozisyon_bazli": false,
