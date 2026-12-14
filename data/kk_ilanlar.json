@@ -107,60 +107,6 @@
   "ozel_kontenjan_ipucu": null
  },
  {
-  "id": "kk-6e7b7a063751",
-  "kaynak": "Kariyer Kapısı",
-  "kurum": "SAĞLIK BAKANLIĞI",
-  "birim": "TEFTİŞ KURULU BAŞKANLIĞI",
-  "baslik": "SAĞLIK BAKANLIĞI - TEFTİŞ KURULU BAŞKANLIĞI MÜFETTİŞ YARDIMCILIĞI GİRİŞ SINAVI İLANI",
-  "il": null,
-  "ilce": null,
-  "yayin_tarihi": "2026-12-21",
-  "son_basvuru": "2026-12-31",
-  "son_basvuru_saat": "23:59",
-  "durum": "uygun_degil",
-  "nedenler": [],
-  "ozet": "T.C. SAĞLIK BAKANLIĞI TEFTİŞ KURULU BAŞKANLIĞI MÜFETTİŞ YARDIMCILIĞI GİRİŞ SINAVI DUYURUSU T.C. Sağlık Bakanlığı Teftiş Kurulu Başkanlığında istihdam edilmek üzere, 657 sayılı Devlet Memurları Kanunu ile Sağlık Bakanlığı Teftiş Kurulu Yönetmeliği hükümleri çerçevesinde 18 Ocak - 12 Şubat 2027 tarihleri arasında Ankara’da yapılacak yarışma sınavı ile 35 (Otuz Beş) Müfettiş Yardımcısı alınacaktır. 1. YARIŞMA SINAVINA BAŞVURU ŞARTLARI Yarışma sınavına katılmak isteyen adayların aşağıda gösterilen nitelikleri taşımaları gerekmektedir: 1.1. 657 sayılı Devlet Memurları Kanunu’nun 48’inci maddesind",
-  "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=6e7b7a06-3751-4f66-9b99-23fc9c452aa6",
-  "iller": [],
-  "il_durumu": "yok",
-  "kapsam": "genel",
-  "kurum_turu": "bakanlik",
-  "kadro_turu": null,
-  "basvuru_yolu": [
-   {
-    "tur": "kariyer_kapisi",
-    "url": "https://kariyerkapisi.gov.tr/isealim"
-   },
-   {
-    "tur": "edevlet",
-    "url": "https://www.turkiye.gov.tr/saglik-kariyer-kapisi-kamu-ise-alim"
-   }
-  ],
-  "pozisyon_bazli": false,
-  "pozisyonlar": [
-   {
-    "ad": null,
-    "adet": null,
-    "ogrenim": null,
-    "bolumler": null,
-    "herhangi_bolum": null,
-    "puan_turu": null,
-    "taban_puan": null,
-    "yas_ust": null,
-    "dogum_alt": null,
-    "cinsiyet": null,
-    "ehliyet": null,
-    "boy_min": null,
-    "ozel_kontenjan": null,
-    "diger": [],
-    "iller": null,
-    "kaynak": "metin",
-    "sartlar_okundu": false
-   }
-  ],
-  "ozel_kontenjan_ipucu": null
- },
- {
   "id": "kk-378b8c4b4957",
   "kaynak": "Kariyer Kapısı",
   "kurum": "NÜKLEER DÜZENLEME KURUMU BAŞKANLIĞI",
