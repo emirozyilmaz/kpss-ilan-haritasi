@@ -545,6 +545,62 @@
   "ozel_kontenjan_ipucu": null
  },
  {
+  "id": "kk-324b137e63a5",
+  "kaynak": "Kariyer Kapısı",
+  "kurum": "ORMAN GENEL MÜDÜRLÜĞÜ",
+  "birim": "PERSONEL DAİRESİ BAŞKANLIĞI",
+  "baslik": "ORMAN GENEL MÜDÜRLÜĞÜ - 2026 YILI 76 ADET SÖZLEŞMELİ KORUMA VE GÜVENLİK GÖREVLİSİ (SİLAHLI)  ALIM İLANI",
+  "il": "Ankara",
+  "ilce": null,
+  "yayin_tarihi": "2026-12-14",
+  "son_basvuru": "2026-12-28",
+  "son_basvuru_saat": "23:59",
+  "durum": "uygun_degil",
+  "nedenler": [],
+  "ozet": "Orman Genel Müdürlüğü hizmet birimlerinde, 657 sayılı Devlet Memurları Kanunu'nun 4'üncü maddesinin (B) fıkrası kapsamında istihdam edilmek üzere, 06.06.1978 tarihli ve 7/15754 sayılı Bakanlar Kurulu Kararı ile yürürlüğe konulan Sözleşmeli Personel Çalıştırılmasına İlişkin Esasların ek 2'nci maddesinin (b) fıkrası gereğince, yazılı ve/veya sözlü sınav yapılmaksızın, 2026 yılı KPSS (B) grubu puan sıralaması esas alınmak suretiyle, Ankara ilinde istihdam edilmek üzere 70 (yetmiş) erkek ve 6 (altı) kadın olmak üzere toplam 76 (yetmiş altı) sözleşmeli Koruma ve Güvenlik Görevlisi alınacaktır. Anka",
+  "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=324b137e-63a5-49ac-a384-3205bdc9ce21",
+  "iller": [],
+  "il_durumu": "yok",
+  "kapsam": "genel",
+  "kurum_turu": "diger",
+  "kadro_turu": "4/B sözleşmeli",
+  "basvuru_yolu": [
+   {
+    "tur": "kariyer_kapisi",
+    "url": "https://kariyerkapisi.gov.tr/isealim"
+   },
+   {
+    "tur": "edevlet",
+    "url": "https://www.turkiye.gov.tr/orman-kariyer-kapisi-kamu-ise-alim"
+   }
+  ],
+  "pozisyon_bazli": false,
+  "pozisyonlar": [
+   {
+    "ad": null,
+    "adet": null,
+    "ogrenim": null,
+    "bolumler": null,
+    "herhangi_bolum": null,
+    "puan_turu": [
+     "P94"
+    ],
+    "taban_puan": 70,
+    "yas_ust": null,
+    "dogum_alt": "1991-12-29",
+    "cinsiyet": null,
+    "ehliyet": null,
+    "boy_min": null,
+    "ozel_kontenjan": null,
+    "diger": [],
+    "iller": null,
+    "kaynak": "metin",
+    "sartlar_okundu": false
+   }
+  ],
+  "ozel_kontenjan_ipucu": null
+ },
+ {
   "id": "kk-23e7a18ed4dc",
   "kaynak": "Kariyer Kapısı",
   "kurum": "HAKİMLER VE SAVCILAR KURULU BAŞKANLIĞI",
