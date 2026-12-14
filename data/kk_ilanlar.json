@@ -271,6 +271,122 @@
   "ozel_kontenjan_ipucu": null
  },
  {
+  "id": "kk-53df86f769bf",
+  "kaynak": "Kariyer Kapısı",
+  "kurum": "ADALET BAKANLIĞI",
+  "birim": "PERSONEL GENEL MÜDÜRLÜĞÜ",
+  "baslik": "ADALET BAKANLIĞI - 18 SÖZLEŞMELİ MÜHENDİS ALIMI İLANI",
+  "il": null,
+  "ilce": null,
+  "yayin_tarihi": "2026-12-15",
+  "son_basvuru": "2026-12-29",
+  "son_basvuru_saat": "23:59",
+  "durum": "incelenmeli",
+  "nedenler": [
+   "Şartlar ilanın ekindeki tabloda; Kariyer Kapısı metninde yok — ilana bakın"
+  ],
+  "ozet": "657 sayılı Devlet Memurları Kanununun 4/B maddesi kapsamında, 06.06.1978 tarihli ve 7/15754 sayılı Bakanlar Kurulu Kararı ile yürürlüğe konulan Sözleşmeli Personel Çalıştırılmasına İlişkin Esaslar uyarınca Bakanlığımız Bilgi İşlem Genel Müdürlüğünde çalıştırılmak üzere ekli listede pozisyonu, grubu, alanı, sayısı, brüt ücret tavan katı ve mahali belirtilen 18 mühendis pozisyonu için sözlü sınav sonucuna göre sözleşmeli personel alınacaktır. Sözlü sınava, 2026 yılı Kamu Personel Seçme Sınavında (KPSS-2026) KPSSP3 puan türünden 60 ve daha yukarı puan alanlar başvurabilecektir. Ekli listede beli",
+  "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=53df86f7-69bf-484f-819f-3ae498355b41",
+  "iller": [],
+  "il_durumu": "yok",
+  "kapsam": "genel",
+  "kurum_turu": "yargi",
+  "kadro_turu": "4/B sözleşmeli",
+  "basvuru_yolu": [
+   {
+    "tur": "kariyer_kapisi",
+    "url": "https://kariyerkapisi.gov.tr/isealim"
+   },
+   {
+    "tur": "edevlet",
+    "url": "https://www.turkiye.gov.tr/adalet-kariyer-kapisi-kamu-ise-alim"
+   }
+  ],
+  "pozisyon_bazli": false,
+  "pozisyonlar": [
+   {
+    "ad": null,
+    "adet": null,
+    "ogrenim": null,
+    "bolumler": null,
+    "herhangi_bolum": null,
+    "puan_turu": [
+     "P3"
+    ],
+    "taban_puan": null,
+    "yas_ust": null,
+    "dogum_alt": null,
+    "cinsiyet": null,
+    "ehliyet": null,
+    "boy_min": null,
+    "ozel_kontenjan": null,
+    "diger": [],
+    "iller": null,
+    "kaynak": "metin",
+    "sartlar_okundu": false
+   }
+  ],
+  "ozel_kontenjan_ipucu": null
+ },
+ {
+  "id": "kk-362da3b67f28",
+  "kaynak": "Kariyer Kapısı",
+  "kurum": "ADALET BAKANLIĞI",
+  "birim": "PERSONEL GENEL MÜDÜRLÜĞÜ",
+  "baslik": "ADALET BAKANLIĞI - 22 SÖZLEŞMELİ BİLİŞİM PERSONELİ ALIMI İLANI",
+  "il": null,
+  "ilce": null,
+  "yayin_tarihi": "2026-12-15",
+  "son_basvuru": "2026-12-29",
+  "son_basvuru_saat": "23:59",
+  "durum": "incelenmeli",
+  "nedenler": [
+   "Şartlar ilanın ekindeki tabloda; Kariyer Kapısı metninde yok — ilana bakın"
+  ],
+  "ozet": "Bakanlığımız Bilgi İşlem Genel Müdürlüğü bünyesinde istihdam edilmek üzere, 375 sayılı Kanun Hükmünde Kararnamenin ek 6’ncı maddesi ile 31.12.2008 tarih ve 27097 sayılı Resmî Gazete’de yayımlanan Kamu Kurum ve Kuruluşlarının Büyük Ölçekli Bilgi İşlem Birimlerinde Sözleşmeli Bilişim Personeli İstihdamına İlişkin Esas ve Usuller Hakkında Yönetmelik uyarınca ekli listede pozisyonu, grubu, sayısı, mahali ve brüt ücret tavan katı belirtilen 22 bilişim personeli pozisyonu için sözlü sınav sonucuna göre sözleşmeli personel alınacaktır. Ekli listede belirtilen pozisyonlarda istihdam edileceklerin Kam",
+  "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=362da3b6-7f28-42d7-abb0-fd8c9d7ceee2",
+  "iller": [],
+  "il_durumu": "yok",
+  "kapsam": "genel",
+  "kurum_turu": "yargi",
+  "kadro_turu": "4/B sözleşmeli",
+  "basvuru_yolu": [
+   {
+    "tur": "kariyer_kapisi",
+    "url": "https://kariyerkapisi.gov.tr/isealim"
+   },
+   {
+    "tur": "edevlet",
+    "url": "https://www.turkiye.gov.tr/adalet-kariyer-kapisi-kamu-ise-alim"
+   }
+  ],
+  "pozisyon_bazli": false,
+  "pozisyonlar": [
+   {
+    "ad": null,
+    "adet": null,
+    "ogrenim": null,
+    "bolumler": null,
+    "herhangi_bolum": null,
+    "puan_turu": [
+     "P3"
+    ],
+    "taban_puan": null,
+    "yas_ust": null,
+    "dogum_alt": null,
+    "cinsiyet": null,
+    "ehliyet": null,
+    "boy_min": null,
+    "ozel_kontenjan": null,
+    "diger": [],
+    "iller": null,
+    "kaynak": "metin",
+    "sartlar_okundu": false
+   }
+  ],
+  "ozel_kontenjan_ipucu": null
+ },
+ {
   "id": "kk-9e1c1ab00c95",
   "kaynak": "Kariyer Kapısı",
   "kurum": "EMNİYET GENEL MÜDÜRLÜĞÜ",
