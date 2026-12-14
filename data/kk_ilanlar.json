@@ -329,6 +329,59 @@
   "ozel_kontenjan_ipucu": null
  },
  {
+  "id": "kk-6c29ceffac22",
+  "kaynak": "Kariyer Kapısı",
+  "kurum": "ATATÜRK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+  "birim": "PERSONEL DAİRE BAŞKANLIĞI",
+  "baslik": "ATATÜRK ÜNİVERSİTESİ REKTÖRLÜĞÜ - SÖZLEŞMELİ PERSONEL ALIM İLANI (2026-2) / Sözleşmeli Personel İlanlar",
+  "il": null,
+  "ilce": null,
+  "yayin_tarihi": "2026-12-14",
+  "son_basvuru": "2026-12-28",
+  "son_basvuru_saat": "13:00",
+  "durum": "uygun_degil",
+  "nedenler": [],
+  "ozet": "ATATÜRK ÜNİVERSİTESİ REKTÖRLÜĞÜ SÖZLEŞMELİ PERSONEL ALIM İLANI 657 sayılı Devlet Memurları Kanununun 4'üncü maddesinin B fıkrasına göre Üniversitemiz emrinde istihdam edilmek ve giderleri Üniversitemiz Özel Bütçesinden karşılanmak üzere 06.06.1978 tarihli ve 7/15754 sayılı Bakanlar Kurulu Kararına ekli \"Sözleşmeli Personel Çalıştırılmasına İlişkin Esasların” Ek 2'nci maddesinin (b) fıkrasına göre 2026 yılı KPSS (B) grubu puan sıralaması esas alınmak suretiyle, aşağıda belirtilen pozisyonlara 5 sözleşmeli personel alınacaktır. İLAN EDİLEN POZİSYONLARA AİT BİLGİLER İÇİN TIKLAYINIZ. (https://k",
+  "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=6c29ceff-ac22-42b4-8f81-d71c4cea21d4",
+  "iller": [],
+  "il_durumu": "yok",
+  "kapsam": "genel",
+  "kurum_turu": "universite",
+  "kadro_turu": "4/B sözleşmeli",
+  "basvuru_yolu": [
+   {
+    "tur": "kariyer_kapisi"
+   },
+   {
+    "tur": "edevlet",
+    "url": "https://www.turkiye.gov.tr/ataturk-universitesi-kariyer-kapisi-kamu-ise-alim"
+   }
+  ],
+  "pozisyon_bazli": false,
+  "pozisyonlar": [
+   {
+    "ad": null,
+    "adet": null,
+    "ogrenim": null,
+    "bolumler": null,
+    "herhangi_bolum": null,
+    "puan_turu": null,
+    "taban_puan": null,
+    "yas_ust": null,
+    "dogum_alt": null,
+    "cinsiyet": null,
+    "ehliyet": null,
+    "boy_min": null,
+    "ozel_kontenjan": null,
+    "diger": [],
+    "iller": null,
+    "kaynak": "metin",
+    "sartlar_okundu": false
+   }
+  ],
+  "ozel_kontenjan_ipucu": null
+ },
+ {
   "id": "kk-54ca1398d1f3",
   "kaynak": "Kariyer Kapısı",
   "kurum": "SİBER GÜVENLİK BAŞKANLIĞI",
@@ -368,6 +421,59 @@
     "puan_turu": null,
     "taban_puan": null,
     "yas_ust": 34,
+    "dogum_alt": null,
+    "cinsiyet": null,
+    "ehliyet": null,
+    "boy_min": null,
+    "ozel_kontenjan": null,
+    "diger": [],
+    "iller": null,
+    "kaynak": "metin",
+    "sartlar_okundu": false
+   }
+  ],
+  "ozel_kontenjan_ipucu": null
+ },
+ {
+  "id": "kk-445bafe259af",
+  "kaynak": "Kariyer Kapısı",
+  "kurum": "GAZİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+  "birim": "PERSONEL DAİRE BAŞKANLIĞI",
+  "baslik": "GAZİ ÜNİVERSİTESİ REKTÖRLÜĞÜ - 20 ADET SÖZLEŞMELİ PERSONEL ALIM İLANI (14.12.2026)",
+  "il": null,
+  "ilce": null,
+  "yayin_tarihi": "2026-12-14",
+  "son_basvuru": "2026-12-29",
+  "son_basvuru_saat": "13:00",
+  "durum": "uygun_degil",
+  "nedenler": [],
+  "ozet": "SÖZLEŞMELİ PERSONEL (657 SAYILI DEVLET MEMURLARI KANUNU’NUN 4/B MADDESİ) ALIM İLANI Üniversitemiz birimlerinde ve Üniversitemiz Tıp Fakültesi Hastanesinde çalıştırılmak üzere 657 sayılı Devlet Memurları Kanunu’nun 4. maddesinin (B) fıkrasına göre istihdam edilmek üzere 06.06.1978 tarihli ve 7/15754 sayılı Kararnameye ekli 28.06.2007 tarih ve 26566 sayılı Resmî Gazete’de yayımlanan Sözleşmeli Personel Çalıştırılmasına İlişkin Esaslar’da Değişiklik Yapılmasına Dair Esaslar’da yer alan Ek 2. maddenin (b) bendi uyarınca 2026 KPSS (B) grubu puan sırası esas alınmak suretiyle giderleri özel bütçeden",
+  "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=445bafe2-59af-4147-8dc8-0c895c85c746",
+  "iller": [],
+  "il_durumu": "yok",
+  "kapsam": "genel",
+  "kurum_turu": "universite",
+  "kadro_turu": "4/B sözleşmeli",
+  "basvuru_yolu": [
+   {
+    "tur": "kariyer_kapisi"
+   },
+   {
+    "tur": "edevlet",
+    "url": "https://www.turkiye.gov.tr/gazi-universitesi-kariyer-kapisi-kamu-ise-alim"
+   }
+  ],
+  "pozisyon_bazli": false,
+  "pozisyonlar": [
+   {
+    "ad": null,
+    "adet": null,
+    "ogrenim": null,
+    "bolumler": null,
+    "herhangi_bolum": null,
+    "puan_turu": null,
+    "taban_puan": null,
+    "yas_ust": null,
     "dogum_alt": null,
     "cinsiyet": null,
     "ehliyet": null,
