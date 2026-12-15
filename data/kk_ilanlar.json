@@ -271,6 +271,58 @@
   "ozel_kontenjan_ipucu": null
  },
  {
+  "id": "kk-55f1bfc22536",
+  "kaynak": "Kariyer Kapısı",
+  "kurum": "HACETTEPE ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+  "birim": "PERSONEL DAİRE BAŞKANLIĞI",
+  "baslik": "HACETTEPE ÜNİVERSİTESİ REKTÖRLÜĞÜ - Hacettepe Üniversitesi - Sözleşmeli Bilişim Personeli Alım İlanı",
+  "il": null,
+  "ilce": null,
+  "yayin_tarihi": "2026-12-15",
+  "son_basvuru": "2026-12-30",
+  "son_basvuru_saat": "23:59",
+  "durum": "uygun_degil",
+  "nedenler": [],
+  "ozet": "HACETTEPE ÜNİVERSİTESİ BİLGİ İŞLEM DAİRE BAŞKANLIĞI SÖZLEŞMELİ BİLİŞİM PERSONELİ DUYURUSU Hacettepe Üniversitesi Bilgi İşlem Dairesi Başkanlığı bünyesinde istihdam edilmek üzere, 31/12/2008 tarih ve 27097 sayılı Resmi Gazete’de yayımlanan “Kamu Kurum ve Kuruluşlarının Büyük Ölçekli Bilgi İşlem Birimlerinde Sözleşmeli Bilişim Personeli İstihdamına İlişkin Esas ve Usuller Hakkında Yönetmelik” in 8 inci maddesi uyarınca, Hacettepe Üniversitesi Bilgi İşlem Daire Başkanlığı tarafından gerçekleştirilecek yazılı ve sözlü sınav başarı sırasına göre 1 (bir) Kıdemli Yazılım Geliştirme Uzmanı (Java), 1 (",
+  "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=55f1bfc2-2536-4118-a2e9-70d470bbcc50",
+  "iller": [],
+  "il_durumu": "yok",
+  "kapsam": "genel",
+  "kurum_turu": "universite",
+  "kadro_turu": "4/B sözleşmeli",
+  "basvuru_yolu": [
+   {
+    "tur": "edevlet",
+    "url": "https://www.turkiye.gov.tr/hacettepe-universitesi-kariyer-kapisi-kamu-ise-alim"
+   }
+  ],
+  "pozisyon_bazli": false,
+  "pozisyonlar": [
+   {
+    "ad": null,
+    "adet": null,
+    "ogrenim": null,
+    "bolumler": null,
+    "herhangi_bolum": null,
+    "puan_turu": [
+     "P3"
+    ],
+    "taban_puan": null,
+    "yas_ust": null,
+    "dogum_alt": null,
+    "cinsiyet": null,
+    "ehliyet": null,
+    "boy_min": null,
+    "ozel_kontenjan": null,
+    "diger": [],
+    "iller": null,
+    "kaynak": "metin",
+    "sartlar_okundu": false
+   }
+  ],
+  "ozel_kontenjan_ipucu": null
+ },
+ {
   "id": "kk-53df86f769bf",
   "kaynak": "Kariyer Kapısı",
   "kurum": "ADALET BAKANLIĞI",
