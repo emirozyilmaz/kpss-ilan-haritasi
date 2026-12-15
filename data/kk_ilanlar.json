@@ -271,6 +271,62 @@
   "ozel_kontenjan_ipucu": null
  },
  {
+  "id": "kk-80bfcf58ee4c",
+  "kaynak": "Kariyer Kapısı",
+  "kurum": "MARDİN ARTUKLU ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+  "birim": "PERSONEL DAİRE BAŞKANLIĞI",
+  "baslik": "MARDİN ARTUKLU ÜNİVERSİTESİ REKTÖRLÜĞÜ - 4B SÖZLEŞMELİ PERSONEL ALIMII",
+  "il": "Mardin",
+  "ilce": null,
+  "yayin_tarihi": "2026-12-15",
+  "son_basvuru": "2026-12-29",
+  "son_basvuru_saat": "13:00",
+  "durum": "uygun_degil",
+  "nedenler": [],
+  "ozet": "MARDİN ARTUKLU ÜNİVERSİTESİ 4/B (SÖZLEŞMELİ) PERSONEL ALIM İLANI Üniversitemizde 657 sayılı Devlet Memurları Kanunu’nun 4’üncü maddesinin (B) fıkrasına göre Sözleşmeli Personel olarak istihdam edilmek üzere 06.06.1978 tarihli ve 7/15754 sayılı Bakanlar Kurulu Kararı ile yürürlüğe konulan Sözleşmeli Personel Çalıştırılmasına İlişkin Esaslar uyarınca Sözleşmeli Personel alınacaktır. ARANAN ŞARTLAR Başvuracaklar aşağıda belirtilen şartları sağlamalıdır. GENEL ŞARTLAR 1. 657 sayılı Kanun'un 48. maddesinde belirtilen genel şartlar: a)Türkiye Cumhuriyeti vatandaşı olmak, b)Her kadro için belirlen",
+  "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=80bfcf58-ee4c-42de-b2e1-55d33812395e",
+  "iller": [],
+  "il_durumu": "yok",
+  "kapsam": "genel",
+  "kurum_turu": "universite",
+  "kadro_turu": "4/B sözleşmeli",
+  "basvuru_yolu": [
+   {
+    "tur": "kariyer_kapisi",
+    "url": "https://kariyerkapisi.gov.tr/"
+   },
+   {
+    "tur": "edevlet",
+    "url": "https://www.turkiye.gov.tr/mardin-artuklu-universitesi-kariyer-kapisi-kamu-ise-alim"
+   }
+  ],
+  "pozisyon_bazli": false,
+  "pozisyonlar": [
+   {
+    "ad": null,
+    "adet": null,
+    "ogrenim": null,
+    "bolumler": null,
+    "herhangi_bolum": null,
+    "puan_turu": [
+     "P94"
+    ],
+    "taban_puan": null,
+    "yas_ust": null,
+    "dogum_alt": null,
+    "cinsiyet": null,
+    "ehliyet": null,
+    "boy_min": null,
+    "ozel_kontenjan": null,
+    "diger": [],
+    "iller": null,
+    "kaynak": "metin",
+    "sartlar_okundu": false
+   }
+  ],
+  "ozel_kontenjan_ipucu": null
+ },
+ {
   "id": "kk-55f1bfc22536",
   "kaynak": "Kariyer Kapısı",
   "kurum": "HACETTEPE ÜNİVERSİTESİ REKTÖRLÜĞÜ",
