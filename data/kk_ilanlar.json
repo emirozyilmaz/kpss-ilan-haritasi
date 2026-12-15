@@ -1,5 +1,55 @@
 [
  {
+  "id": "kk-6feffd44bc2b",
+  "kaynak": "Kariyer Kapısı",
+  "kurum": "İPEKYOLU KALKINMA AJANSI (İKA)",
+  "birim": "GENEL SEKRETERLİK",
+  "baslik": "İPEKYOLU KALKINMA AJANSI (İKA) - İPEKYOLU KALKINMA AJANSI-PERSONEL ALIM İLANI",
+  "il": null,
+  "ilce": null,
+  "yayin_tarihi": "2027-01-06",
+  "son_basvuru": "2027-01-20",
+  "son_basvuru_saat": "23:59",
+  "durum": "uygun_degil",
+  "nedenler": [],
+  "ozet": "TRC1 Düzey 2 Bölgesi’nde (Gaziantep, Adıyaman, Kilis) faaliyet gösteren İpekyolu Kalkınma Ajansı’na (İKA) =11.0pt“4 sayılı Bakanlıklara Bağlı, İlgili, İlişkili Kurum ve Kuruluşlar ile Diğer Kurum ve Kuruluşların Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesinin 200 üncü maddesi”=11.0pt ve “Kalkınma Ajansları Personel Yönetmeliği” hükümleri çerçevesinde; TRC1 Düzey 2 Bölgesinin (Gaziantep, Adıyaman, Kilis) kalkınmasına hizmet etmek isteyen, dinamik, analitik düşünebilen, takım çalışmasına yatkın, kendine güvenen, iletişime açık, yenilikçi, üretken, çözüm odaklı, değişen çalışma koşullarına uyu",
+  "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=6feffd44-bc2b-44ce-99d3-a71e39292cb4",
+  "iller": [],
+  "il_durumu": "yok",
+  "kapsam": "genel",
+  "kurum_turu": "ajans_kurul",
+  "kadro_turu": null,
+  "basvuru_yolu": [
+   {
+    "tur": "kariyer_kapisi",
+    "url": "https://kariyerkapisi.gov.tr"
+   }
+  ],
+  "pozisyon_bazli": false,
+  "pozisyonlar": [
+   {
+    "ad": null,
+    "adet": null,
+    "ogrenim": null,
+    "bolumler": null,
+    "herhangi_bolum": null,
+    "puan_turu": null,
+    "taban_puan": null,
+    "yas_ust": null,
+    "dogum_alt": null,
+    "cinsiyet": null,
+    "ehliyet": null,
+    "boy_min": null,
+    "ozel_kontenjan": null,
+    "diger": [],
+    "iller": null,
+    "kaynak": "metin",
+    "sartlar_okundu": false
+   }
+  ],
+  "ozel_kontenjan_ipucu": null
+ },
+ {
   "id": "kk-28d3c0188533",
   "kaynak": "Kariyer Kapısı",
   "kurum": "HAZİNE VE MALİYE BAKANLIĞI",
@@ -1915,60 +1965,6 @@
    {
     "tur": "edevlet",
     "url": "https://www.turkiye.gov.tr/ytvat-kariyer-kapisi-kamu-ise-alim"
-   }
-  ],
-  "pozisyon_bazli": false,
-  "pozisyonlar": [
-   {
-    "ad": null,
-    "adet": null,
-    "ogrenim": null,
-    "bolumler": null,
-    "herhangi_bolum": null,
-    "puan_turu": null,
-    "taban_puan": null,
-    "yas_ust": null,
-    "dogum_alt": null,
-    "cinsiyet": null,
-    "ehliyet": null,
-    "boy_min": null,
-    "ozel_kontenjan": null,
-    "diger": [],
-    "iller": null,
-    "kaynak": "metin",
-    "sartlar_okundu": false
-   }
-  ],
-  "ozel_kontenjan_ipucu": null
- },
- {
-  "id": "kk-f9668f3de5d7",
-  "kaynak": "Kariyer Kapısı",
-  "kurum": "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-  "birim": "PERSONEL DAİRESİ BAŞKANLIĞI",
-  "baslik": "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ REKTÖRLÜĞÜ - 4/B SÖZLEŞMELİ PERSONEL ALIM İLANI (2026-02)",
-  "il": "Balıkesir",
-  "ilce": null,
-  "yayin_tarihi": "2026-11-30",
-  "son_basvuru": "2026-12-15",
-  "son_basvuru_saat": "13:00",
-  "durum": "uygun_degil",
-  "nedenler": [],
-  "ozet": "Üniversitemiz birimlerinde 657 sayılı Devlet Memurları Kanunu’nun 4. maddesinin (B) fıkrasına göre istihdam edilmek üzere, 06.06.1978 tarihli ve 7/15754 sayılı Bakanlar Kurulu Kararı ile yürürlüğe konulan \"Sözleşmeli Personel Çalıştırılmasına İlişkin Esaslar\"da yer alan ek 2’inci maddenin (b) fıkrası gereğince “Yazılı ve/veya sözlü sınav yapılmaksızın, KPSS (B) grubu puan sıralaması esas alınmak suretiyle” sözleşmeli personel alınacaktır. A- GENEL VE ÖZEL ŞARTLAR: 1- 657 sayılı Devlet Memurları Kanunu’nun 48’inci maddesinde belirtilen şartları taşımak. 2- Çeşitli KHK ile kamu görevinden çıkar",
-  "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=f9668f3d-e5d7-4287-a9af-9bb1df4ed5f6",
-  "iller": [],
-  "il_durumu": "yok",
-  "kapsam": "genel",
-  "kurum_turu": "universite",
-  "kadro_turu": null,
-  "basvuru_yolu": [
-   {
-    "tur": "kariyer_kapisi",
-    "url": "https://kariyerkapisi.gov.tr/isealim"
-   },
-   {
-    "tur": "edevlet",
-    "url": "https://www.turkiye.gov.tr/boe-kariyer-kapisi-kamu-ise-alim"
    }
   ],
   "pozisyon_bazli": false,
