@@ -1,55 +1,5 @@
 [
  {
-  "id": "kk-6feffd44bc2b",
-  "kaynak": "Kariyer Kapısı",
-  "kurum": "İPEKYOLU KALKINMA AJANSI (İKA)",
-  "birim": "GENEL SEKRETERLİK",
-  "baslik": "İPEKYOLU KALKINMA AJANSI (İKA) - İPEKYOLU KALKINMA AJANSI-PERSONEL ALIM İLANI",
-  "il": null,
-  "ilce": null,
-  "yayin_tarihi": "2027-01-06",
-  "son_basvuru": "2027-01-20",
-  "son_basvuru_saat": "23:59",
-  "durum": "uygun_degil",
-  "nedenler": [],
-  "ozet": "TRC1 Düzey 2 Bölgesi’nde (Gaziantep, Adıyaman, Kilis) faaliyet gösteren İpekyolu Kalkınma Ajansı’na (İKA) =11.0pt“4 sayılı Bakanlıklara Bağlı, İlgili, İlişkili Kurum ve Kuruluşlar ile Diğer Kurum ve Kuruluşların Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesinin 200 üncü maddesi”=11.0pt ve “Kalkınma Ajansları Personel Yönetmeliği” hükümleri çerçevesinde; TRC1 Düzey 2 Bölgesinin (Gaziantep, Adıyaman, Kilis) kalkınmasına hizmet etmek isteyen, dinamik, analitik düşünebilen, takım çalışmasına yatkın, kendine güvenen, iletişime açık, yenilikçi, üretken, çözüm odaklı, değişen çalışma koşullarına uyu",
-  "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=6feffd44-bc2b-44ce-99d3-a71e39292cb4",
-  "iller": [],
-  "il_durumu": "yok",
-  "kapsam": "genel",
-  "kurum_turu": "ajans_kurul",
-  "kadro_turu": null,
-  "basvuru_yolu": [
-   {
-    "tur": "kariyer_kapisi",
-    "url": "https://kariyerkapisi.gov.tr"
-   }
-  ],
-  "pozisyon_bazli": false,
-  "pozisyonlar": [
-   {
-    "ad": null,
-    "adet": null,
-    "ogrenim": null,
-    "bolumler": null,
-    "herhangi_bolum": null,
-    "puan_turu": null,
-    "taban_puan": null,
-    "yas_ust": null,
-    "dogum_alt": null,
-    "cinsiyet": null,
-    "ehliyet": null,
-    "boy_min": null,
-    "ozel_kontenjan": null,
-    "diger": [],
-    "iller": null,
-    "kaynak": "metin",
-    "sartlar_okundu": false
-   }
-  ],
-  "ozel_kontenjan_ipucu": null
- },
- {
   "id": "kk-28d3c0188533",
   "kaynak": "Kariyer Kapısı",
   "kurum": "HAZİNE VE MALİYE BAKANLIĞI",
