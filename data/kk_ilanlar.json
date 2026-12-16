@@ -107,6 +107,60 @@
   "ozel_kontenjan_ipucu": null
  },
  {
+  "id": "kk-4090b0dab407",
+  "kaynak": "Kariyer Kapısı",
+  "kurum": "KUZEY ANADOLU KALKINMA AJANSI",
+  "birim": "KURUMSAL YÖNETİM BİRİMİ",
+  "baslik": "KUZEY ANADOLU KALKINMA AJANSI - KUZEY ANADOLU KALKINMA AJANSI - 4 UZMAN PERSONEL ALIMI",
+  "il": null,
+  "ilce": null,
+  "yayin_tarihi": "2026-12-24",
+  "son_basvuru": "2027-01-14",
+  "son_basvuru_saat": "23:59",
+  "durum": "uygun_degil",
+  "nedenler": [],
+  "ozet": "KUZEY ANADOLU KALKINMA AJANSI PERSONEL ALIM İLANI Kuzey Anadolu Kalkınma Ajansı (KUZKA), 4 sayılı Bakanlıklara Bağlı, İlgili, İlişkili Kurum ve Kuruluşlar İle Diğer Kurum ve Kuruluşların Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi ile Kalkınma Ajansları Personel Yönetmeliği hükümleri çerçevesinde, TR82 Bölgesinin (Kastamonu, Çankırı ve Sinop illeri) kalkınmasına ve gelişmesine hizmet etmek ve katkıda bulunmak isteyen, yeniliğe ve gelişime açık, analitik düşünebilen, değişen çalışma koşullarına uyum sağlayabilen, hizmet ve kalkınma bilinciyle ve sorumluluğuyla hareket eden, seyahat engeli",
+  "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=4090b0da-b407-421a-945e-53d9400f3571",
+  "iller": [],
+  "il_durumu": "yok",
+  "kapsam": "genel",
+  "kurum_turu": "ajans_kurul",
+  "kadro_turu": null,
+  "basvuru_yolu": [
+   {
+    "tur": "kariyer_kapisi",
+    "url": "https://kariyerkapisi.gov.tr/isealim"
+   },
+   {
+    "tur": "edevlet",
+    "url": "https://www.turkiye.gov.tr/kuzeyanadolu-kariyer-kapisi-kamu-ise-alim"
+   }
+  ],
+  "pozisyon_bazli": false,
+  "pozisyonlar": [
+   {
+    "ad": null,
+    "adet": null,
+    "ogrenim": null,
+    "bolumler": null,
+    "herhangi_bolum": null,
+    "puan_turu": null,
+    "taban_puan": null,
+    "yas_ust": null,
+    "dogum_alt": null,
+    "cinsiyet": null,
+    "ehliyet": null,
+    "boy_min": null,
+    "ozel_kontenjan": null,
+    "diger": [],
+    "iller": null,
+    "kaynak": "metin",
+    "sartlar_okundu": false
+   }
+  ],
+  "ozel_kontenjan_ipucu": null
+ },
+ {
   "id": "kk-6e7b7a063751",
   "kaynak": "Kariyer Kapısı",
   "kurum": "SAĞLIK BAKANLIĞI",
